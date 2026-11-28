@@ -1,7 +1,7 @@
 {
  "version": "1.21.1",
- "ultimo_chequeo": "2026-11-28T18:15:24+00:00",
- "nuevos": 1,
+ "ultimo_chequeo": "2026-11-28T23:43:10+00:00",
+ "nuevos": 0,
  "total": 95,
  "palabras_clave": [
   "tecnólogo médico",
@@ -28,11 +28,16 @@
    "resultados": 194,
    "errores": [],
    "descartados": {
-    "perfil": 28,
+    "perfil": 27,
     "exclusion": 18,
-    "zona": 16
+    "zona": 18
    },
    "muestra": [
+    {
+     "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Tecnólogos(as) Médicos Volantes",
      "ubicacion": "Santiago Centro, R.Metropolitana",
@@ -87,11 +92,6 @@
      "titulo": "Tecnólogo Medico Mejillones",
      "ubicacion": "Mejillones, Antofagasta",
      "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnolog@ Medico para Director/a Técnico de laboratorio clínico",
-     "ubicacion": "Arica, Arica y Parinacota",
-     "motivo": "exclusion"
     }
    ]
   },
@@ -174,8 +174,8 @@
    "errores": [],
    "descartados": {
     "perfil": 20,
-    "zona": 12,
-    "exclusion": 11,
+    "zona": 11,
+    "exclusion": 12,
     "antiguedad": 1
    },
    "muestra": [
@@ -243,7 +243,7 @@
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 5,
+   "resultados": 4,
    "errores": [],
    "descartados": {
     "perfil": 1
@@ -352,10 +352,10 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 1,
+  "leidas": 0,
   "sin_permiso": 0,
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-11-28T18:15:24+00:00"
+ "rss_chiletrabajos": "2026-11-28T23:43:10+00:00"
 }
