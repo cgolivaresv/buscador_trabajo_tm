@@ -1,6 +1,6 @@
 {
  "version": "1.21.1",
- "ultimo_chequeo": "2026-11-28T23:43:10+00:00",
+ "ultimo_chequeo": "2026-11-29T18:41:51+00:00",
  "nuevos": 0,
  "total": 95,
  "palabras_clave": [
@@ -28,11 +28,21 @@
    "resultados": 194,
    "errores": [],
    "descartados": {
-    "perfil": 27,
-    "exclusion": 18,
-    "zona": 18
+    "exclusion": 19,
+    "perfil": 23,
+    "zona": 22
    },
    "muestra": [
+    {
+     "titulo": "Técnico en Enfermería Nivel Superior",
+     "ubicacion": "Santiago - Las condes, R.Metropolitana",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Profesional de Apoyo Técnico",
+     "ubicacion": "Santiago - Estación Central, R.Metropolitana",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
      "ubicacion": "Santiago Centro, R.Metropolitana",
@@ -82,16 +92,6 @@
      "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
      "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Buscamos Técnico en enfermería Médico Quirúrgico",
-     "ubicacion": "Santiago - Estación Central, R.Metropolitana",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Medico Mejillones",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
     }
    ]
   },
@@ -173,12 +173,17 @@
    "resultados": 149,
    "errores": [],
    "descartados": {
-    "perfil": 20,
+    "perfil": 21,
     "zona": 11,
-    "exclusion": 12,
+    "exclusion": 11,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Auditor Compliance - RedSalud Casa Matriz",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Asesor Cientifico Junior",
      "ubicacion": "Santiago, Metropolitana de Santiago",
@@ -233,17 +238,12 @@
      "titulo": "Analista Comercial - RedSalud Providencia",
      "ubicacion": "Providencia, Metropolitana de Santiago",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnico en Prevención de Riesgos (Proyecto Industrial - Antofagasta)",
-     "ubicacion": "Antofagasta, Antofagasta",
-     "motivo": "zona"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 4,
+   "resultados": 1,
    "errores": [],
    "descartados": {
     "perfil": 1
@@ -357,5 +357,5 @@
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-11-28T23:43:10+00:00"
+ "rss_chiletrabajos": "2026-11-29T18:41:51+00:00"
 }
