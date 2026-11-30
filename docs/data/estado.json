@@ -1,6 +1,6 @@
 {
  "version": "1.21.1",
- "ultimo_chequeo": "2026-11-30T01:20:27+00:00",
+ "ultimo_chequeo": "2026-11-30T11:34:09+00:00",
  "nuevos": 0,
  "total": 95,
  "palabras_clave": [
@@ -28,11 +28,26 @@
    "resultados": 194,
    "errores": [],
    "descartados": {
+    "perfil": 22,
     "exclusion": 19,
-    "perfil": 23,
-    "zona": 22
+    "zona": 23
    },
    "muestra": [
+    {
+     "titulo": "Ingeniero/ técnico en Equipos médicos",
+     "ubicacion": "Santiago - La Reina, R.Metropolitana",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico – Diurno, Oftalmología y Laboratorio – Tomé, Región del Biobío",
+     "ubicacion": "Tomé, Bíobío",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico – 4° turno, Laboratorio Clínico – Tomé, Región del Biobío",
+     "ubicacion": "Tomé, Bíobío",
+     "motivo": "exclusion"
+    },
     {
      "titulo": "Técnico en Enfermería Nivel Superior",
      "ubicacion": "Santiago - Las condes, R.Metropolitana",
@@ -76,21 +91,6 @@
     {
      "titulo": "Tecnólogo(a) Médico en Oftalmología",
      "ubicacion": "Antofagasta, Antofagasta",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogos(as) Médicos",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Técnico enfermería Médico Quirúrgico",
-     "ubicacion": "Santiago - Estación Central, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "exclusion"
     }
    ]
@@ -344,5 +344,5 @@
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-11-30T01:20:27+00:00"
+ "rss_chiletrabajos": "2026-11-30T11:34:09+00:00"
 }
