@@ -1,6 +1,6 @@
 {
  "version": "1.21.1",
- "ultimo_chequeo": "2026-11-29T18:41:51+00:00",
+ "ultimo_chequeo": "2026-11-30T01:20:27+00:00",
  "nuevos": 0,
  "total": 95,
  "palabras_clave": [
@@ -243,27 +243,19 @@
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 1,
+   "resultados": 0,
    "errores": [],
-   "descartados": {
-    "perfil": 1
-   },
-   "muestra": [
-    {
-     "titulo": "Asistente de Servicio Dental (Part Time 28 hrs) - Centro Dental RedSalud Germán Riesco",
-     "ubicacion": "Rancagua, LI, Chile",
-     "motivo": "perfil"
-    }
-   ]
+   "descartados": {},
+   "muestra": []
   },
   "laborum": {
    "nombre": "Laborum",
-   "resultados": 65,
+   "resultados": 63,
    "errores": [],
    "descartados": {
     "zona": 5,
     "exclusion": 2,
-    "antiguedad": 2,
+    "antiguedad": 1,
     "perfil": 1
    },
    "muestra": [
@@ -296,11 +288,6 @@
      "titulo": "Tecnólogo Médico Imagenología - Clínica",
      "ubicacion": "San Antonio, Región V",
      "motivo": "zona"
-    },
-    {
-     "titulo": "tecnologo medico",
-     "ubicacion": "Santiago de Chile, Región Metropolitana",
-     "motivo": "antiguedad"
     },
     {
      "titulo": "Tecnólogo Médico con Mención en Morfofisiopatología y Citodiagnóstico – Antofagasta",
@@ -357,5 +344,5 @@
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-11-29T18:41:51+00:00"
+ "rss_chiletrabajos": "2026-11-30T01:20:27+00:00"
 }
