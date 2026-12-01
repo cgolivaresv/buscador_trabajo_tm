@@ -1,8 +1,8 @@
 {
  "version": "1.21.1",
- "ultimo_chequeo": "2026-11-30T11:34:09+00:00",
- "nuevos": 0,
- "total": 95,
+ "ultimo_chequeo": "2026-12-01T19:15:26+00:00",
+ "nuevos": 3,
+ "total": 98,
  "palabras_clave": [
   "tecnólogo médico",
   "tecnólogo médico resonancia",
@@ -25,37 +25,52 @@
   },
   "computrabajo": {
    "nombre": "Computrabajo",
-   "resultados": 194,
+   "resultados": 192,
    "errores": [],
    "descartados": {
-    "perfil": 22,
+    "zona": 22,
     "exclusion": 19,
-    "zona": 23
+    "perfil": 23
    },
    "muestra": [
+    {
+     "titulo": "Tecnólogo/a Médico/a Mejillones",
+     "ubicacion": "Mejillones, Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Técnico en Enfermería Nivel Superior Unidad Toma de Muestras Viña del Mar",
+     "ubicacion": "Viña del Mar, Valparaíso",
+     "motivo": "exclusion"
+    },
     {
      "titulo": "Ingeniero/ técnico en Equipos médicos",
      "ubicacion": "Santiago - La Reina, R.Metropolitana",
      "motivo": "perfil"
     },
     {
-     "titulo": "Tecnólogo/a Médico – Diurno, Oftalmología y Laboratorio – Tomé, Región del Biobío",
-     "ubicacion": "Tomé, Bíobío",
+     "titulo": "Técnico en enfermeria, Consulta Medica, Vitacura",
+     "ubicacion": "Santiago - Vitacura, R.Metropolitana",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo/a Médico – 4° turno, Laboratorio Clínico – Tomé, Región del Biobío",
-     "ubicacion": "Tomé, Bíobío",
+     "titulo": "Técnico en enfermeria, Consulta Medica, Vitacura",
+     "ubicacion": "Santiago - Vitacura, R.Metropolitana",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Técnico en Enfermería Nivel Superior",
-     "ubicacion": "Santiago - Las condes, R.Metropolitana",
+     "titulo": "Tecnólogo Medico Mejillones",
+     "ubicacion": "Mejillones, Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Profesional de Apoyo Técnico",
-     "ubicacion": "Santiago - Estación Central, R.Metropolitana",
+     "titulo": "Ingeniero/ técnico en Equipos médicos",
+     "ubicacion": "Santiago - La Reina, R.Metropolitana",
      "motivo": "perfil"
     },
     {
@@ -64,34 +79,19 @@
      "motivo": "perfil"
     },
     {
-     "titulo": "Tecnólogos(as) Médicos Volantes",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnico en Enfermería Nivel Superior Unidad Toma de Muestras Independencia",
-     "ubicacion": "Santiago - Independencia, R.Metropolitana",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Vendedor/a de Tecnología Full Time 5x2",
-     "ubicacion": "Santiago - Providencia, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnologo Médico en Laboratorio y Oftamología",
-     "ubicacion": "Tomé, Bíobío",
-     "motivo": "exclusion"
-    },
-    {
      "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
      "ubicacion": "Santiago - Las condes, R.Metropolitana",
      "motivo": "perfil"
     },
     {
-     "titulo": "Tecnólogo(a) Médico en Oftalmología",
-     "ubicacion": "Antofagasta, Antofagasta",
-     "motivo": "exclusion"
+     "titulo": "Técnico enfermería Médico Quirúrgico",
+     "ubicacion": "Santiago - Estación Central, R.Metropolitana",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo Médico(a) Turno 7x7 Calama",
+     "ubicacion": "Calama, Antofagasta",
+     "motivo": "zona"
     }
    ]
   },
@@ -173,80 +173,88 @@
    "resultados": 149,
    "errores": [],
    "descartados": {
-    "perfil": 21,
-    "zona": 11,
-    "exclusion": 11,
+    "exclusion": 13,
+    "perfil": 19,
+    "zona": 12,
     "antiguedad": 1
    },
    "muestra": [
     {
-     "titulo": "Auditor Compliance - RedSalud Casa Matriz",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Asesor Cientifico Junior",
-     "ubicacion": "Santiago, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Analista Control de Gestión",
-     "ubicacion": "Huechuraba, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Enfermera/o Jefe - Temuco",
-     "ubicacion": "Temuco, La Araucanía",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Enfermera/o Jefe - Puerto Montt",
-     "ubicacion": "Puerto Montt, Los Lagos",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Enfermera/o Jefe - Osorno",
-     "ubicacion": "Osorno, Los Lagos",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Enfermera/o Jefe - Chillán",
-     "ubicacion": "Chillán, Ñuble",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnico en enfermería - Centro médico",
-     "ubicacion": "La Florida, Metropolitana de Santiago",
+     "titulo": "Tens Pabellón Maternidad Part Time",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Técnico en imagenología",
-     "ubicacion": "La Florida, Metropolitana de Santiago",
+     "titulo": "Tens Urgencia (Part Time)",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Supervisor de Equipamiento Médico y Mobiliario Clínico Concesionado (Santiago)",
-     "ubicacion": "Cerro Navia, Metropolitana de Santiago",
+     "titulo": "Tens Pool Volante (Vacaciones) - Clínica RedSalud Santiago",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Enfermero/a POOL (Vacaciones) - RedSalud Vitacura",
+     "ubicacion": "Vitacura, Metropolitana de Santiago",
      "motivo": "perfil"
     },
     {
-     "titulo": "Jefe(a) de Centro",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "titulo": "Enfermero/a Pool Volante (Vacaciones) - RedSalud Santiago",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
      "motivo": "perfil"
     },
     {
-     "titulo": "Analista Comercial - RedSalud Providencia",
+     "titulo": "Tens Pool Volante (Vacaciones) - RedSalud Providencia",
      "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tens POOL (Vacaciones) - Clínica RedSalud Vitacura",
+     "ubicacion": "Vitacura, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Enfermera(o) Reemplazo / Proyecto Minero Antofagasta",
+     "ubicacion": "Antofagasta, Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Enfermero/a Gestión del Riesgo Clínico - RedSalud Santiago",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
      "motivo": "perfil"
+    },
+    {
+     "titulo": "Tens Uti Quirúrgica ( reemplazo)",
+     "ubicacion": "Recoleta, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Kam Convenios Isapre",
+     "ubicacion": "Recoleta, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Ingeniero (a) Especialista en Administración de Personas 267321-5",
+     "ubicacion": "Antofagasta, Antofagasta",
+     "motivo": "zona"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 0,
+   "resultados": 18,
    "errores": [],
-   "descartados": {},
-   "muestra": []
+   "descartados": {
+    "perfil": 1
+   },
+   "muestra": [
+    {
+     "titulo": "Enfermera(o) Coordinador(a) Médico Quirúgico - Hospital del Trabajador Achs Salud",
+     "ubicacion": "Providencia, RM, Chile",
+     "motivo": "perfil"
+    }
+   ]
   },
   "laborum": {
    "nombre": "Laborum",
@@ -308,20 +316,15 @@
   },
   "bne": {
    "nombre": "Bolsa Nacional de Empleo",
-   "resultados": 8,
+   "resultados": 6,
    "errores": [],
    "descartados": {
-    "exclusion": 4
+    "exclusion": 3
    },
    "muestra": [
     {
      "titulo": "Tecnólogo Médico con mención en Oftalmología - Colina",
      "ubicacion": "Colina, Metropolitana",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico con mención en Oftalmología - Linares",
-     "ubicacion": "Linares, Maule",
      "motivo": "exclusion"
     },
     {
@@ -339,10 +342,10 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 0,
+  "leidas": 3,
   "sin_permiso": 0,
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-11-30T11:34:09+00:00"
+ "rss_chiletrabajos": "2026-12-01T19:15:26+00:00"
 }
