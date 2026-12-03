@@ -1,7 +1,7 @@
 {
  "version": "1.21.1",
- "ultimo_chequeo": "2026-12-03T13:42:57+00:00",
- "nuevos": 2,
+ "ultimo_chequeo": "2026-12-03T18:09:39+00:00",
+ "nuevos": 0,
  "total": 100,
  "palabras_clave": [
   "tecnólogo médico",
@@ -28,11 +28,16 @@
    "resultados": 206,
    "errores": [],
    "descartados": {
-    "perfil": 26,
-    "exclusion": 22,
-    "zona": 19
+    "exclusion": 23,
+    "perfil": 27,
+    "zona": 18
    },
    "muestra": [
+    {
+     "titulo": "Tecnólogos(as) Médicos(as) Laboratorio de Anatomía Patológica",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "exclusion"
+    },
     {
      "titulo": "Técnico soporte en audición equilibrio en equipos medicos y manejo en idioma ingles modalidad remoto",
      "ubicacion": "Santiago Centro, R.Metropolitana",
@@ -87,11 +92,6 @@
      "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
      "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
     }
    ]
   },
@@ -173,25 +173,50 @@
    "resultados": 149,
    "errores": [],
    "descartados": {
-    "exclusion": 10,
-    "perfil": 22,
-    "zona": 12,
+    "perfil": 26,
+    "exclusion": 8,
+    "zona": 10,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Analista Desarrollo de Personas",
+     "ubicacion": "Recoleta, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Jefe (a) de Compensaciones",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Técnico en enfermería - Urgencias",
+     "ubicacion": "La Florida, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Enfermero(a) Clínico(a) - Urgencias",
+     "ubicacion": "La Florida, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Analista Control de Gestión -RedSalud CChC",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Tens UPC Adulto",
      "ubicacion": "La Florida, Metropolitana de Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Enfermera Especialista de Productos",
-     "ubicacion": "Pudahuel, Metropolitana de Santiago",
+     "titulo": "Supervisor (a) de ventas Concepcion",
+     "ubicacion": "Concepción, Biobío",
      "motivo": "perfil"
     },
     {
-     "titulo": "Supervisor (a) de ventas Concepcion",
-     "ubicacion": "Concepción, Biobío",
+     "titulo": "Enfermera Especialista de Productos",
+     "ubicacion": "Pudahuel, Metropolitana de Santiago",
      "motivo": "perfil"
     },
     {
@@ -213,31 +238,6 @@
      "titulo": "COORDINADOR SERVICIOS GENERALES (CARGO VACANTE)",
      "ubicacion": "Temuco, La Araucanía",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "COORDINADOR EQUIPOS MÉDICOS (CARGO VACANTE)",
-     "ubicacion": "Temuco, La Araucanía",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Prácticante Área Logística",
-     "ubicacion": "Viña del Mar, Valparaíso",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "QUÍMICO FARMACÉUTICO (REEMPLAZO VACACIONES) - TEMUCO",
-     "ubicacion": "Temuco, La Araucanía",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "TÉCNICO DE FARMACIA (cargo reemplazo)",
-     "ubicacion": "Temuco, La Araucanía",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Analista de Recursos Humanos",
-     "ubicacion": "Conchalí, Metropolitana de Santiago",
-     "motivo": "perfil"
     }
    ]
   },
@@ -250,8 +250,8 @@
    },
    "muestra": [
     {
-     "titulo": "Category Manager",
-     "ubicacion": "Vitacura, RM, Chile",
+     "titulo": "Asesor Sucursal Vitacura",
+     "ubicacion": "Santiago de Chile, RM, Chile",
      "motivo": "perfil"
     }
    ]
@@ -337,10 +337,10 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 2,
+  "leidas": 0,
   "sin_permiso": 0,
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-03T13:42:57+00:00"
+ "rss_chiletrabajos": "2026-12-03T18:09:39+00:00"
 }
