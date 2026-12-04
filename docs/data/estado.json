@@ -1,6 +1,6 @@
 {
  "version": "1.21.1",
- "ultimo_chequeo": "2026-12-03T18:09:39+00:00",
+ "ultimo_chequeo": "2026-12-04T19:03:45+00:00",
  "nuevos": 0,
  "total": 100,
  "palabras_clave": [
@@ -25,14 +25,29 @@
   },
   "computrabajo": {
    "nombre": "Computrabajo",
-   "resultados": 206,
+   "resultados": 204,
    "errores": [],
    "descartados": {
-    "exclusion": 23,
-    "perfil": 27,
-    "zona": 18
+    "zona": 18,
+    "perfil": 29,
+    "exclusion": 20
    },
    "muestra": [
+    {
+     "titulo": "Tecnólogo/a Médico/a",
+     "ubicacion": "Mejillones, Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "tecnólogo médico",
+     "ubicacion": "Mejillones, Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
+     "ubicacion": "Santiago - Las condes, R.Metropolitana",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Tecnólogos(as) Médicos(as) Laboratorio de Anatomía Patológica",
      "ubicacion": "Santiago Centro, R.Metropolitana",
@@ -47,11 +62,6 @@
      "titulo": "Buscamos Técnico en enfermería Médico Quirúrgico",
      "ubicacion": "Santiago - Estación Central, R.Metropolitana",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
-     "ubicacion": "Santiago - Las condes, R.Metropolitana",
-     "motivo": "perfil"
     },
     {
      "titulo": "Tecnólogo/a Médico/a Mejillones",
@@ -82,16 +92,6 @@
      "titulo": "Tecnólogo Medico Mejillones",
      "ubicacion": "Mejillones, Antofagasta",
      "motivo": "zona"
-    },
-    {
-     "titulo": "Ingeniero/ técnico en Equipos médicos",
-     "ubicacion": "Santiago - La Reina, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "exclusion"
     }
    ]
   },
@@ -173,85 +173,85 @@
    "resultados": 149,
    "errores": [],
    "descartados": {
-    "perfil": 26,
-    "exclusion": 8,
-    "zona": 10,
+    "exclusion": 12,
+    "perfil": 15,
+    "zona": 18,
     "antiguedad": 1
    },
    "muestra": [
     {
-     "titulo": "Analista Desarrollo de Personas",
-     "ubicacion": "Recoleta, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Jefe (a) de Compensaciones",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnico en enfermería - Urgencias",
-     "ubicacion": "La Florida, Metropolitana de Santiago",
+     "titulo": "Tens Pool Volante (Vacaciones) - Clínica RedSalud Santiago",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Enfermero(a) Clínico(a) - Urgencias",
-     "ubicacion": "La Florida, Metropolitana de Santiago",
+     "titulo": "Enfermero/a Pool Volante (Vacaciones) - RedSalud Santiago",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
      "motivo": "perfil"
     },
     {
-     "titulo": "Analista Control de Gestión -RedSalud CChC",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tens UPC Adulto",
-     "ubicacion": "La Florida, Metropolitana de Santiago",
+     "titulo": "Tens POOL (Vacaciones) - Clínica RedSalud Vitacura",
+     "ubicacion": "Vitacura, Metropolitana de Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Supervisor (a) de ventas Concepcion",
-     "ubicacion": "Concepción, Biobío",
+     "titulo": "Enfermero/a POOL (Vacaciones) - RedSalud Vitacura",
+     "ubicacion": "Vitacura, Metropolitana de Santiago",
      "motivo": "perfil"
     },
     {
-     "titulo": "Enfermera Especialista de Productos",
-     "ubicacion": "Pudahuel, Metropolitana de Santiago",
-     "motivo": "perfil"
+     "titulo": "Tens Pool Volante (Vacaciones) - RedSalud Providencia",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "Jefe de Oficina Técnica - Edificio Medico (Viña del Mar)",
-     "ubicacion": "Viña del Mar, Valparaíso",
+     "titulo": "Supervisor de Planta Lechada de Cal - Mineria",
+     "ubicacion": "Iquique, Tarapacá",
      "motivo": "zona"
     },
     {
-     "titulo": "Supervisor (a) de ventas",
+     "titulo": "Analista Control de Gestión Clínica RedSalud Vitacura",
+     "ubicacion": "Vitacura, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Jefe preventa de ciberseguridad",
      "ubicacion": "Santiago, Metropolitana de Santiago",
      "motivo": "perfil"
     },
     {
-     "titulo": "Líder de Abastecimiento Reemplazo de Licencia Médica",
-     "ubicacion": "Las Condes, Metropolitana de Santiago",
-     "motivo": "perfil"
+     "titulo": "Convocatoria Tens",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "COORDINADOR SERVICIOS GENERALES (CARGO VACANTE)",
-     "ubicacion": "Temuco, La Araucanía",
+     "titulo": "Tens MQ (Part Time)",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Coordinador(a) de Presupuesto",
+     "ubicacion": "Antofagasta, Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Analista Desarrollo de Personas",
+     "ubicacion": "Recoleta, Metropolitana de Santiago",
      "motivo": "perfil"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 20,
+   "resultados": 18,
    "errores": [],
    "descartados": {
     "perfil": 1
    },
    "muestra": [
     {
-     "titulo": "Asesor Sucursal Vitacura",
-     "ubicacion": "Santiago de Chile, RM, Chile",
+     "titulo": "Representante de Ventas – Dispositivos Médicos (sin experiencia, te formamos)",
+     "ubicacion": "Las Condes, RM, Chile",
      "motivo": "perfil"
     }
    ]
@@ -342,5 +342,5 @@
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-03T18:09:39+00:00"
+ "rss_chiletrabajos": "2026-12-04T19:03:45+00:00"
 }
