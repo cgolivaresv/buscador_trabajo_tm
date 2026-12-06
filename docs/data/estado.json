@@ -1,6 +1,6 @@
 {
  "version": "1.21.1",
- "ultimo_chequeo": "2026-12-06T00:58:59+00:00",
+ "ultimo_chequeo": "2026-12-06T18:44:21+00:00",
  "nuevos": 0,
  "total": 101,
  "palabras_clave": [
@@ -28,14 +28,19 @@
    "resultados": 196,
    "errores": [],
    "descartados": {
-    "exclusion": 20,
-    "perfil": 27,
-    "zona": 18
+    "perfil": 25,
+    "exclusion": 21,
+    "zona": 19
    },
    "muestra": [
     {
-     "titulo": "Técnologo Médico en Laboratorio y Oftamología",
-     "ubicacion": "Tomé, Bíobío",
+     "titulo": "Tecnólogos(as) Médicos Volantes",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Técnico en Enfermería Nivel Superior Unidad Toma de Muestras Independencia",
+     "ubicacion": "Santiago - Independencia, R.Metropolitana",
      "motivo": "exclusion"
     },
     {
@@ -49,7 +54,17 @@
      "motivo": "exclusion"
     },
     {
+     "titulo": "Técnologo Médico en Laboratorio y Oftamología",
+     "ubicacion": "Tomé, Bíobío",
+     "motivo": "exclusion"
+    },
+    {
      "titulo": "Tecnólogo/a Médico/a",
+     "ubicacion": "Mejillones, Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "tecnólogo médico",
      "ubicacion": "Mejillones, Antofagasta",
      "motivo": "zona"
     },
@@ -57,11 +72,6 @@
      "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
      "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "tecnólogo médico",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
     },
     {
      "titulo": "Tecnólogos(as) Médicos(as) Laboratorio de Anatomía Patológica",
@@ -79,17 +89,7 @@
      "motivo": "perfil"
     },
     {
-     "titulo": "Buscamos Técnico en enfermería Médico Quirúrgico",
-     "ubicacion": "Santiago - Estación Central, R.Metropolitana",
-     "motivo": "exclusion"
-    },
-    {
      "titulo": "Tecnólogo/a Médico/a Mejillones",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogos(as) Médicos",
      "ubicacion": "Mejillones, Antofagasta",
      "motivo": "zona"
     }
@@ -185,14 +185,19 @@
      "motivo": "perfil"
     },
     {
+     "titulo": "Tens Pool Volante (Vacaciones) - Clínica RedSalud Santiago",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
      "titulo": "Tens POOL (Vacaciones) - Clínica RedSalud Vitacura",
      "ubicacion": "Vitacura, Metropolitana de Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tens Pool Volante (Vacaciones) - Clínica RedSalud Santiago",
+     "titulo": "Enfermero/a Pool Volante (Vacaciones) - RedSalud Santiago",
      "ubicacion": "Estación Central, Metropolitana de Santiago",
-     "motivo": "exclusion"
+     "motivo": "perfil"
     },
     {
      "titulo": "Tens Pool Volante (Vacaciones) - RedSalud Providencia",
@@ -202,11 +207,6 @@
     {
      "titulo": "Enfermero/a POOL (Vacaciones) - RedSalud Vitacura",
      "ubicacion": "Vitacura, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Enfermero/a Pool Volante (Vacaciones) - RedSalud Santiago",
-     "ubicacion": "Estación Central, Metropolitana de Santiago",
      "motivo": "perfil"
     },
     {
@@ -243,7 +243,7 @@
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 10,
+   "resultados": 5,
    "errores": [],
    "descartados": {
     "perfil": 1
@@ -342,5 +342,5 @@
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-06T00:58:59+00:00"
+ "rss_chiletrabajos": "2026-12-06T18:44:21+00:00"
 }
