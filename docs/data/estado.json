@@ -1,7 +1,7 @@
 {
  "version": "1.21.1",
- "ultimo_chequeo": "2026-12-05T19:15:05+00:00",
- "nuevos": 1,
+ "ultimo_chequeo": "2026-12-06T00:58:59+00:00",
+ "nuevos": 0,
  "total": 101,
  "palabras_clave": [
   "tecnólogo médico",
@@ -30,7 +30,7 @@
    "descartados": {
     "exclusion": 20,
     "perfil": 27,
-    "zona": 19
+    "zona": 18
    },
    "muestra": [
     {
@@ -337,10 +337,10 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 1,
+  "leidas": 0,
   "sin_permiso": 0,
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-05T19:15:05+00:00"
+ "rss_chiletrabajos": "2026-12-06T00:58:59+00:00"
 }
