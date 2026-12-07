@@ -1,8 +1,8 @@
 {
  "version": "1.21.1",
- "ultimo_chequeo": "2026-12-07T01:12:30+00:00",
- "nuevos": 0,
- "total": 101,
+ "ultimo_chequeo": "2026-12-07T23:50:01+00:00",
+ "nuevos": 1,
+ "total": 102,
  "palabras_clave": [
   "tecnólogo médico",
   "tecnólogo médico resonancia",
@@ -25,14 +25,34 @@
   },
   "computrabajo": {
    "nombre": "Computrabajo",
-   "resultados": 196,
+   "resultados": 194,
    "errores": [],
    "descartados": {
-    "perfil": 25,
-    "exclusion": 21,
-    "zona": 20
+    "zona": 25,
+    "exclusion": 22,
+    "perfil": 20
    },
    "muestra": [
+    {
+     "titulo": "Tecnólogo Medico UTM, Antofagasta",
+     "ubicacion": "Antofagasta, Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "tecnólogo médico",
+     "ubicacion": "Mejillones, Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Técnico en Enfermería Nivel Superior",
+     "ubicacion": "Santiago - Las condes, R.Metropolitana",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
+     "ubicacion": "Santiago - Las condes, R.Metropolitana",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
      "ubicacion": "Santiago Centro, R.Metropolitana",
@@ -69,29 +89,9 @@
      "motivo": "zona"
     },
     {
-     "titulo": "tecnólogo médico",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "exclusion"
-    },
-    {
      "titulo": "Tecnólogos(as) Médicos(as) Laboratorio de Anatomía Patológica",
      "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
-     "ubicacion": "Santiago - Las condes, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnico soporte en audición equilibrio en equipos medicos y manejo en idioma ingles modalidad remoto",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
     }
    ]
   },
@@ -170,95 +170,95 @@
   },
   "trabajando": {
    "nombre": "Trabajando.cl",
-   "resultados": 143,
+   "resultados": 151,
    "errores": [],
    "descartados": {
-    "perfil": 15,
-    "exclusion": 12,
-    "zona": 17,
+    "perfil": 17,
+    "exclusion": 16,
+    "zona": 12,
     "antiguedad": 1
    },
    "muestra": [
     {
-     "titulo": "Director(a) Programa de Continuidad Advance Licenciatura en Ciencias de La Salud, Jornada Completa Mixta (Diur/Vesp), Casa Central (Oferta Inclusiva)",
-     "ubicacion": "Las Condes, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tens Pool Volante (Vacaciones) - Clínica RedSalud Santiago",
-     "ubicacion": "Estación Central, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tens POOL (Vacaciones) - Clínica RedSalud Vitacura",
-     "ubicacion": "Vitacura, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Enfermero/a Pool Volante (Vacaciones) - RedSalud Santiago",
-     "ubicacion": "Estación Central, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tens Pool Volante (Vacaciones) - RedSalud Providencia",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Enfermero/a POOL (Vacaciones) - RedSalud Vitacura",
+     "titulo": "Ejecutivo Producto Corporativo",
      "ubicacion": "Vitacura, Metropolitana de Santiago",
      "motivo": "perfil"
     },
     {
-     "titulo": "Supervisor de Planta Lechada de Cal - Mineria",
-     "ubicacion": "Iquique, Tarapacá",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Analista Control de Gestión Clínica RedSalud Vitacura",
-     "ubicacion": "Vitacura, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Jefe preventa de ciberseguridad",
+     "titulo": "Técnico de Instalación y Mantenimiento GPS",
      "ubicacion": "Santiago, Metropolitana de Santiago",
      "motivo": "perfil"
     },
     {
-     "titulo": "Convocatoria Tens",
-     "ubicacion": "Estación Central, Metropolitana de Santiago",
+     "titulo": "Químico Farmacéutico Oncología - RedSalud Vitacura",
+     "ubicacion": "Vitacura, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Coordinador (a) de Remuneraciones - Reemplazo licencia médica",
+     "ubicacion": "Las Condes, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo Médico Mención Oftalmología 20 hrs - Temuco",
+     "ubicacion": "Temuco, La Araucanía",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tens MQ (Part Time)",
-     "ubicacion": "Estación Central, Metropolitana de Santiago",
+     "titulo": "Tecnólogo Médico Mención Oftalmología Part Time 20 hrs - Calama",
+     "ubicacion": "Calama, Antofagasta",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Coordinador(a) de Presupuesto",
-     "ubicacion": "Antofagasta, Antofagasta",
-     "motivo": "zona"
+     "titulo": "Práctica Profesional Remuneraciones",
+     "ubicacion": "Las Condes, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Ejecutivo de Venta Automotriz - Concepción",
+     "ubicacion": "Concepción, Biobío",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Lo Barnechea",
+     "ubicacion": "Lo Barnechea, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Temuco",
+     "ubicacion": "Temuco, La Araucanía",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Viña del Mar",
+     "ubicacion": "Viña del Mar, Valparaíso",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - San Miguel",
+     "ubicacion": "San Miguel, Metropolitana de Santiago",
+     "motivo": "exclusion"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 3,
+   "resultados": 7,
    "errores": [],
    "descartados": {
-    "perfil": 1
+    "exclusion": 1
    },
    "muestra": [
     {
-     "titulo": "Tecnologa/o Medico",
+     "titulo": "Implementador/a de Laboratorio Clínico Full time",
      "ubicacion": "Santiago de Chile, RM, Chile",
-     "motivo": "perfil"
+     "motivo": "exclusion"
     }
    ]
   },
   "laborum": {
    "nombre": "Laborum",
-   "resultados": 61,
+   "resultados": 65,
    "errores": [],
    "descartados": {
     "zona": 4,
@@ -337,10 +337,10 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 0,
+  "leidas": 1,
   "sin_permiso": 0,
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-07T01:12:30+00:00"
+ "rss_chiletrabajos": "2026-12-07T23:50:01+00:00"
 }
