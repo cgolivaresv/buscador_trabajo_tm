@@ -1,6 +1,6 @@
 {
  "version": "1.21.1",
- "ultimo_chequeo": "2026-12-06T18:44:21+00:00",
+ "ultimo_chequeo": "2026-12-07T01:12:30+00:00",
  "nuevos": 0,
  "total": 101,
  "palabras_clave": [
@@ -30,9 +30,14 @@
    "descartados": {
     "perfil": 25,
     "exclusion": 21,
-    "zona": 19
+    "zona": 20
    },
    "muestra": [
+    {
+     "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Tecnólogos(as) Médicos Volantes",
      "ubicacion": "Santiago Centro, R.Metropolitana",
@@ -87,11 +92,6 @@
      "titulo": "Técnico soporte en audición equilibrio en equipos medicos y manejo en idioma ingles modalidad remoto",
      "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogo/a Médico/a Mejillones",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
     }
    ]
   },
@@ -243,7 +243,7 @@
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 5,
+   "resultados": 3,
    "errores": [],
    "descartados": {
     "perfil": 1
@@ -342,5 +342,5 @@
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-06T18:44:21+00:00"
+ "rss_chiletrabajos": "2026-12-07T01:12:30+00:00"
 }
