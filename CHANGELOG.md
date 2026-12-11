@@ -7,7 +7,7 @@ La versión aparece al pie de la página: **Página** es la versión de `docs/in
 - Un aviso admitido no desaparece al cumplir 48 horas: sigue visible mientras esté abierto.
 
 ## 1.22.1 · 2026-12-11
-- Chequeos cada 2 horas en vez de cada hora: 7:17, 9:17 … 21:17 (hora de Chile), 8 al día. El horario de respaldo de GitHub quedó igual.
+- Chequeos cada 2 horas en vez de cada hora: 7:17, 9:17 … 21:17 (hora de Chile), 8 al día. El horario de respaldo de GitHub también pasó a cada 2 horas.
 
 ## 1.22.0 · 2026-12-11
 - Reloj de chequeos: desde el 23-nov GitHub ejecutaba el horario programado solo 1 a 3 veces al día (lo hace con las cuentas gratuitas cuando sus servidores están cargados). Un nuevo flujo, "Reloj de chequeos", lanza "Buscar avisos" cada hora (minuto 17, de 7:00 a 22:00 en Chile) y se relanza a sí mismo cada ~5 horas; los lanzamientos internos no sufren ese recorte. El horario de GitHub queda como respaldo.
