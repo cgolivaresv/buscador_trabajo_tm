@@ -4,7 +4,7 @@ name: Reloj de chequeos
 # ("schedule") cuando sus servidores están cargados: desde el 23-nov corría el
 # chequeo 1 a 3 veces al día en vez de cada hora. Los lanzamientos manuales o por
 # API no sufren ese recorte. Este flujo hace de reloj: lanza "Buscar avisos" cada
-# hora (minuto 17, de 7:00 a 22:00 en Chile) durante ~5 horas y, al terminar, se
+# 2 horas (minuto 17 de las horas impares, 7:17 a 21:17 en Chile) durante ~5 horas y, al terminar, se
 # vuelve a lanzar a sí mismo. Su propio "schedule" solo sirve de respaldo para
 # reiniciarlo si la cadena se corta; si ya hay un reloj corriendo, el nuevo espera.
 
@@ -21,7 +21,7 @@ permissions:
 
 concurrency:
   group: reloj-de-chequeos
-  cancel-in-progress: false
+  cancel-in-progress: true    # un reloj nuevo reemplaza al anterior
 
 jobs:
   reloj:
@@ -31,11 +31,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
     steps:
-      - name: Primer chequeo inmediato (solo al instalar o cambiar el reloj)
-        if: github.event_name == 'push'
-        run: gh workflow run buscar.yml -f origen=reloj
-
-      - name: Lanzar el chequeo cada hora (durante ~5 horas)
+      - name: Lanzar el chequeo cada 2 horas (durante ~5 horas)
         run: |
           fin=$(( $(date +%s) + 5*3600 ))
           while :; do
@@ -45,12 +41,12 @@ jobs:
             [ $(( $(date +%s) + espera )) -gt "$fin" ] && break
             sleep "$espera"
             h=$(TZ=America/Santiago date +%-H)
-            if [ "$h" -ge 7 ] && [ "$h" -le 22 ]; then
+            if [ "$h" -ge 7 ] && [ "$h" -le 22 ] && [ $((h % 2)) -eq 1 ]; then
               gh workflow run buscar.yml -f origen=reloj \
                 && echo "Chequeo lanzado: $(TZ=America/Santiago date '+%d-%m %H:%M') (Chile)" \
                 || echo "::warning::No se pudo lanzar el chequeo"
             else
-              echo "Fuera de horario ($h:17 en Chile): sin chequeo"
+              echo "Sin chequeo a las $h:17 (Chile): solo horas impares de 7 a 21"
             fi
           done
 

@@ -6,7 +6,7 @@ on:
     # entre UTC-3 (verano) y UTC-4 (invierno), así que se cubren ambos horarios y el
     # paso "Revisar horario" descarta lo que cae fuera de rango. Minuto 17 para evitar
     # la congestión de la hora en punto.
-    - cron: "17 0-2,10-23 * * *"
+    - cron: "17 0,10,12,14,16,18,20,22 * * *"
   workflow_dispatch:          # botón "Run workflow" (manual) o el flujo "Reloj de chequeos"
     inputs:
       origen:
