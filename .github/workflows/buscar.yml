@@ -7,7 +7,11 @@ on:
     # paso "Revisar horario" descarta lo que cae fuera de rango. Minuto 17 para evitar
     # la congestión de la hora en punto.
     - cron: "17 0-2,10-23 * * *"
-  workflow_dispatch:          # botón "Run workflow" para ejecutarlo a mano
+  workflow_dispatch:          # botón "Run workflow" (manual) o el flujo "Reloj de chequeos"
+    inputs:
+      origen:
+        description: "Quién lo lanza: manual (corre a cualquier hora) o reloj (respeta 7:00-22:00)"
+        default: manual
 
 permissions:
   contents: write
@@ -26,7 +30,9 @@ jobs:
         id: horario
         run: |
           h=$(TZ=America/Santiago date +%-H)
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || { [ "$h" -ge 7 ] && [ "$h" -le 22 ]; }; then
+          manual=0
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.origen }}" != "reloj" ]; then manual=1; fi
+          if [ "$manual" = "1" ] || { [ "$h" -ge 7 ] && [ "$h" -le 22 ]; }; then
             echo "correr=1" >> "$GITHUB_OUTPUT"
           else
             echo "Son las $h:xx en Chile, fuera del horario de chequeo."

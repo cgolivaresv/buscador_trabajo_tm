@@ -1,0 +1,59 @@
+name: Reloj de chequeos
+
+# En cuentas gratuitas GitHub atrasa o descarta las ejecuciones programadas
+# ("schedule") cuando sus servidores están cargados: desde el 23-nov corría el
+# chequeo 1 a 3 veces al día en vez de cada hora. Los lanzamientos manuales o por
+# API no sufren ese recorte. Este flujo hace de reloj: lanza "Buscar avisos" cada
+# hora (minuto 17, de 7:00 a 22:00 en Chile) durante ~5 horas y, al terminar, se
+# vuelve a lanzar a sí mismo. Su propio "schedule" solo sirve de respaldo para
+# reiniciarlo si la cadena se corta; si ya hay un reloj corriendo, el nuevo espera.
+
+on:
+  push:
+    paths: [".github/workflows/reloj.yml"]   # al cambiar este archivo, arranca solo
+  schedule:
+    - cron: "41 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: reloj-de-chequeos
+  cancel-in-progress: false
+
+jobs:
+  reloj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Primer chequeo inmediato (solo al instalar o cambiar el reloj)
+        if: github.event_name == 'push'
+        run: gh workflow run buscar.yml -f origen=reloj
+
+      - name: Lanzar el chequeo cada hora (durante ~5 horas)
+        run: |
+          fin=$(( $(date +%s) + 5*3600 ))
+          while :; do
+            m=$(date +%-M); s=$(date +%-S)
+            espera=$(( ((17 - m + 60) % 60) * 60 - s ))
+            [ "$espera" -le 0 ] && espera=$(( espera + 3600 ))
+            [ $(( $(date +%s) + espera )) -gt "$fin" ] && break
+            sleep "$espera"
+            h=$(TZ=America/Santiago date +%-H)
+            if [ "$h" -ge 7 ] && [ "$h" -le 22 ]; then
+              gh workflow run buscar.yml -f origen=reloj \
+                && echo "Chequeo lanzado: $(TZ=America/Santiago date '+%d-%m %H:%M') (Chile)" \
+                || echo "::warning::No se pudo lanzar el chequeo"
+            else
+              echo "Fuera de horario ($h:17 en Chile): sin chequeo"
+            fi
+          done
+
+      - name: Relevo (lanzar el siguiente reloj)
+        if: ${{ !cancelled() }}
+        run: gh workflow run reloj.yml
