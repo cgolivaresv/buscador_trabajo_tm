@@ -1,8 +1,8 @@
 {
- "version": "1.21.1",
- "ultimo_chequeo": "2026-12-10T15:23:02+00:00",
- "nuevos": 0,
- "total": 102,
+ "version": "1.22.0",
+ "ultimo_chequeo": "2026-12-11T15:28:02+00:00",
+ "nuevos": 5,
+ "total": 107,
  "palabras_clave": [
   "tecnólogo médico",
   "tecnólogo médico resonancia",
@@ -28,11 +28,36 @@
    "resultados": 192,
    "errores": [],
    "descartados": {
-    "perfil": 28,
-    "exclusion": 21,
-    "zona": 20
+    "perfil": 30,
+    "zona": 20,
+    "exclusion": 21
    },
    "muestra": [
+    {
+     "titulo": "Jefe/a Técnico de Calidad Reemplazo Licencia Médica Santiago",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "tecnólogo médico",
+     "ubicacion": "Mejillones, Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
+     "ubicacion": "Santiago - Las condes, R.Metropolitana",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogos(as) Médicos(as) Laboratorio de Anatomía Patológica",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Técnico en equipos médicos de audición y equilibrio con manejo en idioma ingles modalidad remoto",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Técnico enfermería Médico Quirúrgico",
      "ubicacion": "Santiago - Estación Central, R.Metropolitana",
@@ -45,11 +70,6 @@
     },
     {
      "titulo": "Tecnólogo/a Medico Mejillones",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "tecnólogo médico",
      "ubicacion": "Mejillones, Antofagasta",
      "motivo": "zona"
     },
@@ -69,47 +89,32 @@
      "motivo": "perfil"
     },
     {
-     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
-     "ubicacion": "Santiago - Las condes, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
      "titulo": "Técnico en enfermeria, Consulta Medica, Vitacura",
      "ubicacion": "Santiago - Vitacura, R.Metropolitana",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogo Médico(a) Turno 7x7 Calama",
-     "ubicacion": "Calama, Antofagasta",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Medico UTM, Antofagasta",
-     "ubicacion": "Antofagasta, Antofagasta",
-     "motivo": "zona"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 151,
+   "resultados": 154,
    "errores": [],
    "descartados": {
-    "exclusion": 26,
-    "antiguedad": 18,
-    "zona": 12,
-    "perfil": 3
+    "exclusion": 23,
+    "perfil": 5,
+    "antiguedad": 19,
+    "zona": 13
    },
    "muestra": [
     {
      "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
+     "ubicacion": "Valdivia",
+     "motivo": "perfil"
     },
     {
      "titulo": "Tecnólogo/a Médico ECOCARDIOGRAMA",
@@ -137,6 +142,11 @@
      "motivo": "antiguedad"
     },
     {
+     "titulo": "Tecnólogo Médico Nueva Toltén",
+     "ubicacion": "Temuco",
+     "motivo": "antiguedad"
+    },
+    {
      "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
      "ubicacion": "Talca",
      "motivo": "exclusion"
@@ -152,19 +162,9 @@
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo médico (REEMPLAZO)",
-     "ubicacion": "Valparaíso",
+     "titulo": "Tecnólogo/a Medico Mejillones",
+     "ubicacion": "Antofagasta",
      "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo médico",
-     "ubicacion": "Santiago",
-     "motivo": "antiguedad"
-    },
-    {
-     "titulo": "Tecnólogo Médico mención Oftalmología ? Reemplazo ? Punta Arenas",
-     "ubicacion": "Punta Arenas",
-     "motivo": "exclusion"
     }
    ]
   },
@@ -173,113 +173,136 @@
    "resultados": 151,
    "errores": [],
    "descartados": {
-    "zona": 13,
-    "exclusion": 12,
-    "perfil": 20,
+    "perfil": 23,
+    "exclusion": 10,
+    "zona": 12,
     "antiguedad": 1
    },
    "muestra": [
     {
-     "titulo": "Paramédico / Proyecto Minero Antofagasta",
-     "ubicacion": "Antofagasta, Antofagasta",
-     "motivo": "zona"
+     "titulo": "Líder Gestión Operacional GRD - RedSalud Vitacura",
+     "ubicacion": "Vitacura, Metropolitana de Santiago",
+     "motivo": "perfil"
     },
     {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Lo Barnechea",
+     "titulo": "Jefe(a) de Control de Gestión",
+     "ubicacion": "Recoleta, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Gerente/a de Operaciones",
+     "ubicacion": "Talcahuano, Biobío",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Jefe de Pagos Médicos - Finanzas",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Experto Agentes IA",
+     "ubicacion": "Santiago, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Operador de Autoclave - La Dehesa",
+     "ubicacion": "Lo Barnechea, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Práctica Ingeniería Prevención de Riesgos - RedSalud Providencia",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Prevencionista de riesgos rubro Telecomunicaciones (Reemplazo Licencia médica)",
+     "ubicacion": "Concepción, Biobío",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Analista Negocio Ambulatorio - RedSalud CChC",
+     "ubicacion": "Santiago, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo Médico / banco de Sangre / Reemplazo / Proyecto Minero Antofagasta",
+     "ubicacion": "Antofagasta, Antofagasta",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "TENS Anestesia / Clínica MEDS La Dehesa",
      "ubicacion": "Lo Barnechea, Metropolitana de Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tens Urgencia (Part Time)",
-     "ubicacion": "Recoleta, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Técnico de Equipos Médicos Senior reemplazo licencia prolongada",
-     "ubicacion": "Recoleta, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tens Diálisis",
-     "ubicacion": "Recoleta, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tens Médico Quirúrgico (Reemplazo)",
-     "ubicacion": "Recoleta, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tens Uti Quirúrgica ( reemplazo)",
-     "ubicacion": "Recoleta, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Ejecutivo de Venta Automotriz Nuevos - Mall Plaza Oeste",
-     "ubicacion": "Cerrillos, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Director(a) Programa de Continuidad Advance Licenciatura en Ciencias de La Salud, Jornada Completa Mixta (Diur/Vesp), Casa Central (Oferta Inclusiva)",
-     "ubicacion": "Las Condes, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Alumno en Práctica Inteligencia de negocios",
-     "ubicacion": "Recoleta, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "TRABAJADOR/A SOCIAL FAE PRO TALCA 2",
-     "ubicacion": "Talca, Maule",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Enfermera Especialista de Productos",
-     "ubicacion": "Pudahuel, Metropolitana de Santiago",
+     "titulo": "Quimico farmacéutico",
+     "ubicacion": "Independencia, Metropolitana de Santiago",
      "motivo": "perfil"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 18,
+   "resultados": 3,
    "errores": [],
    "descartados": {
     "perfil": 1
    },
    "muestra": [
     {
-     "titulo": "TECNICO/A EN ENFERMERIA MQ, OMIL DE SAN RAMON",
-     "ubicacion": "Estación Central, RM, Chile",
+     "titulo": "Supervisor de medio ambiente",
+     "ubicacion": "Puerto Varas, LL, Chile",
      "motivo": "perfil"
     }
    ]
   },
   "laborum": {
    "nombre": "Laborum",
-   "resultados": 0,
-   "errores": [
-    "«tecnólogo médico»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/empleos-busqueda-tecn%C3%B3logo-m%C3%A9dico.html",
-    "«tecnologo medico»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«resonancia magnética»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«resonancia magnetica»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico radiología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico radiologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«especialista de aplicaciones»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«coordinador imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«coordinador imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«jefe imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«jefe imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES"
-   ],
-   "descartados": {},
-   "muestra": []
+   "resultados": 67,
+   "errores": [],
+   "descartados": {
+    "zona": 3,
+    "exclusion": 2,
+    "antiguedad": 1,
+    "perfil": 1
+   },
+   "muestra": [
+    {
+     "titulo": "Tecnólogo/a Médico/a Imágenes - La serena",
+     "ubicacion": "La Serena, Región IV",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico/a de Resonancia Magnética - Iquique",
+     "ubicacion": "Iquique, Región I",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo(a) Médico en Oftalmología",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "REEMPLAZO BIOQUIMICO O TECNOLOGO MEDICO",
+     "ubicacion": "Santiago de Chile, Región Metropolitana",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "Fonoaudiólogo/a y/o Tecnólogo Médico Otorrinolaringología - Concepción",
+     "ubicacion": "Concepción, Región VIII",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Imagenología - Clínica",
+     "ubicacion": "San Antonio, Región V",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Especialista de Desarrollo de Aplicaciones - PwC Chile",
+     "ubicacion": "Las Condes, Región Metropolitana",
+     "motivo": "perfil"
+    }
+   ]
   },
   "bne": {
    "nombre": "Bolsa Nacional de Empleo",
@@ -309,10 +332,10 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 0,
+  "leidas": 5,
   "sin_permiso": 0,
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-10T15:23:02+00:00"
+ "rss_chiletrabajos": "2026-12-11T15:28:02+00:00"
 }
