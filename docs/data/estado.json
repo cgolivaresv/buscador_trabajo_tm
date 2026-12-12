@@ -1,8 +1,8 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-12T14:17:18+00:00",
- "nuevos": 0,
- "total": 108,
+ "ultimo_chequeo": "2026-12-12T16:17:18+00:00",
+ "nuevos": 1,
+ "total": 109,
  "palabras_clave": [
   "tecnólogo médico",
   "tecnólogo médico resonancia",
@@ -97,19 +97,59 @@
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 154,
+   "resultados": 241,
    "errores": [],
    "descartados": {
-    "exclusion": 23,
-    "perfil": 5,
-    "antiguedad": 19,
-    "zona": 13
+    "exclusion": 16,
+    "perfil": 15,
+    "zona": 20,
+    "antiguedad": 4
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
+     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo de laboratorio médico",
+     "ubicacion": "Puerto montt",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "VENDEDOR(A) OPTICA EN LA UNIÓN",
+     "ubicacion": "La unión",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "VENDEDOR(A) OPTICA EN OSORNO",
+     "ubicacion": "Osorno",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "TECNOLOGO MÉDICO EN OFTALMOLOGÍA",
+     "ubicacion": "Temuco",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "TENS experiencia laboratorio",
+     "ubicacion": "Antofagasta",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Medico - Áreas Preanalítica y…",
+     "ubicacion": "Iquique",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo/a Medico Mejillones",
+     "ubicacion": "Antofagasta",
+     "motivo": "zona"
     },
     {
      "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
@@ -117,54 +157,14 @@
      "motivo": "perfil"
     },
     {
-     "titulo": "Tecnólogo/a Médico ECOCARDIOGRAMA",
-     "ubicacion": "Santiago",
-     "motivo": "antiguedad"
-    },
-    {
-     "titulo": "TECNOLOGO MEDICO CON RESPONSABILIDAD DE DIRECCION TECNICA",
-     "ubicacion": "Curicó",
-     "motivo": "antiguedad"
-    },
-    {
-     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
-     "ubicacion": "Concepción",
-     "motivo": "antiguedad"
-    },
-    {
-     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
-     "ubicacion": "Quillota",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnologo Medico",
-     "ubicacion": "Santiago",
-     "motivo": "antiguedad"
-    },
-    {
-     "titulo": "Tecnólogo Médico Nueva Toltén",
-     "ubicacion": "Temuco",
-     "motivo": "antiguedad"
-    },
-    {
-     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
-     "ubicacion": "Talca",
+     "titulo": "TMO con mención en Oftalmología (Reemplazo…",
+     "ubicacion": "Punta arenas",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico Laboratorio Osorno",
-     "ubicacion": "Osorno",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Las Condes",
+     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS…",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo/a Medico Mejillones",
-     "ubicacion": "Antofagasta",
-     "motivo": "zona"
     }
    ]
   },
@@ -173,8 +173,8 @@
    "resultados": 151,
    "errores": [],
    "descartados": {
-    "zona": 13,
-    "perfil": 25,
+    "zona": 12,
+    "perfil": 26,
     "exclusion": 7,
     "antiguedad": 1
    },
@@ -190,13 +190,13 @@
      "motivo": "perfil"
     },
     {
-     "titulo": "Práctica Profesional Ingeniería para Área Gerencia de Operaciones - Clínica RedSalud Santiago",
-     "ubicacion": "Santiago, Metropolitana de Santiago",
+     "titulo": "Práctica Ciclo de Caja - Clinica RedSalud Providencia",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
      "motivo": "perfil"
     },
     {
-     "titulo": "Práctica Ciclo de Caja - Clinica RedSalud Providencia",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "titulo": "Práctica Profesional Ingeniería para Área Gerencia de Operaciones - Clínica RedSalud Santiago",
+     "ubicacion": "Santiago, Metropolitana de Santiago",
      "motivo": "perfil"
     },
     {
@@ -332,7 +332,7 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 0,
+  "leidas": 1,
   "sin_permiso": 0,
   "errores": 0,
   "subieron_a_prioritario": 0
