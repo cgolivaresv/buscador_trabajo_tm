@@ -1,6 +1,6 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-14T01:57:27+00:00",
+ "ultimo_chequeo": "2026-12-14T10:17:32+00:00",
  "nuevos": 0,
  "total": 110,
  "palabras_clave": [
@@ -28,11 +28,21 @@
    "resultados": 180,
    "errores": [],
    "descartados": {
-    "exclusion": 18,
-    "zona": 17,
-    "perfil": 29
+    "exclusion": 19,
+    "perfil": 27,
+    "zona": 18
    },
    "muestra": [
+    {
+     "titulo": "Técnico en Enfermería Nivel Superior Unidad Toma de Muestras Independencia",
+     "ubicacion": "Santiago - Independencia, R.Metropolitana",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
+     "ubicacion": "Santiago - Las condes, R.Metropolitana",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Técnologo Médico en Laboratorio y Oftamología",
      "ubicacion": "Tomé, Bíobío",
@@ -69,11 +79,6 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
-     "ubicacion": "Santiago - Las condes, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
      "titulo": "Tecnólogos(as) Médicos(as) Laboratorio de Anatomía Patológica",
      "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "exclusion"
@@ -87,79 +92,74 @@
      "titulo": "Técnico enfermería Médico Quirúrgico",
      "ubicacion": "Santiago - Estación Central, R.Metropolitana",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "exclusion"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 229,
+   "resultados": 154,
    "errores": [],
    "descartados": {
-    "exclusion": 13,
-    "zona": 13,
-    "perfil": 21,
-    "antiguedad": 4
+    "exclusion": 23,
+    "perfil": 5,
+    "antiguedad": 19,
+    "zona": 13
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
+     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
+     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
+     "ubicacion": "Valdivia",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico ECOCARDIOGRAMA",
      "ubicacion": "Santiago",
-     "motivo": "exclusion"
+     "motivo": "antiguedad"
     },
     {
-     "titulo": "Tecnólogo de laboratorio médico",
-     "ubicacion": "Puerto montt",
-     "motivo": "exclusion"
+     "titulo": "TECNOLOGO MEDICO CON RESPONSABILIDAD DE DIRECCION TECNICA",
+     "ubicacion": "Curicó",
+     "motivo": "antiguedad"
     },
     {
-     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
+     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
+     "ubicacion": "Concepción",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
+     "ubicacion": "Quillota",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnologo Medico",
+     "ubicacion": "Santiago",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "Tecnólogo Médico Nueva Toltén",
      "ubicacion": "Temuco",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
+     "ubicacion": "Talca",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico con mención en Oftalmología…",
-     "ubicacion": "Colina",
+     "titulo": "Tecnólogo Médico Laboratorio Osorno",
+     "ubicacion": "Osorno",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Coquimbo",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Calama",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Valparaíso",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "TMO con mención en Oftalmología (Reemplazo…",
-     "ubicacion": "Punta arenas",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Las Condes",
+     "ubicacion": "Santiago",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "TENS experiencia laboratorio",
-     "ubicacion": "Antofagasta",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Medico - Áreas Preanalítica y…",
-     "ubicacion": "Iquique",
-     "motivo": "zona"
     },
     {
      "titulo": "Tecnólogo/a Medico Mejillones",
@@ -190,6 +190,11 @@
      "motivo": "perfil"
     },
     {
+     "titulo": "Enfermero/a POOL (Vacaciones) - RedSalud Vitacura",
+     "ubicacion": "Vitacura, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
      "titulo": "Tens Pool Volante (Vacaciones) - Clínica RedSalud Santiago",
      "ubicacion": "Estación Central, Metropolitana de Santiago",
      "motivo": "exclusion"
@@ -198,11 +203,6 @@
      "titulo": "Tens Pool Volante (Vacaciones) - RedSalud Providencia",
      "ubicacion": "Providencia, Metropolitana de Santiago",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Enfermero/a POOL (Vacaciones) - RedSalud Vitacura",
-     "ubicacion": "Vitacura, Metropolitana de Santiago",
-     "motivo": "perfil"
     },
     {
      "titulo": "Tecnólogo Médico Mención Oftalmología Part Time 20 hrs - Calama",
@@ -215,6 +215,11 @@
      "motivo": "exclusion"
     },
     {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Viña del Mar",
+     "ubicacion": "Viña del Mar, Valparaíso",
+     "motivo": "exclusion"
+    },
+    {
      "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Coquimbo",
      "ubicacion": "Coquimbo, Coquimbo",
      "motivo": "exclusion"
@@ -222,11 +227,6 @@
     {
      "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - La Florida",
      "ubicacion": "La Florida, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Viña del Mar",
-     "ubicacion": "Viña del Mar, Valparaíso",
      "motivo": "exclusion"
     },
     {
@@ -275,10 +275,10 @@
   },
   "bne": {
    "nombre": "Bolsa Nacional de Empleo",
-   "resultados": 6,
+   "resultados": 4,
    "errores": [],
    "descartados": {
-    "exclusion": 3
+    "exclusion": 2
    },
    "muestra": [
     {
@@ -288,11 +288,6 @@
     },
     {
      "titulo": "TÉCNICO EN ENFERMERÍA (TENS) - RADIOLOGÍA (REEMPLAZO)",
-     "ubicacion": "Providencia, Metropolitana",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "TÉCNICO EN ENFERMERÍA (TENS) - RESONANCIA MAGNETICA (REEMPLAZO)",
      "ubicacion": "Providencia, Metropolitana",
      "motivo": "exclusion"
     }
@@ -306,5 +301,5 @@
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-13T22:17:27+00:00"
+ "rss_chiletrabajos": "2026-12-14T10:17:32+00:00"
 }
