@@ -1,6 +1,6 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-14T18:17:21+00:00",
+ "ultimo_chequeo": "2026-12-14T20:17:21+00:00",
  "nuevos": 0,
  "total": 112,
  "palabras_clave": [
@@ -25,14 +25,19 @@
   },
   "computrabajo": {
    "nombre": "Computrabajo",
-   "resultados": 180,
+   "resultados": 174,
    "errores": [],
    "descartados": {
-    "perfil": 30,
+    "perfil": 29,
     "exclusion": 19,
-    "zona": 16
+    "zona": 15
    },
    "muestra": [
+    {
+     "titulo": "Especialista de soporte técnico equipamiento medico de audición y equilibrio modalidad online",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Técnico Operativo",
      "ubicacion": "Temuco, Araucanía",
@@ -87,98 +92,118 @@
      "titulo": "tecnólogo médico",
      "ubicacion": "Mejillones, Antofagasta",
      "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogos(as) Médicos(as) Laboratorio de Anatomía Patológica",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "exclusion"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 154,
+   "resultados": 229,
    "errores": [],
    "descartados": {
-    "exclusion": 23,
-    "perfil": 5,
-    "antiguedad": 19,
-    "zona": 13
+    "exclusion": 12,
+    "zona": 16,
+    "perfil": 19,
+    "antiguedad": 4
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
+     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
-     "ubicacion": "Valdivia",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogo/a Médico ECOCARDIOGRAMA",
+     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
      "ubicacion": "Santiago",
-     "motivo": "antiguedad"
+     "motivo": "exclusion"
     },
     {
-     "titulo": "TECNOLOGO MEDICO CON RESPONSABILIDAD DE DIRECCION TECNICA",
-     "ubicacion": "Curicó",
-     "motivo": "antiguedad"
+     "titulo": "Tecnólogo de laboratorio médico",
+     "ubicacion": "Puerto montt",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
-     "ubicacion": "Concepción",
-     "motivo": "antiguedad"
+     "titulo": "Encargado/a de Calidad de Laboratorio",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
-     "ubicacion": "Quillota",
+     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
+     "ubicacion": "Temuco",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Coquimbo",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnologo Medico",
-     "ubicacion": "Santiago",
-     "motivo": "antiguedad"
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Calama",
+     "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo Médico Nueva Toltén",
-     "ubicacion": "Temuco",
-     "motivo": "antiguedad"
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Valparaíso",
+     "motivo": "zona"
     },
     {
-     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
-     "ubicacion": "Talca",
+     "titulo": "TENS experiencia laboratorio",
+     "ubicacion": "Antofagasta",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico Laboratorio Osorno",
-     "ubicacion": "Osorno",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Las Condes",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
+     "titulo": "Tecnólogo Medico - Áreas Preanalítica y…",
+     "ubicacion": "Iquique",
+     "motivo": "zona"
     },
     {
      "titulo": "Tecnólogo/a Medico Mejillones",
      "ubicacion": "Antofagasta",
      "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
+     "ubicacion": "Valdivia",
+     "motivo": "perfil"
     }
    ]
   },
   "trabajando": {
    "nombre": "Trabajando.cl",
-   "resultados": 139,
+   "resultados": 141,
    "errores": [],
    "descartados": {
-    "perfil": 21,
-    "exclusion": 17,
+    "exclusion": 15,
+    "perfil": 24,
     "zona": 7,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "TENS Pool Volante - Clínica RedSalud Santiago",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Enfermero/a Pool Volante - RedSalud Santiago",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo Médico Banco de Sangre - RedSalud Vitacura",
+     "ubicacion": "Vitacura, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Práctica Profesional - Atracción de Talento RedSalud CChC",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Químico Farmacéutico Oncología - RedSalud Vitacura",
+     "ubicacion": "Vitacura, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Enfermero(a) Hospitalización MQ Adulto (Vacaciones)- RedSalud Providencia",
      "ubicacion": "Providencia, Metropolitana de Santiago",
@@ -205,38 +230,13 @@
      "motivo": "exclusion"
     },
     {
-     "titulo": "Enfermero/a Pool Volante (Vacaciones) - RedSalud Santiago",
-     "ubicacion": "Estación Central, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
      "titulo": "Enfermero/a POOL (Vacaciones) - RedSalud Vitacura",
      "ubicacion": "Vitacura, Metropolitana de Santiago",
      "motivo": "perfil"
     },
     {
-     "titulo": "Tens Pool Volante (Vacaciones) - Clínica RedSalud Santiago",
-     "ubicacion": "Estación Central, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
      "titulo": "Tens Pool Volante (Vacaciones) - RedSalud Providencia",
      "ubicacion": "Providencia, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Mención Oftalmología 20 hrs - Temuco",
-     "ubicacion": "Temuco, La Araucanía",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Mención Oftalmología Part Time 20 hrs - Calama",
-     "ubicacion": "Calama, Antofagasta",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Viña del Mar",
-     "ubicacion": "Viña del Mar, Valparaíso",
      "motivo": "exclusion"
     }
    ]
