@@ -1,6 +1,6 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-15T12:17:24+00:00",
+ "ultimo_chequeo": "2026-12-15T14:17:30+00:00",
  "nuevos": 0,
  "total": 112,
  "palabras_clave": [
@@ -29,8 +29,8 @@
    "errores": [],
    "descartados": {
     "exclusion": 19,
-    "perfil": 27,
-    "zona": 17
+    "perfil": 28,
+    "zona": 16
    },
    "muestra": [
     {
@@ -97,96 +97,111 @@
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 229,
+   "resultados": 154,
    "errores": [],
    "descartados": {
-    "exclusion": 12,
-    "zona": 19,
-    "perfil": 18,
-    "antiguedad": 4
+    "exclusion": 23,
+    "perfil": 5,
+    "antiguedad": 19,
+    "zona": 13
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
+     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo de laboratorio médico",
-     "ubicacion": "Puerto montt",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Encargado/a de Calidad de Laboratorio",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
-     "ubicacion": "Temuco",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Coquimbo",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Calama",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Valparaíso",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "TENS experiencia laboratorio",
-     "ubicacion": "Antofagasta",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Medico - Áreas Preanalítica y…",
-     "ubicacion": "Iquique",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo/a Medico Mejillones",
-     "ubicacion": "Antofagasta",
-     "motivo": "zona"
     },
     {
      "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
      "ubicacion": "Valdivia",
      "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico ECOCARDIOGRAMA",
+     "ubicacion": "Santiago",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "TECNOLOGO MEDICO CON RESPONSABILIDAD DE DIRECCION TECNICA",
+     "ubicacion": "Curicó",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
+     "ubicacion": "Concepción",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
+     "ubicacion": "Quillota",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnologo Medico",
+     "ubicacion": "Santiago",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "Tecnólogo Médico Nueva Toltén",
+     "ubicacion": "Temuco",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
+     "ubicacion": "Talca",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Laboratorio Osorno",
+     "ubicacion": "Osorno",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Las Condes",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo/a Medico Mejillones",
+     "ubicacion": "Antofagasta",
+     "motivo": "zona"
     }
    ]
   },
   "trabajando": {
    "nombre": "Trabajando.cl",
-   "resultados": 141,
+   "resultados": 145,
    "errores": [],
    "descartados": {
-    "perfil": 28,
+    "perfil": 29,
     "exclusion": 11,
-    "zona": 7,
+    "zona": 6,
     "antiguedad": 1
    },
    "muestra": [
     {
-     "titulo": "Ejecutivo de Ventas Insumos Médicos | Terreno",
-     "ubicacion": "Cerrillos, Metropolitana de Santiago",
+     "titulo": "Jefe (a) de Compensaciones",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
      "motivo": "perfil"
+    },
+    {
+     "titulo": "Enfermero/a Gestión del Riesgo Clínico - RedSalud Santiago",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tens Resonancia 4° Turno Reemplazo",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "exclusion"
     },
     {
      "titulo": "Sales Support - Reemplazo por licencia prolongada",
      "ubicacion": "Huechuraba, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Ejecutivo de Ventas Insumos Médicos | Terreno",
+     "ubicacion": "Cerrillos, Metropolitana de Santiago",
      "motivo": "perfil"
     },
     {
@@ -223,27 +238,12 @@
      "titulo": "Enfermero/a Pool Volante - RedSalud Santiago",
      "ubicacion": "Estación Central, Metropolitana de Santiago",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogo Médico Banco de Sangre - RedSalud Vitacura",
-     "ubicacion": "Vitacura, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Práctica Profesional - Atracción de Talento RedSalud CChC",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Químico Farmacéutico Oncología - RedSalud Vitacura",
-     "ubicacion": "Vitacura, Metropolitana de Santiago",
-     "motivo": "perfil"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 8,
+   "resultados": 6,
    "errores": [],
    "descartados": {
     "perfil": 1
@@ -258,15 +258,25 @@
   },
   "laborum": {
    "nombre": "Laborum",
-   "resultados": 67,
+   "resultados": 71,
    "errores": [],
    "descartados": {
-    "zona": 3,
+    "zona": 5,
     "exclusion": 2,
     "antiguedad": 1,
     "perfil": 1
    },
    "muestra": [
+    {
+     "titulo": "Tecnólogo Médico – Turnos de Cobertura – Antofagasta",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo Médico con Mención en Morfofisiopatología y Citodiagnóstico – Antofagasta",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "zona"
+    },
     {
      "titulo": "Tecnólogo/a Médico/a Imágenes - La serena",
      "ubicacion": "La Serena, Región IV",
@@ -332,5 +342,5 @@
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-15T10:17:21+00:00"
+ "rss_chiletrabajos": "2026-12-15T14:17:30+00:00"
 }
