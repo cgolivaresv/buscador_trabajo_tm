@@ -1,7 +1,7 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-15T16:17:33+00:00",
- "nuevos": 1,
+ "ultimo_chequeo": "2026-12-15T18:17:29+00:00",
+ "nuevos": 0,
  "total": 113,
  "palabras_clave": [
   "tecnólogo médico",
@@ -25,23 +25,18 @@
   },
   "computrabajo": {
    "nombre": "Computrabajo",
-   "resultados": 174,
+   "resultados": 172,
    "errores": [],
    "descartados": {
-    "exclusion": 19,
-    "perfil": 28,
-    "zona": 16
+    "zona": 16,
+    "perfil": 27,
+    "exclusion": 19
    },
    "muestra": [
     {
-     "titulo": "Técnico en Enfermería Nivel Superior",
-     "ubicacion": "Santiago - Las condes, R.Metropolitana",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Profesional de Apoyo Técnico",
-     "ubicacion": "Santiago - Estación Central, R.Metropolitana",
-     "motivo": "perfil"
+     "titulo": "tecnólogo médico",
+     "ubicacion": "Mejillones, Antofagasta",
+     "motivo": "zona"
     },
     {
      "titulo": "Especialista de soporte técnico equipamiento medico de audición y equilibrio modalidad online",
@@ -51,6 +46,16 @@
     {
      "titulo": "Técnico Operativo",
      "ubicacion": "Temuco, Araucanía",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Técnico en Enfermería Nivel Superior",
+     "ubicacion": "Santiago - Las condes, R.Metropolitana",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Profesional de Apoyo Técnico",
+     "ubicacion": "Santiago - Estación Central, R.Metropolitana",
      "motivo": "perfil"
     },
     {
@@ -84,87 +89,82 @@
      "motivo": "perfil"
     },
     {
-     "titulo": "Tecnologa/o Medico",
-     "ubicacion": "Santiago - Ñuñoa, R.Metropolitana",
+     "titulo": "Técnico en equipos médicos de audición y equilibrio con manejo en idioma ingles modalidad remoto",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnico en enfermeria, Consulta Medica, Vitacura",
-     "ubicacion": "Santiago - Vitacura, R.Metropolitana",
-     "motivo": "exclusion"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 229,
+   "resultados": 154,
    "errores": [],
    "descartados": {
-    "exclusion": 12,
-    "zona": 17,
-    "perfil": 19,
-    "antiguedad": 4
+    "exclusion": 23,
+    "perfil": 5,
+    "antiguedad": 19,
+    "zona": 13
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
+     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo de laboratorio médico",
-     "ubicacion": "Puerto montt",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Encargado/a de Calidad de Laboratorio",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
-     "ubicacion": "Temuco",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Coquimbo",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Calama",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Valparaíso",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "TENS experiencia laboratorio",
-     "ubicacion": "Antofagasta",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Medico - Áreas Preanalítica y…",
-     "ubicacion": "Iquique",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo/a Medico Mejillones",
-     "ubicacion": "Antofagasta",
-     "motivo": "zona"
     },
     {
      "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
      "ubicacion": "Valdivia",
      "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico ECOCARDIOGRAMA",
+     "ubicacion": "Santiago",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "TECNOLOGO MEDICO CON RESPONSABILIDAD DE DIRECCION TECNICA",
+     "ubicacion": "Curicó",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
+     "ubicacion": "Concepción",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
+     "ubicacion": "Quillota",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnologo Medico",
+     "ubicacion": "Santiago",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "Tecnólogo Médico Nueva Toltén",
+     "ubicacion": "Temuco",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
+     "ubicacion": "Talca",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Laboratorio Osorno",
+     "ubicacion": "Osorno",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Las Condes",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo/a Medico Mejillones",
+     "ubicacion": "Antofagasta",
+     "motivo": "zona"
     }
    ]
   },
@@ -179,6 +179,11 @@
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Alumno(a) en Práctica Técnico en Logística - RedSalud CChC",
+     "ubicacion": "Lo Espejo, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Ejecutivo Comercial Empresas",
      "ubicacion": "Santiago, Metropolitana de Santiago",
@@ -233,17 +238,12 @@
      "titulo": "Enfermera Toma de Muestras - Comuna San Javier",
      "ubicacion": "Talca, Maule",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnicos en Equipos Médicos",
-     "ubicacion": "Peñalolén, Metropolitana de Santiago",
-     "motivo": "perfil"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 10,
+   "resultados": 11,
    "errores": [],
    "descartados": {
     "zona": 1
@@ -304,10 +304,10 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 1,
+  "leidas": 0,
   "sin_permiso": 0,
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-15T14:17:30+00:00"
+ "rss_chiletrabajos": "2026-12-15T18:17:29+00:00"
 }
