@@ -1,6 +1,6 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-16T12:17:32+00:00",
+ "ultimo_chequeo": "2026-12-16T14:17:26+00:00",
  "nuevos": 0,
  "total": 114,
  "palabras_clave": [
@@ -28,11 +28,21 @@
    "resultados": 172,
    "errores": [],
    "descartados": {
-    "exclusion": 20,
-    "perfil": 24,
-    "zona": 19
+    "zona": 19,
+    "perfil": 26,
+    "exclusion": 19
    },
    "muestra": [
+    {
+     "titulo": "Tecnólogo/a Médico/a Mejillones",
+     "ubicacion": "Mejillones, Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Técnico enfermería Médico Quirúrgico",
+     "ubicacion": "Santiago - Estación Central, R.Metropolitana",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Tecnólogo/a Médico – Diurno, Oftalmología y Laboratorio – Tomé, Región del Biobío",
      "ubicacion": "Tomé, Bíobío",
@@ -52,6 +62,11 @@
      "titulo": "Tecnólogo Medico UTM, Antofagasta",
      "ubicacion": "Antofagasta, Antofagasta",
      "motivo": "zona"
+    },
+    {
+     "titulo": "Ingeniero/ técnico en Equipos médicos",
+     "ubicacion": "Santiago - La Reina, R.Metropolitana",
+     "motivo": "perfil"
     },
     {
      "titulo": "Tecnólogo Medico Imagines, Mejillones",
@@ -77,94 +92,79 @@
      "titulo": "Técnico en Enfermería Nivel Superior",
      "ubicacion": "Santiago - Las condes, R.Metropolitana",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Profesional de Apoyo Técnico",
-     "ubicacion": "Santiago - Estación Central, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnico en Enfermería Nivel Superior Unidad Toma de Muestras Independencia",
-     "ubicacion": "Santiago - Independencia, R.Metropolitana",
-     "motivo": "exclusion"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 227,
+   "resultados": 154,
    "errores": [],
    "descartados": {
-    "exclusion": 14,
-    "zona": 18,
-    "perfil": 17,
-    "antiguedad": 4
+    "exclusion": 23,
+    "perfil": 5,
+    "antiguedad": 19,
+    "zona": 13
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
+     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo de laboratorio médico",
-     "ubicacion": "Puerto montt",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo/a Médico/a en Imagenología para Ecografías…",
-     "ubicacion": "Iquique",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Médico Especialista – Nuevo Centro Médico…",
-     "ubicacion": "San fernando",
+     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
+     "ubicacion": "Valdivia",
      "motivo": "perfil"
     },
     {
-     "titulo": "Jefe/a de Laboratorio Clínico",
+     "titulo": "Tecnólogo/a Médico ECOCARDIOGRAMA",
      "ubicacion": "Santiago",
-     "motivo": "exclusion"
+     "motivo": "antiguedad"
     },
     {
-     "titulo": "Encargado/a de Calidad de Laboratorio",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
+     "titulo": "TECNOLOGO MEDICO CON RESPONSABILIDAD DE DIRECCION TECNICA",
+     "ubicacion": "Curicó",
+     "motivo": "antiguedad"
     },
     {
-     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
+     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
+     "ubicacion": "Concepción",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
+     "ubicacion": "Quillota",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnologo Medico",
+     "ubicacion": "Santiago",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "Tecnólogo Médico Nueva Toltén",
      "ubicacion": "Temuco",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
+     "ubicacion": "Talca",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Coquimbo",
-     "motivo": "zona"
+     "titulo": "Tecnólogo Médico Laboratorio Osorno",
+     "ubicacion": "Osorno",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Calama",
-     "motivo": "zona"
+     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Las Condes",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Valparaíso",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "TENS experiencia laboratorio",
+     "titulo": "Tecnólogo/a Medico Mejillones",
      "ubicacion": "Antofagasta",
-     "motivo": "exclusion"
+     "motivo": "zona"
     }
    ]
   },
@@ -179,6 +179,11 @@
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Director(a) Programa de Continuidad Licenciatura en Ciencias de La Salud Advance, Jornada Completa, Sede Online, Casa Central (Oferta Inclusiva)",
+     "ubicacion": "Las Condes, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Técnico Enfermería Oncología Médica Quimioterapia - Reemplazo (Honorarios)",
      "ubicacion": "Providencia, Metropolitana de Santiago",
@@ -233,11 +238,6 @@
      "titulo": "Enfermero/a Gestión del Riesgo Clínico - RedSalud Santiago",
      "ubicacion": "Estación Central, Metropolitana de Santiago",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Tens Resonancia 4° Turno Reemplazo",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
-     "motivo": "exclusion"
     }
    ]
   },
@@ -250,7 +250,7 @@
    },
    "muestra": [
     {
-     "titulo": "Técnico/a De Mantenimiento Eléctrico O Electromecánico – Plantas Elevadoras De Aguas Servi",
+     "titulo": "Técnico Eléctrico / Electromecánico – Antofagasta",
      "ubicacion": "Antofagasta, AN, Chile",
      "motivo": "zona"
     }
@@ -347,5 +347,5 @@
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-16T10:17:22+00:00"
+ "rss_chiletrabajos": "2026-12-16T14:17:26+00:00"
 }
