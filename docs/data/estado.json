@@ -1,6 +1,6 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-17T18:17:21+00:00",
+ "ultimo_chequeo": "2026-12-17T20:17:24+00:00",
  "nuevos": 0,
  "total": 114,
  "palabras_clave": [
@@ -28,11 +28,16 @@
    "resultados": 172,
    "errores": [],
    "descartados": {
+    "exclusion": 20,
     "perfil": 30,
-    "zona": 16,
-    "exclusion": 19
+    "zona": 16
    },
    "muestra": [
+    {
+     "titulo": "Técnico en Enfermería Nivel Superior Toma de Muestras Volante",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "exclusion"
+    },
     {
      "titulo": "Ingeniero/ técnico en Equipos médicos",
      "ubicacion": "Santiago - La Reina, R.Metropolitana",
@@ -87,79 +92,74 @@
      "titulo": "Ingeniero/ técnico en Equipos médicos",
      "ubicacion": "Santiago - La Reina, R.Metropolitana",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Especialista de soporte técnico equipamiento medico de audición y equilibrio modalidad online",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 132,
+   "resultados": 227,
    "errores": [],
    "descartados": {
-    "exclusion": 23,
-    "perfil": 5,
-    "antiguedad": 13,
-    "zona": 12
+    "exclusion": 15,
+    "zona": 14,
+    "perfil": 21,
+    "antiguedad": 4
    },
    "muestra": [
-    {
-     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
-     "ubicacion": "Valdivia",
-     "motivo": "perfil"
-    },
     {
      "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO- HONORARIO-PLAZA VESPUCIO",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
-     "ubicacion": "Concepción",
-     "motivo": "antiguedad"
-    },
-    {
-     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
-     "ubicacion": "Quillota",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnologo Medico",
+     "titulo": "Técnico de Laboratorio área Recepción de…",
      "ubicacion": "Santiago",
-     "motivo": "antiguedad"
-    },
-    {
-     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
-     "ubicacion": "Talca",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico Laboratorio Osorno",
-     "ubicacion": "Osorno",
+     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
+     "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo/a Medico Mejillones",
-     "ubicacion": "Antofagasta",
+     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo de laboratorio médico",
+     "ubicacion": "Puerto montt",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Coquimbo",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo médico (REEMPLAZO)",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Calama",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
      "ubicacion": "Valparaíso",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo médico",
+     "titulo": "Médico Especialista – Nuevo Centro Médico…",
+     "ubicacion": "San fernando",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Jefe/a de Laboratorio Clínico",
      "ubicacion": "Santiago",
-     "motivo": "antiguedad"
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Encargado/a de Calidad de Laboratorio",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     },
     {
      "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
@@ -173,12 +173,22 @@
    "resultados": 145,
    "errores": [],
    "descartados": {
-    "exclusion": 18,
-    "zona": 7,
-    "perfil": 22,
+    "perfil": 23,
+    "exclusion": 16,
+    "zona": 8,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Ejecutivo Comercial Empresas Hunter",
+     "ubicacion": "Santiago, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Operador de Autoclave - Clínica MEDS La Dehesa",
+     "ubicacion": "Lo Barnechea, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Asistente administrativo - Región Metropolitana",
      "ubicacion": "Santiago, Metropolitana de Santiago",
@@ -228,45 +238,40 @@
      "titulo": "Tens Pool Volante (Vacaciones) - RedSalud Providencia",
      "ubicacion": "Providencia, Metropolitana de Santiago",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Mención Oftalmología 20 hrs - Temuco",
-     "ubicacion": "Temuco, La Araucanía",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Mención Oftalmología Part Time 20 hrs - Calama",
-     "ubicacion": "Calama, Antofagasta",
-     "motivo": "exclusion"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 11,
+   "resultados": 7,
    "errores": [],
    "descartados": {
-    "perfil": 1
+    "zona": 1
    },
    "muestra": [
     {
-     "titulo": "Encargado/a Permisos Sectoriales - SQM",
-     "ubicacion": "Santiago de Chile, RM, Chile",
-     "motivo": "perfil"
+     "titulo": "Técnico/a De Mantenimiento Eléctrico O Electromecánico – Plantas Elevadoras De Aguas Servi",
+     "ubicacion": "Antofagasta, AN, Chile",
+     "motivo": "zona"
     }
    ]
   },
   "laborum": {
    "nombre": "Laborum",
-   "resultados": 75,
+   "resultados": 77,
    "errores": [],
    "descartados": {
+    "zona": 7,
     "exclusion": 3,
-    "zona": 6,
     "antiguedad": 1,
     "perfil": 1
    },
    "muestra": [
+    {
+     "titulo": "Tecnólogo Médico",
+     "ubicacion": "Viña del Mar, Región V",
+     "motivo": "zona"
+    },
     {
      "titulo": "TECNOLOGO MEDICO LABORATORIO - REEMPLAZO FERIADO LEGAL",
      "ubicacion": "La Reina, Región Metropolitana",
