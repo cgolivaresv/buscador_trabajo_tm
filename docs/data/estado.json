@@ -1,6 +1,6 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-17T12:17:22+00:00",
+ "ultimo_chequeo": "2026-12-17T14:17:33+00:00",
  "nuevos": 0,
  "total": 114,
  "palabras_clave": [
@@ -28,11 +28,16 @@
    "resultados": 172,
    "errores": [],
    "descartados": {
+    "perfil": 29,
     "zona": 16,
-    "exclusion": 20,
-    "perfil": 28
+    "exclusion": 19
    },
    "muestra": [
+    {
+     "titulo": "Ingeniero/ técnico en Equipos médicos",
+     "ubicacion": "Santiago - La Reina, R.Metropolitana",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Tecnólogo/a Médico/a Mejillones",
      "ubicacion": "Mejillones, Antofagasta",
@@ -87,84 +92,79 @@
      "titulo": "Especialista de soporte técnico equipamiento medico de audición y equilibrio modalidad online",
      "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "tecnólogo médico",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 227,
+   "resultados": 132,
    "errores": [],
    "descartados": {
-    "exclusion": 16,
-    "perfil": 19,
-    "zona": 15,
-    "antiguedad": 4
+    "exclusion": 23,
+    "perfil": 5,
+    "antiguedad": 13,
+    "zona": 12
    },
    "muestra": [
+    {
+     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
+     "ubicacion": "Valdivia",
+     "motivo": "perfil"
+    },
     {
      "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO- HONORARIO-PLAZA VESPUCIO",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Técnico de Laboratorio área Recepción de…",
+     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
+     "ubicacion": "Concepción",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
+     "ubicacion": "Quillota",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnologo Medico",
      "ubicacion": "Santiago",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
+     "ubicacion": "Talca",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
+     "titulo": "Tecnólogo Médico Laboratorio Osorno",
+     "ubicacion": "Osorno",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo/a Medico Mejillones",
+     "ubicacion": "Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo médico (REEMPLAZO)",
+     "ubicacion": "Valparaíso",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo médico",
      "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo de laboratorio médico",
-     "ubicacion": "Puerto montt",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Médico Especialista – Nuevo Centro Médico…",
-     "ubicacion": "San fernando",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Jefe/a de Laboratorio Clínico",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Encargado/a de Calidad de Laboratorio",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
+     "motivo": "antiguedad"
     },
     {
      "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
      "ubicacion": "Temuco",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Coquimbo",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Calama",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Valparaíso",
-     "motivo": "zona"
     }
    ]
   },
@@ -173,12 +173,42 @@
    "resultados": 145,
    "errores": [],
    "descartados": {
-    "exclusion": 16,
-    "perfil": 25,
-    "zona": 6,
+    "zona": 8,
+    "perfil": 22,
+    "exclusion": 17,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Analista Comercial",
+     "ubicacion": "Valparaíso, Valparaíso",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Analista Comercial - RedSalud Providencia",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Ingeniero Calidad - Maquinaria / Turno 5x2 - Residencia Antofagasta",
+     "ubicacion": "Antofagasta, Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Enfermero/a POOL (Vacaciones) - RedSalud Vitacura",
+     "ubicacion": "Vitacura, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tens POOL (Vacaciones) - Clínica RedSalud Vitacura",
+     "ubicacion": "Vitacura, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tens Pool Volante (Vacaciones) - RedSalud Providencia",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
     {
      "titulo": "Tecnólogo Médico Mención Oftalmología 20 hrs - Temuco",
      "ubicacion": "Temuco, La Araucanía",
@@ -208,69 +238,39 @@
      "titulo": "Enfermera(o) - Esterilización",
      "ubicacion": "Recoleta, Metropolitana de Santiago",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "TENS Toma de Muestra / Centro MEDS - Las Condes",
-     "ubicacion": "Las Condes, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Analista de Administración de Personas para licitación",
-     "ubicacion": "Calama, Antofagasta",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Ingeniero(a) Especialista en Administración de Personas para licitación",
-     "ubicacion": "Calama, Antofagasta",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Kam Mineria",
-     "ubicacion": "Santiago, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Ejecutivo Comercial Empresas",
-     "ubicacion": "Huechuraba, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Analista Comercial Senior- RedSalud Santiago CChC",
-     "ubicacion": "Estación Central, Metropolitana de Santiago",
-     "motivo": "perfil"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 13,
+   "resultados": 15,
    "errores": [],
    "descartados": {
     "perfil": 1
    },
    "muestra": [
     {
-     "titulo": "Médico Atención Primaria - Centro Rancagua Achs Salud",
-     "ubicacion": "Rancagua, LI, Chile",
+     "titulo": "Encargado/a Permisos Sectoriales - SQM",
+     "ubicacion": "Santiago de Chile, RM, Chile",
      "motivo": "perfil"
     }
    ]
   },
   "laborum": {
    "nombre": "Laborum",
-   "resultados": 77,
+   "resultados": 73,
    "errores": [],
    "descartados": {
-    "exclusion": 3,
-    "zona": 5,
+    "zona": 6,
+    "exclusion": 2,
     "antiguedad": 1,
     "perfil": 1
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico de Laboratorio Clínico – Coelemu",
-     "ubicacion": "Chillán, Región XVI",
-     "motivo": "exclusion"
+     "titulo": "Tecnólogo Médico o Técnico de Rayos – Antofagasta",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "zona"
     },
     {
      "titulo": "Tecnólogo Médico – Turnos de Cobertura – Antofagasta",
@@ -347,5 +347,5 @@
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-17T10:17:22+00:00"
+ "rss_chiletrabajos": "2026-12-17T14:17:33+00:00"
 }
