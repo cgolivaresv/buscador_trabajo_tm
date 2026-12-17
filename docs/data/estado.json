@@ -1,6 +1,6 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-17T00:17:31+00:00",
+ "ultimo_chequeo": "2026-12-17T01:26:02+00:00",
  "nuevos": 0,
  "total": 114,
  "palabras_clave": [
@@ -29,14 +29,19 @@
    "errores": [],
    "descartados": {
     "zona": 16,
-    "perfil": 29,
-    "exclusion": 19
+    "exclusion": 20,
+    "perfil": 28
    },
    "muestra": [
     {
      "titulo": "Tecnólogo/a Médico/a Mejillones",
      "ubicacion": "Mejillones, Antofagasta",
      "motivo": "zona"
+    },
+    {
+     "titulo": "Técnico en enfermeria, Consulta Medica, Vitacura",
+     "ubicacion": "Santiago - Vitacura, R.Metropolitana",
+     "motivo": "exclusion"
     },
     {
      "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
@@ -79,19 +84,14 @@
      "motivo": "zona"
     },
     {
-     "titulo": "tecnólogo médico",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
-    },
-    {
      "titulo": "Especialista de soporte técnico equipamiento medico de audición y equilibrio modalidad online",
      "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "perfil"
     },
     {
-     "titulo": "Técnico Operativo",
-     "ubicacion": "Temuco, Araucanía",
-     "motivo": "perfil"
+     "titulo": "tecnólogo médico",
+     "ubicacion": "Mejillones, Antofagasta",
+     "motivo": "zona"
     }
    ]
   },
@@ -173,12 +173,17 @@
    "resultados": 145,
    "errores": [],
    "descartados": {
+    "perfil": 29,
     "exclusion": 11,
     "zona": 7,
-    "perfil": 29,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Enfermera(o) - Esterilización",
+     "ubicacion": "Recoleta, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
     {
      "titulo": "TENS Toma de Muestra / Centro MEDS - Las Condes",
      "ubicacion": "Las Condes, Metropolitana de Santiago",
@@ -233,53 +238,86 @@
      "titulo": "Técnico Enfermería Oncología Médica Quimioterapia - Reemplazo (Honorarios)",
      "ubicacion": "Providencia, Metropolitana de Santiago",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Alumno en Práctica Ingenieria en Prevención de riesgos",
-     "ubicacion": "Recoleta, Metropolitana de Santiago",
-     "motivo": "perfil"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 7,
+   "resultados": 13,
    "errores": [],
    "descartados": {
-    "zona": 1
+    "perfil": 1
    },
    "muestra": [
     {
-     "titulo": "Técnico/a De Mantenimiento Eléctrico O Electromecánico – Plantas Elevadoras De Aguas Servi",
-     "ubicacion": "Antofagasta, AN, Chile",
-     "motivo": "zona"
+     "titulo": "Encargado/a Permisos Sectoriales - SQM",
+     "ubicacion": "Santiago de Chile, RM, Chile",
+     "motivo": "perfil"
     }
    ]
   },
   "laborum": {
    "nombre": "Laborum",
-   "resultados": 0,
-   "errores": [
-    "«tecnólogo médico»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/empleos-busqueda-tecn%C3%B3logo-m%C3%A9dico.html",
-    "«tecnologo medico»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«resonancia magnética»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«resonancia magnetica»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico radiología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico radiologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«especialista de aplicaciones»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«coordinador imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«coordinador imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«jefe imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«jefe imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES"
-   ],
-   "descartados": {},
-   "muestra": []
+   "resultados": 77,
+   "errores": [],
+   "descartados": {
+    "exclusion": 3,
+    "zona": 5,
+    "antiguedad": 1,
+    "perfil": 1
+   },
+   "muestra": [
+    {
+     "titulo": "Tecnólogo Médico de Laboratorio Clínico – Coelemu",
+     "ubicacion": "Chillán, Región XVI",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico – Turnos de Cobertura – Antofagasta",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo Médico con Mención en Morfofisiopatología y Citodiagnóstico – Antofagasta",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico/a Imágenes - La serena",
+     "ubicacion": "La Serena, Región IV",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico/a de Resonancia Magnética - Iquique",
+     "ubicacion": "Iquique, Región I",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo(a) Médico en Oftalmología",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "REEMPLAZO BIOQUIMICO O TECNOLOGO MEDICO",
+     "ubicacion": "Santiago de Chile, Región Metropolitana",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "Fonoaudiólogo/a y/o Tecnólogo Médico Otorrinolaringología - Concepción",
+     "ubicacion": "Concepción, Región VIII",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Imagenología - Clínica",
+     "ubicacion": "San Antonio, Región V",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Especialista de Desarrollo de Aplicaciones - PwC Chile",
+     "ubicacion": "Las Condes, Región Metropolitana",
+     "motivo": "perfil"
+    }
+   ]
   },
   "bne": {
    "nombre": "Bolsa Nacional de Empleo",
