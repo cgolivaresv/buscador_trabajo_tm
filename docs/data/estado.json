@@ -1,6 +1,6 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-18T16:16:43+00:00",
+ "ultimo_chequeo": "2026-12-18T18:17:29+00:00",
  "nuevos": 0,
  "total": 117,
  "palabras_clave": [
@@ -28,14 +28,24 @@
    "resultados": 166,
    "errores": [],
    "descartados": {
-    "exclusion": 20,
-    "perfil": 32,
+    "exclusion": 21,
+    "perfil": 31,
     "zona": 12
    },
    "muestra": [
     {
      "titulo": "Tecnólogos Médicos Laboratorio Microbiología",
      "ubicacion": "Santiago - San Joaquín, R.Metropolitana",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Técnico en Enfermería Nivel Superior Toma de Muestras Volante",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "exclusion"
     },
     {
@@ -57,11 +67,6 @@
      "titulo": "Tecnólogo/a Medico Mejillones",
      "ubicacion": "Mejillones, Antofagasta",
      "motivo": "zona"
-    },
-    {
-     "titulo": "Técnico en Enfermería Nivel Superior Toma de Muestras Volante",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "exclusion"
     },
     {
      "titulo": "Ingeniero/ técnico en Equipos médicos",
@@ -87,83 +92,78 @@
      "titulo": "Tecnólogo Medico Imagines, Mejillones",
      "ubicacion": "Mejillones, Antofagasta",
      "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo/a Médico – Diurno, Oftalmología y Laboratorio – Tomé, Región del Biobío",
-     "ubicacion": "Tomé, Bíobío",
-     "motivo": "exclusion"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 227,
+   "resultados": 132,
    "errores": [],
    "descartados": {
-    "exclusion": 16,
-    "zona": 19,
-    "perfil": 15,
-    "antiguedad": 4
+    "exclusion": 23,
+    "perfil": 5,
+    "antiguedad": 13,
+    "zona": 12
    },
    "muestra": [
     {
-     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
+     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Técnico de Laboratorio área Recepción de…",
+     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
+     "ubicacion": "Valdivia",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO- HONORARIO-PLAZA VESPUCIO",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
+     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
+     "ubicacion": "Concepción",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
+     "ubicacion": "Quillota",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnologo Medico",
      "ubicacion": "Santiago",
-     "motivo": "exclusion"
+     "motivo": "antiguedad"
     },
     {
-     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo de laboratorio médico",
-     "ubicacion": "Puerto montt",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "TENS ADMINISTRATIVA",
+     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
      "ubicacion": "Talca",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Coquimbo",
+     "titulo": "Tecnólogo Médico Laboratorio Osorno",
+     "ubicacion": "Osorno",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo/a Medico Mejillones",
+     "ubicacion": "Antofagasta",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Calama",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "titulo": "Tecnólogo médico (REEMPLAZO)",
      "ubicacion": "Valparaíso",
      "motivo": "zona"
     },
     {
-     "titulo": "Médico Especialista – Nuevo Centro Médico…",
-     "ubicacion": "San fernando",
-     "motivo": "perfil"
+     "titulo": "Tecnólogo médico",
+     "ubicacion": "Santiago",
+     "motivo": "antiguedad"
     },
     {
-     "titulo": "Jefe/a de Laboratorio Clínico",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Encargado/a de Calidad de Laboratorio",
-     "ubicacion": "Santiago",
+     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
+     "ubicacion": "Temuco",
      "motivo": "exclusion"
     }
    ]
@@ -173,12 +173,17 @@
    "resultados": 145,
    "errores": [],
    "descartados": {
-    "exclusion": 14,
     "perfil": 22,
+    "exclusion": 14,
     "zona": 10,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Auditor Interno Semi Senior - Casa Matriz RedSalud CChC",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Convocatoria Tens",
      "ubicacion": "Estación Central, Metropolitana de Santiago",
@@ -232,11 +237,6 @@
     {
      "titulo": "Tecnólogo Médico - Mejillones (17:00 a 00:00)",
      "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Ejecutivo de Venta Automotriz San Felipe",
-     "ubicacion": "San Felipe, Valparaíso",
      "motivo": "zona"
     }
    ]
@@ -346,5 +346,5 @@
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-18T14:17:29+00:00"
+ "rss_chiletrabajos": "2026-12-18T18:17:29+00:00"
 }
