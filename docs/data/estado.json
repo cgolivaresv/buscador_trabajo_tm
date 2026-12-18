@@ -1,7 +1,7 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-18T00:17:30+00:00",
- "nuevos": 2,
+ "ultimo_chequeo": "2026-12-18T01:30:33+00:00",
+ "nuevos": 0,
  "total": 116,
  "palabras_clave": [
   "tecnólogo médico",
@@ -28,11 +28,16 @@
    "resultados": 172,
    "errores": [],
    "descartados": {
+    "zona": 16,
     "exclusion": 20,
-    "perfil": 30,
-    "zona": 16
+    "perfil": 29
    },
    "muestra": [
+    {
+     "titulo": "Tecnólogo/a Medico Mejillones",
+     "ubicacion": "Mejillones, Antofagasta",
+     "motivo": "zona"
+    },
     {
      "titulo": "Técnico en Enfermería Nivel Superior Toma de Muestras Volante",
      "ubicacion": "Santiago Centro, R.Metropolitana",
@@ -87,11 +92,6 @@
      "titulo": "Tecnólogo Medico UTM, Antofagasta",
      "ubicacion": "Antofagasta, Antofagasta",
      "motivo": "zona"
-    },
-    {
-     "titulo": "Ingeniero/ técnico en Equipos médicos",
-     "ubicacion": "Santiago - La Reina, R.Metropolitana",
-     "motivo": "perfil"
     }
    ]
   },
@@ -173,12 +173,17 @@
    "resultados": 145,
    "errores": [],
    "descartados": {
-    "perfil": 23,
-    "exclusion": 15,
+    "perfil": 24,
+    "exclusion": 14,
     "zona": 8,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Asistente de beneficios",
+     "ubicacion": "Santiago, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Ejecutivo Comercial Empresas Hunter",
      "ubicacion": "Santiago, Metropolitana de Santiago",
@@ -233,25 +238,20 @@
      "titulo": "Enfermero/a POOL (Vacaciones) - RedSalud Vitacura",
      "ubicacion": "Vitacura, Metropolitana de Santiago",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Tens Pool Volante (Vacaciones) - RedSalud Providencia",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
-     "motivo": "exclusion"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 9,
+   "resultados": 10,
    "errores": [],
    "descartados": {
     "perfil": 1
    },
    "muestra": [
     {
-     "titulo": "EJECUTIVO DE PENSIONES E INDEMNIZACIONES (ACHS)",
-     "ubicacion": "Providencia, RM, Chile",
+     "titulo": "Encargado/a Permisos Sectoriales - SQM",
+     "ubicacion": "Santiago de Chile, RM, Chile",
      "motivo": "perfil"
     }
    ]
@@ -346,7 +346,7 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 2,
+  "leidas": 0,
   "sin_permiso": 0,
   "errores": 0,
   "subieron_a_prioritario": 0
