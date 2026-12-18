@@ -1,8 +1,8 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-18T18:17:29+00:00",
- "nuevos": 0,
- "total": 117,
+ "ultimo_chequeo": "2026-12-18T20:17:42+00:00",
+ "nuevos": 3,
+ "total": 120,
  "palabras_clave": [
   "tecnólogo médico",
   "tecnólogo médico resonancia",
@@ -97,73 +97,73 @@
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 132,
+   "resultados": 235,
    "errores": [],
    "descartados": {
-    "exclusion": 23,
-    "perfil": 5,
-    "antiguedad": 13,
-    "zona": 12
+    "exclusion": 19,
+    "zona": 15,
+    "perfil": 16,
+    "antiguedad": 2
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
+     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
-     "ubicacion": "Valdivia",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO- HONORARIO-PLAZA VESPUCIO",
+     "titulo": "Técnico de Laboratorio área Recepción de…",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
-     "ubicacion": "Concepción",
-     "motivo": "antiguedad"
-    },
-    {
-     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
-     "ubicacion": "Quillota",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnologo Medico",
+     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
      "ubicacion": "Santiago",
-     "motivo": "antiguedad"
+     "motivo": "exclusion"
     },
     {
-     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
+     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo de laboratorio médico",
+     "ubicacion": "Puerto montt",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "TENS ADMINISTRATIVA",
      "ubicacion": "Talca",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico Laboratorio Osorno",
-     "ubicacion": "Osorno",
+     "titulo": "TENS de Imágenes (Reemplazo de vacaciones)",
+     "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo/a Medico Mejillones",
-     "ubicacion": "Antofagasta",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Coquimbo",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo médico (REEMPLAZO)",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Calama",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
      "ubicacion": "Valparaíso",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo médico",
-     "ubicacion": "Santiago",
-     "motivo": "antiguedad"
+     "titulo": "Médico Especialista – Nuevo Centro Médico…",
+     "ubicacion": "San fernando",
+     "motivo": "perfil"
     },
     {
-     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
-     "ubicacion": "Temuco",
+     "titulo": "Jefe/a de Laboratorio Clínico",
+     "ubicacion": "Santiago",
      "motivo": "exclusion"
     }
    ]
@@ -173,12 +173,17 @@
    "resultados": 145,
    "errores": [],
    "descartados": {
-    "perfil": 22,
+    "perfil": 21,
     "exclusion": 14,
-    "zona": 10,
+    "zona": 11,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Asistente de Archivos / Clínica MEDS La Dehesa",
+     "ubicacion": "Lo Barnechea, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Auditor Interno Semi Senior - Casa Matriz RedSalud CChC",
      "ubicacion": "Providencia, Metropolitana de Santiago",
@@ -233,24 +238,19 @@
      "titulo": "Asistente administrativo - Región Metropolitana",
      "ubicacion": "Santiago, Metropolitana de Santiago",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico - Mejillones (17:00 a 00:00)",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 5,
+   "resultados": 12,
    "errores": [],
    "descartados": {
     "perfil": 1
    },
    "muestra": [
     {
-     "titulo": "Environmental Mine Closure Engineer, Intermediate",
+     "titulo": "Asistente de beneficios",
      "ubicacion": "Santiago de Chile, RM, Chile",
      "motivo": "perfil"
     }
@@ -258,7 +258,7 @@
   },
   "laborum": {
    "nombre": "Laborum",
-   "resultados": 73,
+   "resultados": 75,
    "errores": [],
    "descartados": {
     "zona": 6,
@@ -341,10 +341,10 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 0,
+  "leidas": 3,
   "sin_permiso": 0,
   "errores": 0,
-  "subieron_a_prioritario": 0
+  "subieron_a_prioritario": 1
  },
  "rss_chiletrabajos": "2026-12-18T18:17:29+00:00"
 }
