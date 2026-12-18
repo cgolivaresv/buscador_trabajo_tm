@@ -1,8 +1,8 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-17T22:17:30+00:00",
- "nuevos": 0,
- "total": 114,
+ "ultimo_chequeo": "2026-12-18T00:17:30+00:00",
+ "nuevos": 2,
+ "total": 116,
  "palabras_clave": [
   "tecnólogo médico",
   "tecnólogo médico resonancia",
@@ -101,8 +101,8 @@
    "errores": [],
    "descartados": {
     "exclusion": 15,
-    "zona": 14,
-    "perfil": 21,
+    "zona": 15,
+    "perfil": 20,
     "antiguedad": 4
    },
    "muestra": [
@@ -174,7 +174,7 @@
    "errores": [],
    "descartados": {
     "perfil": 23,
-    "exclusion": 16,
+    "exclusion": 15,
     "zona": 8,
     "antiguedad": 1
    },
@@ -243,16 +243,16 @@
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 7,
+   "resultados": 9,
    "errores": [],
    "descartados": {
-    "zona": 1
+    "perfil": 1
    },
    "muestra": [
     {
-     "titulo": "Técnico/a De Mantenimiento Eléctrico O Electromecánico – Plantas Elevadoras De Aguas Servi",
-     "ubicacion": "Antofagasta, AN, Chile",
-     "motivo": "zona"
+     "titulo": "EJECUTIVO DE PENSIONES E INDEMNIZACIONES (ACHS)",
+     "ubicacion": "Providencia, RM, Chile",
+     "motivo": "perfil"
     }
    ]
   },
@@ -263,7 +263,6 @@
    "descartados": {
     "zona": 7,
     "exclusion": 3,
-    "antiguedad": 1,
     "perfil": 1
    },
    "muestra": [
@@ -308,11 +307,6 @@
      "motivo": "exclusion"
     },
     {
-     "titulo": "REEMPLAZO BIOQUIMICO O TECNOLOGO MEDICO",
-     "ubicacion": "Santiago de Chile, Región Metropolitana",
-     "motivo": "antiguedad"
-    },
-    {
      "titulo": "Fonoaudiólogo/a y/o Tecnólogo Médico Otorrinolaringología - Concepción",
      "ubicacion": "Concepción, Región VIII",
      "motivo": "exclusion"
@@ -352,7 +346,7 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 0,
+  "leidas": 2,
   "sin_permiso": 0,
   "errores": 0,
   "subieron_a_prioritario": 0
