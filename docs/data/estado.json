@@ -1,8 +1,8 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-18T12:17:26+00:00",
- "nuevos": 0,
- "total": 116,
+ "ultimo_chequeo": "2026-12-18T14:17:29+00:00",
+ "nuevos": 1,
+ "total": 117,
  "palabras_clave": [
   "tecnólogo médico",
   "tecnólogo médico resonancia",
@@ -25,11 +25,11 @@
   },
   "computrabajo": {
    "nombre": "Computrabajo",
-   "resultados": 172,
+   "resultados": 166,
    "errores": [],
    "descartados": {
-    "perfil": 31,
-    "zona": 14,
+    "perfil": 32,
+    "zona": 12,
     "exclusion": 20
    },
    "muestra": [
@@ -97,69 +97,69 @@
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 227,
+   "resultados": 132,
    "errores": [],
    "descartados": {
-    "exclusion": 15,
-    "zona": 19,
-    "perfil": 16,
-    "antiguedad": 4
+    "exclusion": 23,
+    "perfil": 5,
+    "antiguedad": 13,
+    "zona": 12
    },
    "muestra": [
     {
-     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
+     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Técnico de Laboratorio área Recepción de…",
+     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
+     "ubicacion": "Valdivia",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO- HONORARIO-PLAZA VESPUCIO",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
+     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
+     "ubicacion": "Concepción",
+     "motivo": "antiguedad"
     },
     {
-     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo de laboratorio médico",
-     "ubicacion": "Puerto montt",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Coquimbo",
+     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
+     "ubicacion": "Quillota",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Calama",
+     "titulo": "Tecnologo Medico",
+     "ubicacion": "Santiago",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
+     "ubicacion": "Talca",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Laboratorio Osorno",
+     "ubicacion": "Osorno",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo/a Medico Mejillones",
+     "ubicacion": "Antofagasta",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "titulo": "Tecnólogo médico (REEMPLAZO)",
      "ubicacion": "Valparaíso",
      "motivo": "zona"
     },
     {
-     "titulo": "Médico Especialista – Nuevo Centro Médico…",
-     "ubicacion": "San fernando",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Jefe/a de Laboratorio Clínico",
+     "titulo": "Tecnólogo médico",
      "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Encargado/a de Calidad de Laboratorio",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
+     "motivo": "antiguedad"
     },
     {
      "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
@@ -173,12 +173,22 @@
    "resultados": 145,
    "errores": [],
    "descartados": {
-    "exclusion": 14,
     "perfil": 24,
+    "exclusion": 14,
     "zona": 8,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Ejecutivo Comercial Empresas",
+     "ubicacion": "Santiago, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tens Esterilización Diurno - Reemplazo",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
     {
      "titulo": "Tens Uti Quirúrgica ( reemplazo)",
      "ubicacion": "Recoleta, Metropolitana de Santiago",
@@ -228,16 +238,6 @@
      "titulo": "Analista Comercial - RedSalud Providencia",
      "ubicacion": "Providencia, Metropolitana de Santiago",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Ingeniero Calidad - Maquinaria / Turno 5x2 - Residencia Antofagasta",
-     "ubicacion": "Antofagasta, Antofagasta",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tens POOL (Vacaciones) - Clínica RedSalud Vitacura",
-     "ubicacion": "Vitacura, Metropolitana de Santiago",
-     "motivo": "exclusion"
     }
    ]
   },
@@ -346,10 +346,10 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 0,
+  "leidas": 1,
   "sin_permiso": 0,
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-18T10:17:26+00:00"
+ "rss_chiletrabajos": "2026-12-18T14:17:29+00:00"
 }
