@@ -1,7 +1,7 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-18T20:17:42+00:00",
- "nuevos": 3,
+ "ultimo_chequeo": "2026-12-18T20:37:34+00:00",
+ "nuevos": 0,
  "total": 120,
  "palabras_clave": [
   "tecnólogo médico",
@@ -341,10 +341,10 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 3,
+  "leidas": 0,
   "sin_permiso": 0,
   "errores": 0,
-  "subieron_a_prioritario": 1
+  "subieron_a_prioritario": 0
  },
  "rss_chiletrabajos": "2026-12-18T18:17:29+00:00"
 }
