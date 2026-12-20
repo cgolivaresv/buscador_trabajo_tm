@@ -1,6 +1,6 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-20T15:42:27+00:00",
+ "ultimo_chequeo": "2026-12-20T16:33:04+00:00",
  "nuevos": 0,
  "total": 120,
  "palabras_clave": [
@@ -28,9 +28,9 @@
    "resultados": 164,
    "errores": [],
    "descartados": {
-    "perfil": 25,
+    "perfil": 26,
     "exclusion": 21,
-    "zona": 16
+    "zona": 15
    },
    "muestra": [
     {
