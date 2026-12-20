@@ -1,6 +1,6 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-20T20:06:55+00:00",
+ "ultimo_chequeo": "2026-12-20T20:17:29+00:00",
  "nuevos": 0,
  "total": 120,
  "palabras_clave": [
@@ -173,12 +173,32 @@
    "resultados": 145,
    "errores": [],
    "descartados": {
+    "exclusion": 14,
     "perfil": 23,
-    "exclusion": 13,
     "zona": 9,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Tens POOL (Vacaciones) - Clínica RedSalud Vitacura",
+     "ubicacion": "Vitacura, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "TENS Pool Volante - Clínica RedSalud Santiago",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Enfermero/a POOL (Vacaciones) - RedSalud Vitacura",
+     "ubicacion": "Vitacura, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tens Pool Volante (Vacaciones) - RedSalud Providencia",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
     {
      "titulo": "Enfermero/a Pool Volante - RedSalud Santiago",
      "ubicacion": "Estación Central, Metropolitana de Santiago",
@@ -217,26 +237,6 @@
     {
      "titulo": "Convocatoria Tens",
      "ubicacion": "Estación Central, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Técnico en Enfermería / TENS / Ayudante Tecnico (Reemplazo de verano)",
-     "ubicacion": "Independencia, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "TRABAJADOR/A SOCIAL REEMPLAZO PRM QUINTA NORMAL",
-     "ubicacion": "Quinta Normal, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Ejecutivo Comercial Empresas",
-     "ubicacion": "Santiago, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tens Esterilización Diurno - Reemplazo",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
      "motivo": "exclusion"
     }
    ]
