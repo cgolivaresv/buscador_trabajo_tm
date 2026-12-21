@@ -1,6 +1,6 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-21T18:17:43+00:00",
+ "ultimo_chequeo": "2026-12-21T19:50:19+00:00",
  "nuevos": 0,
  "total": 122,
  "palabras_clave": [
@@ -25,14 +25,29 @@
   },
   "computrabajo": {
    "nombre": "Computrabajo",
-   "resultados": 166,
+   "resultados": 168,
    "errores": [],
    "descartados": {
-    "zona": 18,
-    "perfil": 25,
-    "exclusion": 19
+    "exclusion": 21,
+    "zona": 17,
+    "perfil": 25
    },
    "muestra": [
+    {
+     "titulo": "Técnico en Enfermería de Servicio Médico Quirúrgico (MQ)",
+     "ubicacion": "Pitrufquén, Araucanía",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Buscamos Tecnólogo/a Médico/a en Imagenología – Osorno",
+     "ubicacion": "Osorno, Los Lagos",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Técnico enfermería Médico Quirúrgico",
+     "ubicacion": "Santiago - Estación Central, R.Metropolitana",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Tecnólogo/a médico/a imagenología",
      "ubicacion": "Osorno, Los Lagos",
@@ -77,94 +92,79 @@
      "titulo": "Tecnólogos Médicos Laboratorio Microbiología",
      "ubicacion": "Santiago - San Joaquín, R.Metropolitana",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogos(as) Médicos(as) Laboratorio de Anatomía Patológica",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Técnico en Enfermería Nivel Superior Toma de Muestras Volante",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "exclusion"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 132,
+   "resultados": 235,
    "errores": [],
    "descartados": {
-    "exclusion": 23,
-    "perfil": 5,
-    "antiguedad": 13,
-    "zona": 12
+    "exclusion": 18,
+    "zona": 17,
+    "perfil": 16,
+    "antiguedad": 4
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
+     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
-     "ubicacion": "Valdivia",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO- HONORARIO-PLAZA VESPUCIO",
+     "titulo": "Técnico de Laboratorio área Recepción de…",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
-     "ubicacion": "Concepción",
-     "motivo": "antiguedad"
+     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
-     "ubicacion": "Quillota",
+     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo de laboratorio médico",
+     "ubicacion": "Puerto montt",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Coquimbo",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnologo Medico",
-     "ubicacion": "Santiago",
-     "motivo": "antiguedad"
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Calama",
+     "motivo": "zona"
     },
     {
-     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
-     "ubicacion": "Talca",
-     "motivo": "exclusion"
+     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
+     "ubicacion": "Calama",
+     "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo Médico Laboratorio Osorno",
-     "ubicacion": "Osorno",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo/a Medico Mejillones",
+     "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
      "ubicacion": "Antofagasta",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo médico (REEMPLAZO)",
-     "ubicacion": "Valparaíso",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo médico",
-     "ubicacion": "Santiago",
-     "motivo": "antiguedad"
-    },
-    {
-     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
-     "ubicacion": "Temuco",
+     "titulo": "TENS ADMINISTRATIVA",
+     "ubicacion": "Talca",
      "motivo": "exclusion"
+    },
+    {
+     "titulo": "TENS de Imágenes (Reemplazo de vacaciones)",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Médico Especialista – Nuevo Centro Médico…",
+     "ubicacion": "San fernando",
+     "motivo": "perfil"
     }
    ]
   },
@@ -243,43 +243,80 @@
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 3,
+   "resultados": 5,
    "errores": [],
    "descartados": {
     "perfil": 1
    },
    "muestra": [
     {
-     "titulo": "Médico SEP/CIEL - Centro Quilicura Achs Salud",
-     "ubicacion": "Las Condes, RM, Chile",
+     "titulo": "Kinesiologa - Estetica",
+     "ubicacion": "Providencia, RM, Chile",
      "motivo": "perfil"
     }
    ]
   },
   "laborum": {
    "nombre": "Laborum",
-   "resultados": 0,
-   "errores": [
-    "«tecnólogo médico»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/empleos-busqueda-tecn%C3%B3logo-m%C3%A9dico.html",
-    "«tecnologo medico»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«resonancia magnética»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«resonancia magnetica»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico radiología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico radiologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«especialista de aplicaciones»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«coordinador imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«coordinador imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«jefe imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«jefe imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES"
-   ],
-   "descartados": {},
-   "muestra": []
+   "resultados": 77,
+   "errores": [],
+   "descartados": {
+    "zona": 6,
+    "exclusion": 3,
+    "perfil": 1
+   },
+   "muestra": [
+    {
+     "titulo": "Tecnólogo Médico",
+     "ubicacion": "Viña del Mar, Región V",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "TECNOLOGO MEDICO LABORATORIO - REEMPLAZO FERIADO LEGAL",
+     "ubicacion": "La Reina, Región Metropolitana",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico o Técnico de Rayos – Antofagasta",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo Médico – Turnos de Cobertura – Antofagasta",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo Médico con Mención en Morfofisiopatología y Citodiagnóstico – Antofagasta",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico/a Imágenes - La serena",
+     "ubicacion": "La Serena, Región IV",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico/a de Resonancia Magnética - Iquique",
+     "ubicacion": "Iquique, Región I",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo(a) Médico en Oftalmología",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Fonoaudiólogo/a y/o Tecnólogo Médico Otorrinolaringología - Concepción",
+     "ubicacion": "Concepción, Región VIII",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Especialista de Desarrollo de Aplicaciones - PwC Chile",
+     "ubicacion": "Las Condes, Región Metropolitana",
+     "motivo": "perfil"
+    }
+   ]
   },
   "bne": {
    "nombre": "Bolsa Nacional de Empleo",
