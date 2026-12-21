@@ -1,8 +1,8 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-21T12:17:28+00:00",
+ "ultimo_chequeo": "2026-12-21T14:17:22+00:00",
  "nuevos": 1,
- "total": 121,
+ "total": 122,
  "palabras_clave": [
   "tecnólogo médico",
   "tecnólogo médico resonancia",
@@ -25,14 +25,24 @@
   },
   "computrabajo": {
    "nombre": "Computrabajo",
-   "resultados": 164,
+   "resultados": 166,
    "errores": [],
    "descartados": {
-    "zona": 18,
-    "exclusion": 20,
-    "perfil": 24
+    "zona": 17,
+    "perfil": 25,
+    "exclusion": 20
    },
    "muestra": [
+    {
+     "titulo": "tecnólogo médico",
+     "ubicacion": "Mejillones, Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
+     "ubicacion": "Santiago - Las condes, R.Metropolitana",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Tecnólogo/a Médico/a",
      "ubicacion": "Mejillones, Antofagasta",
@@ -69,11 +79,6 @@
      "motivo": "exclusion"
     },
     {
-     "titulo": "tecnólogo médico",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
-    },
-    {
      "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
      "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "exclusion"
@@ -81,11 +86,6 @@
     {
      "titulo": "Técnico enfermería Médico Quirúrgico",
      "ubicacion": "Santiago - Estación Central, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
-     "ubicacion": "Santiago - Las condes, R.Metropolitana",
      "motivo": "perfil"
     },
     {
@@ -97,73 +97,73 @@
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 233,
+   "resultados": 132,
    "errores": [],
    "descartados": {
-    "exclusion": 16,
-    "zona": 17,
-    "perfil": 17,
-    "antiguedad": 2
+    "exclusion": 23,
+    "perfil": 5,
+    "antiguedad": 13,
+    "zona": 12
    },
    "muestra": [
     {
-     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
+     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Técnico de Laboratorio área Recepción de…",
+     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
+     "ubicacion": "Valdivia",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO- HONORARIO-PLAZA VESPUCIO",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
+     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
+     "ubicacion": "Concepción",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
+     "ubicacion": "Quillota",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnologo Medico",
      "ubicacion": "Santiago",
-     "motivo": "exclusion"
+     "motivo": "antiguedad"
     },
     {
-     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo de laboratorio médico",
-     "ubicacion": "Puerto montt",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "TENS ADMINISTRATIVA",
+     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
      "ubicacion": "Talca",
      "motivo": "exclusion"
     },
     {
-     "titulo": "TENS de Imágenes (Reemplazo de vacaciones)",
-     "ubicacion": "Santiago",
+     "titulo": "Tecnólogo Médico Laboratorio Osorno",
+     "ubicacion": "Osorno",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Coquimbo",
+     "titulo": "Tecnólogo/a Medico Mejillones",
+     "ubicacion": "Antofagasta",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Calama",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "titulo": "Tecnólogo médico (REEMPLAZO)",
      "ubicacion": "Valparaíso",
      "motivo": "zona"
     },
     {
-     "titulo": "Médico Especialista – Nuevo Centro Médico…",
-     "ubicacion": "San fernando",
-     "motivo": "perfil"
+     "titulo": "Tecnólogo médico",
+     "ubicacion": "Santiago",
+     "motivo": "antiguedad"
     },
     {
-     "titulo": "Jefe/a de Laboratorio Clínico",
-     "ubicacion": "Santiago",
+     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
+     "ubicacion": "Temuco",
      "motivo": "exclusion"
     }
    ]
@@ -173,12 +173,52 @@
    "resultados": 145,
    "errores": [],
    "descartados": {
-    "exclusion": 14,
     "perfil": 23,
-    "zona": 9,
+    "exclusion": 18,
+    "zona": 7,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Jefe (a) de Compensaciones",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo Médico Mención Oftalmología 20 hrs - Temuco",
+     "ubicacion": "Temuco, La Araucanía",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Mención Oftalmología Part Time 20 hrs - Calama",
+     "ubicacion": "Calama, Antofagasta",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Coquimbo",
+     "ubicacion": "Coquimbo, Coquimbo",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Viña del Mar",
+     "ubicacion": "Viña del Mar, Valparaíso",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Analista Negocio Ambulatorio - RedSalud CChC",
+     "ubicacion": "Santiago, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Lo Barnechea",
+     "ubicacion": "Lo Barnechea, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Jefe/a de Operaciones",
+     "ubicacion": "Iquique, Tarapacá",
+     "motivo": "zona"
+    },
     {
      "titulo": "Tens POOL (Vacaciones) - Clínica RedSalud Vitacura",
      "ubicacion": "Vitacura, Metropolitana de Santiago",
@@ -190,11 +230,6 @@
      "motivo": "exclusion"
     },
     {
-     "titulo": "Enfermero/a POOL (Vacaciones) - RedSalud Vitacura",
-     "ubicacion": "Vitacura, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
      "titulo": "Tens Pool Volante (Vacaciones) - RedSalud Providencia",
      "ubicacion": "Providencia, Metropolitana de Santiago",
      "motivo": "exclusion"
@@ -203,58 +238,15 @@
      "titulo": "Enfermero/a Pool Volante - RedSalud Santiago",
      "ubicacion": "Estación Central, Metropolitana de Santiago",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Asistente Ventas",
-     "ubicacion": "Santiago, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Encargado/a de Remuneraciones y Administración de RR.HH. - Coronel",
-     "ubicacion": "Coronel, Biobío",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Analista de Personal Senior",
-     "ubicacion": "Santiago, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Analista de Personal",
-     "ubicacion": "Santiago, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Asistente de Archivos / Clínica MEDS La Dehesa",
-     "ubicacion": "Lo Barnechea, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Auditor Interno Semi Senior - Casa Matriz RedSalud CChC",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Convocatoria Tens",
-     "ubicacion": "Estación Central, Metropolitana de Santiago",
-     "motivo": "exclusion"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 1,
+   "resultados": 0,
    "errores": [],
-   "descartados": {
-    "perfil": 1
-   },
-   "muestra": [
-    {
-     "titulo": "Production Associated Manager",
-     "ubicacion": "Santiago de Chile, RM, Chile",
-     "motivo": "perfil"
-    }
-   ]
+   "descartados": {},
+   "muestra": []
   },
   "laborum": {
    "nombre": "Laborum",
@@ -346,5 +338,5 @@
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-21T10:17:29+00:00"
+ "rss_chiletrabajos": "2026-12-21T14:17:22+00:00"
 }
