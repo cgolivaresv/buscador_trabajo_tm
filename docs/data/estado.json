@@ -1,8 +1,8 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-22T18:17:21+00:00",
- "nuevos": 0,
- "total": 127,
+ "ultimo_chequeo": "2026-12-22T20:17:36+00:00",
+ "nuevos": 1,
+ "total": 128,
  "palabras_clave": [
   "tecnólogo médico",
   "tecnólogo médico resonancia",
@@ -28,11 +28,21 @@
    "resultados": 174,
    "errores": [],
    "descartados": {
-    "perfil": 22,
-    "exclusion": 23,
-    "zona": 19
+    "perfil": 23,
+    "zona": 20,
+    "exclusion": 20
    },
    "muestra": [
+    {
+     "titulo": "Técnico Operativo",
+     "ubicacion": "Temuco, Araucanía",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "tecnologo medico",
+     "ubicacion": "Osorno, Los Lagos",
+     "motivo": "zona"
+    },
     {
      "titulo": "Tecnólogos(as) Médicos Volantes",
      "ubicacion": "Santiago Centro, R.Metropolitana",
@@ -82,54 +92,59 @@
      "titulo": "tecnólogo médico",
      "ubicacion": "Mejillones, Antofagasta",
      "motivo": "zona"
-    },
-    {
-     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
-     "ubicacion": "Santiago - Las condes, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogo/a Médico/a",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 138,
+   "resultados": 239,
    "errores": [],
    "descartados": {
-    "exclusion": 19,
-    "perfil": 5,
-    "antiguedad": 13,
-    "zona": 15
+    "exclusion": 14,
+    "zona": 21,
+    "perfil": 17,
+    "antiguedad": 2
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
+     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
-     "ubicacion": "Valdivia",
-     "motivo": "perfil"
+     "titulo": "Técnico de Laboratorio área Recepción de…",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
-     "ubicacion": "Concepción",
-     "motivo": "antiguedad"
+     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
-     "ubicacion": "Quillota",
+     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo de laboratorio médico",
+     "ubicacion": "Puerto montt",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "TECNOLOGO MEDICO OSORNO",
+     "ubicacion": "Osorno",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnologo Medico",
+     "titulo": "REMPLAZO PRE Y POST NATAL Tecnólogo…",
      "ubicacion": "Santiago",
-     "motivo": "antiguedad"
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo médico reemplazo Imagenología",
+     "ubicacion": "Puerto montt",
+     "motivo": "zona"
     },
     {
      "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
@@ -137,48 +152,68 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
-     "ubicacion": "Talca",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Laboratorio Osorno",
-     "ubicacion": "Osorno",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo/a Medico Mejillones",
-     "ubicacion": "Antofagasta",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Coquimbo",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo médico (REEMPLAZO)",
-     "ubicacion": "Valparaíso",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Calama",
      "motivo": "zona"
     },
     {
-     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
-     "ubicacion": "Temuco",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico en Oftalmología ? Jornada Part Time 30 horas",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
+     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
+     "ubicacion": "Calama",
+     "motivo": "zona"
     }
    ]
   },
   "trabajando": {
    "nombre": "Trabajando.cl",
-   "resultados": 145,
+   "resultados": 153,
    "errores": [],
    "descartados": {
-    "perfil": 27,
-    "exclusion": 12,
-    "zona": 9,
+    "perfil": 24,
+    "exclusion": 16,
+    "zona": 8,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Alumno en Práctica carrera de Diseño Gráfico",
+     "ubicacion": "Recoleta, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Enfermera(o) - Esterilización",
+     "ubicacion": "Recoleta, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tens Diálisis",
+     "ubicacion": "Recoleta, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Técnico en Enfermería / TENS / Ayudante Tecnico (Reemplazo de verano)",
+     "ubicacion": "Independencia, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "TENS Imagenología - RedSalud Santiago",
+     "ubicacion": "Santiago, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Técnico de Laboratorio 4°Turno - reemplazo por vacaciones",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Analista Comercial",
+     "ubicacion": "Iquique, Tarapacá",
+     "motivo": "zona"
+    },
     {
      "titulo": "Analista Talento y Cultura - RedSalud Santiago",
      "ubicacion": "Estación Central, Metropolitana de Santiago",
@@ -203,47 +238,12 @@
      "titulo": "Coordinador/a de Relacionamiento y Vida Estudiantil (Reemplazo)",
      "ubicacion": "Viña del Mar, Valparaíso",
      "motivo": "zona"
-    },
-    {
-     "titulo": "Enfermero (a) Urgencias",
-     "ubicacion": "Recoleta, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Coordinador/a Procesos de Personas",
-     "ubicacion": "Las Condes, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Captador (a) Comercial",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Supervisor de Equipamiento Médico y Mobiliario Clínico Concesionado",
-     "ubicacion": "Cerro Navia, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tens Urgencia (Part Time)",
-     "ubicacion": "Estación Central, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Enfermero/a Jefe Centro Médico y Dental RedSalud - Osorno",
-     "ubicacion": "Osorno, Los Lagos",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Académico/a - Depto. Ingeniería Eléctrica - Facultad de Ingeniería (Jornada completa)",
-     "ubicacion": "Concepción, Biobío",
-     "motivo": "perfil"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 12,
+   "resultados": 14,
    "errores": [],
    "descartados": {
     "zona": 1
@@ -341,7 +341,7 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 0,
+  "leidas": 1,
   "sin_permiso": 0,
   "errores": 0,
   "subieron_a_prioritario": 0
