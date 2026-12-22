@@ -1,6 +1,6 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-22T22:17:25+00:00",
+ "ultimo_chequeo": "2026-12-22T23:10:50+00:00",
  "nuevos": 0,
  "total": 128,
  "palabras_clave": [
@@ -28,11 +28,16 @@
    "resultados": 174,
    "errores": [],
    "descartados": {
-    "perfil": 23,
-    "zona": 20,
-    "exclusion": 20
+    "perfil": 24,
+    "zona": 19,
+    "exclusion": 19
    },
    "muestra": [
+    {
+     "titulo": "Especialista de soporte técnico equipamiento medico de audición y equilibrio modalidad online",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Técnico Operativo",
      "ubicacion": "Temuco, Araucanía",
@@ -87,49 +92,59 @@
      "titulo": "Técnico enfermería Médico Quirúrgico",
      "ubicacion": "Santiago - Estación Central, R.Metropolitana",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "tecnólogo médico",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 138,
+   "resultados": 239,
    "errores": [],
    "descartados": {
-    "exclusion": 19,
-    "perfil": 5,
-    "antiguedad": 13,
-    "zona": 15
+    "exclusion": 14,
+    "zona": 21,
+    "perfil": 17,
+    "antiguedad": 2
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
+     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
-     "ubicacion": "Valdivia",
-     "motivo": "perfil"
+     "titulo": "Técnico de Laboratorio área Recepción de…",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
-     "ubicacion": "Concepción",
-     "motivo": "antiguedad"
+     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
-     "ubicacion": "Quillota",
+     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo de laboratorio médico",
+     "ubicacion": "Puerto montt",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "TECNOLOGO MEDICO OSORNO",
+     "ubicacion": "Osorno",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnologo Medico",
+     "titulo": "REMPLAZO PRE Y POST NATAL Tecnólogo…",
      "ubicacion": "Santiago",
-     "motivo": "antiguedad"
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo médico reemplazo Imagenología",
+     "ubicacion": "Puerto montt",
+     "motivo": "zona"
     },
     {
      "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
@@ -137,34 +152,19 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
-     "ubicacion": "Talca",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Laboratorio Osorno",
-     "ubicacion": "Osorno",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo/a Medico Mejillones",
-     "ubicacion": "Antofagasta",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Coquimbo",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo médico (REEMPLAZO)",
-     "ubicacion": "Valparaíso",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Calama",
      "motivo": "zona"
     },
     {
-     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
-     "ubicacion": "Temuco",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico en Oftalmología ? Jornada Part Time 30 horas",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
+     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
+     "ubicacion": "Calama",
+     "motivo": "zona"
     }
    ]
   },
@@ -243,7 +243,7 @@
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 20,
+   "resultados": 21,
    "errores": [],
    "descartados": {
     "zona": 1
