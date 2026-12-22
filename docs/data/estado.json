@@ -1,7 +1,7 @@
 {
  "version": "1.22.1",
- "ultimo_chequeo": "2026-12-22T16:17:22+00:00",
- "nuevos": 1,
+ "ultimo_chequeo": "2026-12-22T17:35:07+00:00",
+ "nuevos": 0,
  "total": 127,
  "palabras_clave": [
   "tecnólogo médico",
@@ -28,20 +28,15 @@
    "resultados": 174,
    "errores": [],
    "descartados": {
+    "perfil": 22,
     "exclusion": 23,
-    "zona": 19,
-    "perfil": 23
+    "zona": 19
    },
    "muestra": [
     {
-     "titulo": "Técnico en Enfermería Nivel Superior Unidad Toma de Muestras Independencia",
-     "ubicacion": "Santiago - Independencia, R.Metropolitana",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
+     "titulo": "Tecnólogos(as) Médicos Volantes",
      "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "exclusion"
+     "motivo": "perfil"
     },
     {
      "titulo": "Tecnólogo médico con mención en laboratorio",
@@ -69,6 +64,16 @@
      "motivo": "perfil"
     },
     {
+     "titulo": "Técnico en Enfermería Nivel Superior Unidad Toma de Muestras Independencia",
+     "ubicacion": "Santiago - Independencia, R.Metropolitana",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "exclusion"
+    },
+    {
      "titulo": "Técnico enfermería Médico Quirúrgico",
      "ubicacion": "Santiago - Estación Central, R.Metropolitana",
      "motivo": "perfil"
@@ -87,86 +92,15 @@
      "titulo": "Tecnólogo/a Médico/a",
      "ubicacion": "Mejillones, Antofagasta",
      "motivo": "zona"
-    },
-    {
-     "titulo": "Técnico en enfermeria, Consulta Medica, Vitacura",
-     "ubicacion": "Santiago - Vitacura, R.Metropolitana",
-     "motivo": "exclusion"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 237,
+   "resultados": 0,
    "errores": [],
-   "descartados": {
-    "exclusion": 15,
-    "zona": 17,
-    "perfil": 18,
-    "antiguedad": 4
-   },
-   "muestra": [
-    {
-     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Técnico de Laboratorio área Recepción de…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo de laboratorio médico",
-     "ubicacion": "Puerto montt",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo médico reemplazo Imagenología",
-     "ubicacion": "Puerto montt",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
-     "ubicacion": "Antofagasta",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Coquimbo",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Calama",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
-     "ubicacion": "Calama",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "TENS de Imágenes (Reemplazo de vacaciones)",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Médico Especialista – Nuevo Centro Médico…",
-     "ubicacion": "San fernando",
-     "motivo": "perfil"
-    }
-   ]
+   "descartados": {},
+   "muestra": []
   },
   "trabajando": {
    "nombre": "Trabajando.cl",
@@ -336,7 +270,7 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 1,
+  "leidas": 0,
   "sin_permiso": 0,
   "errores": 0,
   "subieron_a_prioritario": 0
