@@ -1,6 +1,6 @@
 {
  "version": "1.23.1",
- "ultimo_chequeo": "2026-12-23T01:38:59+00:00",
+ "ultimo_chequeo": "2026-12-23T01:43:10+00:00",
  "nuevos": 0,
  "total": 130,
  "palabras_clave": [
@@ -246,13 +246,13 @@
    "resultados": 24,
    "errores": [],
    "descartados": {
-    "zona": 1
+    "perfil": 1
    },
    "muestra": [
     {
-     "titulo": "¡Buscamos Médico/a Cirujano/a – Antofagasta!",
-     "ubicacion": "Antofagasta, AN, Chile",
-     "motivo": "zona"
+     "titulo": "Médico Atención Primaria - Centro Quellón Achs Salud",
+     "ubicacion": "Quellón, LL, Chile",
+     "motivo": "perfil"
     }
    ]
   },
@@ -343,7 +343,7 @@
  "descripciones": {
   "leidas": 0,
   "sin_permiso": 0,
-  "errores": 1,
+  "errores": 0,
   "subieron_a_prioritario": 0
  },
  "rss_chiletrabajos": "2026-12-22T22:17:25+00:00",
