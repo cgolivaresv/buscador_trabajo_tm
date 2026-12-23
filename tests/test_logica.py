@@ -530,4 +530,4 @@ def test_radar_gdelt(monkeypatch, cfg):
     rad, err = oportunidades.radar(None, [], cfg["_zona_si"])
     assert not err and [r["url"] for r in rad] == ["https://diario.cl/a", "https://diario.cl/c"]
     assert rad[0]["en_zona"] and rad[0]["fecha"] == "2026-12-15" and not rad[1]["en_zona"]
-    assert "sourcecountry%3Achile" in vistos[0]
+    assert "sourcecountry%3ACI" in vistos[0] and len(vistos) == 1

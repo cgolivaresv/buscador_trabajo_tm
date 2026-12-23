@@ -17,6 +17,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import time
 from datetime import datetime
 from pathlib import Path
 from urllib.parse import quote_plus, urlsplit
@@ -79,19 +80,32 @@ ULTIMO_RADAR: dict = {}  # cuántos titulares trajo GDELT y una muestra, para el
 
 def radar(s, consultas: list[str], zona_si, dias: int = 45) -> tuple[list[dict], str]:
     """Noticias recientes de medios chilenos sobre resonadores nuevos. Devuelve (lista, error).
-    "consultas" son términos extra para la búsqueda (además de resonador / resonancia)."""
-    terminos = ['resonador', '"resonancia magnética"', '"resonancia magnetica"'] + [
-        c for c in (consultas or []) if c and len(c) < 60]
-    q = "(" + " OR ".join(dict.fromkeys(terminos)) + ") sourcecountry:chile"
-    url = GDELT.format(quote_plus(q), dias)
-    if not _permitido(s, url):
-        return [], "el robots.txt de GDELT no permite consultar su API automáticamente"
-    datos = obtener(s, url).json()
-    arts = datos.get("articles") or []
+    "consultas" son términos extra para la búsqueda (además de resonador / resonancia).
+    Se prueban variantes del filtro de país hasta que GDELT devuelva titulares."""
+    terminos = ["resonador", '"resonancia magnetica"'] + [c for c in (consultas or []) if c and len(c) < 60]
+    base = "(" + " OR ".join(dict.fromkeys(terminos)) + ")"
+    variantes = [f"{base} sourcecountry:CI", f"{base} sourcecountry:chile", f"{base} sourcelang:spanish"]
+    arts, intentos = [], []
+    for i, q in enumerate(variantes):
+        url = GDELT.format(quote_plus(q), dias)
+        if i == 0 and not _permitido(s, url):
+            return [], "el robots.txt de GDELT no permite consultar su API automáticamente"
+        if i:
+            time.sleep(6)  # GDELT pide no más de una consulta cada 5 segundos
+        r = obtener(s, url)
+        try:
+            arts = r.json().get("articles") or []
+        except ValueError:
+            arts = []
+        if q.endswith("sourcelang:spanish"):  # sin filtro de país: solo medios .cl
+            arts = [x for x in arts if (x.get("domain") or "").endswith(".cl") or x.get("sourcecountry") == "Chile"]
+        intentos.append({"consulta": q[-24:], "titulares": len(arts), "respuesta": r.text[:160] if not arts else ""})
+        if arts:
+            break
     ULTIMO_RADAR.clear()
-    ULTIMO_RADAR.update({"titulares": len(arts), "muestra": [limpio(x.get("title") or "")[:120] for x in arts[:8]]})
+    ULTIMO_RADAR.update({"titulares": len(arts), "muestra": [limpio(x.get("title") or "")[:120] for x in arts[:8]], "intentos": intentos})
     out, vistos = [], set()
-    for x in datos.get("articles") or []:
+    for x in arts:
         titulo = limpio(x.get("title") or "")
         n = normalizar(titulo)
         if not titulo or n in vistos or not (RADAR_SI.search(n) and RADAR_ACCION.search(n)):
@@ -141,6 +155,7 @@ def revisar(s, cfg: dict, ruta: Path, t: str) -> dict:
             res["radar"], res["radar_error"] = rad, err
             res["radar_revisados"] = ULTIMO_RADAR.get("titulares", 0)
             res["radar_muestra"] = ULTIMO_RADAR.get("muestra", [])
+            res["radar_intentos"] = ULTIMO_RADAR.get("intentos", [])
         except Exception as e:
             res["radar_error"] = f"{type(e).__name__}: {str(e)[:160]}"
     ruta.write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
