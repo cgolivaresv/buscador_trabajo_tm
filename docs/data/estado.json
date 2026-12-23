@@ -1,8 +1,8 @@
 {
- "version": "1.22.1",
- "ultimo_chequeo": "2026-12-23T00:17:27+00:00",
- "nuevos": 0,
- "total": 128,
+ "version": "1.23.0",
+ "ultimo_chequeo": "2026-12-23T01:26:50+00:00",
+ "nuevos": 2,
+ "total": 130,
  "palabras_clave": [
   "tecnólogo médico",
   "tecnólogo médico resonancia",
@@ -49,7 +49,7 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogos(as) Médicos Volantes",
+     "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
      "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "perfil"
     },
@@ -57,6 +57,11 @@
      "titulo": "Tecnólogo médico con mención en laboratorio",
      "ubicacion": "Tocopilla, Antofagasta",
      "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogos(as) Médicos Volantes",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "perfil"
     },
     {
      "titulo": "Técnico en Enfermería de Servicio Médico Quirúrgico (MQ)",
@@ -87,11 +92,6 @@
      "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
      "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Técnico enfermería Médico Quirúrgico",
-     "ubicacion": "Santiago - Estación Central, R.Metropolitana",
-     "motivo": "perfil"
     }
    ]
   },
@@ -173,17 +173,12 @@
    "resultados": 153,
    "errores": [],
    "descartados": {
-    "perfil": 24,
     "exclusion": 16,
+    "perfil": 24,
     "zona": 8,
     "antiguedad": 1
    },
    "muestra": [
-    {
-     "titulo": "Alumno en Práctica carrera de Diseño Gráfico",
-     "ubicacion": "Recoleta, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
     {
      "titulo": "Tens Diálisis",
      "ubicacion": "Recoleta, Metropolitana de Santiago",
@@ -191,6 +186,11 @@
     },
     {
      "titulo": "Enfermera(o) - Esterilización",
+     "ubicacion": "Recoleta, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Alumno en Práctica carrera de Diseño Gráfico",
      "ubicacion": "Recoleta, Metropolitana de Santiago",
      "motivo": "perfil"
     },
@@ -246,13 +246,13 @@
    "resultados": 24,
    "errores": [],
    "descartados": {
-    "perfil": 1
+    "zona": 1
    },
    "muestra": [
     {
-     "titulo": "Médico Atención Primaria - Centro Quellón Achs Salud",
-     "ubicacion": "Quellón, LL, Chile",
-     "motivo": "perfil"
+     "titulo": "¡Buscamos Médico/a Cirujano/a – Antofagasta!",
+     "ubicacion": "Antofagasta, AN, Chile",
+     "motivo": "zona"
     }
    ]
   },
@@ -337,14 +337,128 @@
      "motivo": "exclusion"
     }
    ]
+  },
+  "indeed_es": {
+   "nombre": "Indeed España",
+   "resultados": 6,
+   "errores": [],
+   "descartados": {},
+   "muestra": [],
+   "solo_extra": true
   }
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 0,
+  "leidas": 1,
   "sin_permiso": 0,
-  "errores": 0,
+  "errores": 1,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-22T22:17:25+00:00"
+ "rss_chiletrabajos": "2026-12-22T22:17:25+00:00",
+ "grupos": {
+  "otros": {
+   "nombre": "Otros caminos",
+   "ultimo": "2026-12-23T01:26:50+00:00",
+   "resultados": 130,
+   "aceptados": 3,
+   "errores": []
+  },
+  "remota": {
+   "nombre": "Operación remota",
+   "ultimo": "2026-12-23T01:26:50+00:00",
+   "resultados": 106,
+   "aceptados": 0,
+   "errores": []
+  },
+  "turnos": {
+   "nombre": "Turnos extra",
+   "ultimo": "2026-12-23T01:26:50+00:00",
+   "resultados": 146,
+   "aceptados": 1,
+   "errores": []
+  },
+  "extranjero": {
+   "nombre": "Extranjero",
+   "ultimo": "2026-12-23T01:26:50+00:00",
+   "resultados": 6,
+   "aceptados": 1,
+   "errores": []
+  },
+  "industria": {
+   "nombre": "Industria",
+   "ultimo": "2026-12-23T01:26:50+00:00",
+   "resultados": 104,
+   "aceptados": 0,
+   "errores": []
+  }
+ },
+ "busquedas_extra": [
+  {
+   "id": "otros",
+   "nombre": "Otros caminos",
+   "descripcion": "Docencia, investigación clínica, cursos, consultoría y pasantías en imagenología",
+   "palabras": [
+    "docente tecnología médica",
+    "docente imagenología",
+    "investigación clínica imagenología",
+    "coordinador de investigación clínica",
+    "instructor resonancia magnética",
+    "relator imagenología",
+    "consultor imagenología",
+    "pasantía resonancia magnética"
+   ],
+   "cada_horas": 6
+  },
+  {
+   "id": "remota",
+   "nombre": "Operación remota",
+   "descripcion": "Tecnólogo remoto, centros de operación a distancia de resonadores y soporte remoto",
+   "palabras": [
+    "resonancia remota",
+    "tecnólogo médico remoto",
+    "teletrabajo tecnólogo médico",
+    "remote MRI technologist",
+    "remote scanning"
+   ],
+   "cada_horas": 12
+  },
+  {
+   "id": "turnos",
+   "nombre": "Turnos extra",
+   "descripcion": "Reemplazos, turnos sueltos y part time cerca de Talca, para complementar tu trabajo",
+   "palabras": [
+    "reemplazo tecnólogo médico",
+    "turno tecnólogo médico",
+    "tecnólogo médico part time",
+    "tecnólogo médico fin de semana"
+   ],
+   "cada_horas": 6
+  },
+  {
+   "id": "extranjero",
+   "nombre": "Extranjero",
+   "descripcion": "Resonancia en España (Indeed España); en España el cargo suele llamarse técnico en imagen para el diagnóstico",
+   "palabras": [
+    "técnico resonancia magnética",
+    "técnico superior imagen para el diagnóstico",
+    "TSID resonancia",
+    "MRI radiographer"
+   ],
+   "cada_horas": 12
+  },
+  {
+   "id": "industria",
+   "nombre": "Industria",
+   "descripcion": "Especialista de aplicaciones o de producto en fabricantes, distribuidores, software de imágenes y medios de contraste",
+   "palabras": [
+    "application specialist",
+    "clinical specialist imaging",
+    "especialista clínico imágenes",
+    "especialista de producto imagenología",
+    "product specialist radiology",
+    "medios de contraste"
+   ],
+   "cada_horas": 6
+  }
+ ]
 }
