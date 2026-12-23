@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.robotparser import RobotFileParser
@@ -18,6 +19,10 @@ from bs4 import BeautifulSoup
 from .comun import USER_AGENT, limpio, obtener
 
 MAX_LINEAS = 400
+# Para páginas del directorio o pegadas desde la página: solo se avisa si el texto nuevo
+# parece un cargo o concurso (evita issues por noticias o banners que cambian).
+CARGO = re.compile(r"tecnolog|resonanc|imagenolog|radiolog|concurso|vacante|postula|llamado|cargo|oferta|empleo|reemplazo|"
+                   r"profesional|especialista|application|specialist|technologist|job|position|career", re.I)
 
 
 def _permitido(s, url: str, cache: dict) -> bool:
@@ -72,6 +77,11 @@ def revisar(s, paginas: list[dict], ruta: Path, t: str) -> tuple[list[dict], lis
                 agregadas = [x for x in lineas if x not in set(reg["lineas"])]
                 quitadas = [x for x in reg["lineas"] if x not in set(lineas)]
                 reg["cambiado"] = t
+                if pg.get("solo_cargos") and not any(CARGO.search(x) for x in agregadas):
+                    reg["hash"], reg["lineas"] = h, lineas
+                    nuevo[url] = reg
+                    resumen.append({k: reg[k] for k in ("nombre", "url", "revisado", "cambiado", "error")})
+                    continue
                 cuerpo = [f"Cambió la página de **{nombre}**: {url}\n"]
                 if agregadas:
                     cuerpo.append("**Texto nuevo:**\n" + "\n".join(f"- {x}" for x in agregadas[:25]))

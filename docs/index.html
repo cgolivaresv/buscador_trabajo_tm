@@ -30,6 +30,7 @@
   color-scheme:dark;
 }
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html,body{height:100%}
 body{margin:0;overflow:hidden;background:var(--bg);color:var(--ink);font:14px/1.45 var(--body);
   padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
@@ -166,7 +167,7 @@ select{background:var(--panel-2);border:1px solid var(--line);border-radius:2px;
   .izq .scroll{overflow:visible;flex:none}
   .izq .grupo{display:none;padding:0 0 6px;border:0}
   .izq .grupo.vistas{display:flex;overflow-x:auto;scrollbar-width:none;padding:6px;gap:6px}
-  .izq .grupo.vistas h3{display:none}
+  .izq .grupo.vistas h3,.izq .grupo.vistas h4{display:none}
   .izq .grupo.vistas .paso{width:auto;flex:none;border:1px solid var(--line);border-radius:2px;padding:6px 10px}
   .izq .grupo.vistas .paso[aria-pressed=true]{border-color:var(--orange)}
   .izq .grupo.vistas .paso .n{margin-left:6px}
@@ -204,6 +205,38 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 .dlg input{width:100%;height:34px;background:var(--panel-2);border:1px solid var(--line);border-radius:2px;padding:0 10px;font-family:var(--mono);font-size:13px}
 .dlg .fila-btn{display:flex;gap:8px;flex-wrap:wrap}.dlg .fila-btn .btn{padding:0 14px}
 .dlg .msg{min-height:1.2em;font-size:13px}.dlg .msg.ok{color:var(--ok)}.dlg .msg.bad{color:var(--bad)}
+/* v1.23: pestañas extra, directorio, oportunidades, rentas, jornada, ficha de empresa */
+.paso.sep{pointer-events:none}
+.vistas h4{margin:10px 12px 2px;font:600 10px/1 var(--ui);text-transform:uppercase;letter-spacing:.16em;color:var(--dim)}
+.fila.resalta{box-shadow:inset 3px 0 0 var(--warn)}
+.fila.resalta.sel{box-shadow:inset 3px 0 0 var(--orange)}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:3px}
+.tags i{font:600 10px/1 var(--ui);font-style:normal;letter-spacing:.08em;text-transform:uppercase;padding:3px 5px;border:1px solid var(--line);border-radius:2px;color:#bdbdbd}
+.tags i.rep{border-color:var(--warn);color:var(--warn)}
+.tags i.grp{border-color:#5a7fa8;color:#8fb3da}
+.etq .rep{border-color:var(--warn);color:var(--warn)}
+.etq .grp{border-color:#5a7fa8;color:#8fb3da}
+.jor{display:flex;align-items:center;gap:6px;width:100%;border:0;background:none;padding:5px 12px;cursor:pointer;text-align:left;font:500 13.5px/1.2 var(--ui);color:#cfcfcf}
+.jor:hover{background:var(--panel-2)}
+.jor b{margin-left:auto;font:600 10.5px/1 var(--ui);letter-spacing:.1em;text-transform:uppercase;padding:3px 6px;border-radius:2px;border:1px solid var(--line);color:var(--muted)}
+.jor b.ocultar{border-color:var(--bad);color:var(--bad)} .jor b.resaltar{border-color:var(--warn);color:var(--warn)}
+.esp-vista{padding:12px 14px 24px;display:grid;gap:14px;align-content:start}
+.esp-vista h3{margin:6px 0 0;font:600 12px/1 var(--ui);text-transform:uppercase;letter-spacing:.14em;color:var(--muted)}
+.esp-vista p{margin:0;color:#cfcfcf}
+.tbl{width:100%;border-collapse:collapse;font-size:13.5px}
+.tbl th{text-align:left;font:600 11px/1 var(--ui);text-transform:uppercase;letter-spacing:.1em;color:var(--muted);background:var(--panel-3);padding:8px;border-bottom:1px solid var(--line)}
+.tbl td{padding:8px;border-bottom:1px solid #2a2a2a;vertical-align:top}
+.tbl tr.clic{cursor:pointer}.tbl tr.clic:hover td{background:var(--panel-3)}
+.tbl tr.sel td{background:#3a2716}
+.tbl td.num{font-family:var(--mono);font-size:12.5px;white-space:nowrap}
+.tbl .sub{display:block;color:var(--muted);font-size:12px}
+.lnks{display:flex;flex-wrap:wrap;gap:6px 12px;font:500 13px var(--ui)}
+.lnks a{text-decoration:none}.lnks a:hover{text-decoration:underline}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.campo-txt{width:100%;height:32px;background:var(--panel-2);border:1px solid var(--line);border-radius:2px;padding:0 10px;font-size:13.5px}
+.barra-r{height:8px;background:var(--panel-3);border-radius:1px;position:relative;min-width:120px}
+.barra-r span{position:absolute;top:0;bottom:0;background:var(--orange);opacity:.75}
+.barra-r em{position:absolute;top:-3px;bottom:-3px;width:2px;background:#fff}
 .dlg .adv{font-size:12.5px;color:var(--warn);border-left:2px solid var(--warn);padding:4px 10px;background:rgba(232,178,58,.08)}
 </style>
 </head>
@@ -224,12 +257,14 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
       <div class="cab">Programa <em id="totalProg"></em></div>
       <div class="scroll">
         <div class="grupo vistas" id="vistas"><h3>Vistas</h3></div>
+        <div class="grupo"><h3>Jornada</h3><div id="jornadas"></div><p class="nota" style="margin-top:4px">Toca un tipo para ocultarlo o resaltarlo en la cola.</p></div>
         <div class="grupo"><h3>Fuentes</h3><div id="sitios"></div></div>
+        <div class="grupo" id="grpExtra" hidden><h3>Búsquedas extra</h3><div id="extras"></div></div>
         <div class="grupo"><h3>Palabras clave</h3><div id="palabras"></div></div>
         <div class="grupo" id="grpEmp" hidden><h3>Empresas descartadas</h3><div id="empresasDesc"></div></div>
         <div class="grupo" id="grpVig" hidden><h3>Páginas vigiladas</h3><div id="vigiladas"></div></div>
         <div class="grupo">
-          <p class="nota">Revisión cada hora, de 7:00 a 22:00. Para cambiar palabras, zona o fuentes, edita <a id="cfgLink" href="#">config.yml</a>. Tus marcas se sincronizan entre dispositivos desde el botón de la barra inferior. En el celular, desliza un aviso hacia la izquierda para descartarlo.</p>
+          <p class="nota">Revisión cada 2 horas, de 7:17 a 21:17; las búsquedas extra, cada 6 o 12 horas. Para cambiar palabras, zona o fuentes, edita <a id="cfgLink" href="#">config.yml</a>. Tus marcas se sincronizan entre dispositivos desde el botón de la barra inferior. En el celular, desliza un aviso hacia la izquierda para descartarlo.</p>
           <p class="nota">Empleos Públicos (hospitales y Servicios de Salud) no permite revisión automática: <a href="https://www.empleospublicos.cl/pub/convocatorias/convocatorias.aspx" target="_blank" rel="noopener">abrir portal</a>.</p>
         </div>
       </div>
@@ -243,7 +278,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
           <input type="search" id="q" placeholder="Filtrar por cargo, empresa o lugar" aria-label="Filtrar por texto"></label>
         <select id="sitioF" aria-label="Filtrar por fuente"><option value="">Todas las fuentes</option></select>
       </div>
-      <div class="tabla thead">
+      <div class="tabla thead" id="thead">
         <div></div><div>Cargo</div><div>Empresa</div><div>Ubicación</div><div>Fuente</div><div class="col-fecha">Encontrado</div>
       </div>
       <div class="scroll" id="lista" role="listbox" aria-label="Avisos" tabindex="0">
@@ -293,9 +328,14 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 </div></dialog>
 
 <script>
-const VERSION="1.22.1";
-const NOM={linkedin:"LinkedIn",computrabajo:"Computrabajo",chiletrabajos:"Chiletrabajos",trabajando:"Trabajando.cl",indeed:"Indeed",laborum:"Laborum",google:"Google Empleos",bne:"BNE (SENCE)",linkedin_correo:"LinkedIn (correo)"};
+const VERSION="1.23.0";
+const NOM={linkedin:"LinkedIn",computrabajo:"Computrabajo",chiletrabajos:"Chiletrabajos",trabajando:"Trabajando.cl",indeed:"Indeed",laborum:"Laborum",google:"Google Empleos",bne:"BNE (SENCE)",linkedin_correo:"LinkedIn (correo)",indeed_es:"Indeed España"};
 const VISTAS=[["activos","Activos"],["prioritarios","Prioritarios"],["nuevo","Nuevos"],["visto","Vistos"],["proceso","En proceso"],["descartado","Descartados"],["cerrados","Cerrados"]];
+const ESPECIALES=[["directorio","Directorio"],["oportunidades","Oportunidades"],["rentas","Rentas"]];
+const GRUPOS_DEF=[["otros","Otros caminos"],["remota","Operación remota"],["turnos","Turnos extra"],["extranjero","Extranjero"],["industria","Industria"]];
+const JOR={reemplazo:"Reemplazo",turnos:"Turnos",part_time:"Part time",honorarios:"Honorarios",fin_de_semana:"Fin de semana",completa:"Jornada completa",indefinido:"Indefinido",plazo_fijo:"Plazo fijo"};
+const TIPO_C={clinica:"Clínica",hospital:"Hospital",servicio_salud:"Servicio de Salud",universidad:"Universidad",fabricante:"Fabricante",distribuidor:"Distribuidor",software:"Software de imágenes",contraste:"Contraste e inyectores"};
+const CAT={resonancia:"TM resonancia",scanner:"TM scanner",radiologia:"TM radiología",imagenologia:"TM imagenología",jefatura:"Jefatura",industria:"Industria",docencia:"Docencia",investigacion:"Investigación",otros:"Otros"};
 const LAB={nuevo:"Nuevo",visto:"Visto",postule:"Postulé",entrevista:"Entrevista",oferta:"Oferta",descartado:"Descartado"};
 const PROCESO=["postule","entrevista","oferta"];
 const ICO={
@@ -309,16 +349,23 @@ const ICO={
   oferta:'<svg viewBox="0 0 16 16" fill="#4fbf6b"><path d="m8 1.5 1.9 4 4.4.5-3.3 3 .9 4.3L8 11.1l-3.9 2.2.9-4.3-3.3-3 4.4-.5z"/></svg>',
   descartado:'<svg viewBox="0 0 16 16" fill="none" stroke="#8c8c8c" stroke-width="1.8"><path d="m4 4 8 8M12 4l-8 8"/></svg>',
   cerrados:'<svg viewBox="0 0 16 16" fill="none" stroke="#e5533d" stroke-width="1.6"><circle cx="8" cy="8" r="5.5"/><path d="M4.2 11.8 11.8 4.2"/></svg>',
+  grupo:'<svg viewBox="0 0 16 16" fill="none" stroke="#8fb3da" stroke-width="1.5"><path d="M2 5h12M2 8h12M2 11h12"/><circle cx="5" cy="5" r="1.2" fill="#8fb3da"/></svg>',
+  directorio:'<svg viewBox="0 0 16 16" fill="none" stroke="#bdbdbd" stroke-width="1.5"><rect x="2.5" y="2" width="11" height="12" rx="1"/><path d="M5 5h6M5 8h6M5 11h4"/></svg>',
+  oportunidades:'<svg viewBox="0 0 16 16" fill="none" stroke="#e8b23a" stroke-width="1.5"><circle cx="8" cy="8" r="5.5"/><circle cx="8" cy="8" r="2.5"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2"/></svg>',
+  rentas:'<svg viewBox="0 0 16 16" fill="none" stroke="#4fbf6b" stroke-width="1.6"><path d="M2 13h12M4 11V7M8 11V4M12 11V8"/></svg>',
   sinver:'<svg viewBox="0 0 16 16" fill="none" stroke="#e8b23a" stroke-width="1.6"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3.5l2 1.5"/></svg>'
 };
 const KEY_VIEJO="buscador-tm-estados",KSEL="buscador-tm-sel",KMARCAS="buscador-tm-marcas",KTOKEN="buscador-tm-token";
 let avisos=[],vista="activos",sitioF="",q="",sel=null,lista=[],ultimoEstado={};
+let directorio={centros:[],industria:[],eventos:[]},oport={},rentas={avisos:{}},selCentro=null,dirTipo="",rentaCat="",rentaReg="";
+const KJOR="buscador-tm-jornada";
 const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}};
 sel=ls.get(KSEL);
 // Marcas: copia local (la página funciona sin conexión) + repositorio (fuente común entre dispositivos).
 let marcas=(()=>{try{return JSON.parse(ls.get(KMARCAS))||null}catch(e){return null}})()||{avisos:{},empresas_descartadas:[]};
-marcas.avisos=marcas.avisos||{};marcas.empresas_descartadas=marcas.empresas_descartadas||[];
-let token=ls.get(KTOKEN),pendEmp=[],pendIds=new Set(),timer=null,subiendo=false;
+marcas.avisos=marcas.avisos||{};marcas.empresas_descartadas=marcas.empresas_descartadas||[];marcas.centros=marcas.centros||{};
+let jorPref=(()=>{try{return JSON.parse(ls.get(KJOR))||{}}catch(e){return{}}})();
+let token=ls.get(KTOKEN),pendEmp=[],pendIds=new Set(),pendCentros=new Set(),timer=null,subiendo=false;
 const guardarLocal=()=>ls.set(KMARCAS,JSON.stringify(marcas));
 const $=id=>document.getElementById(id);
 const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
@@ -330,7 +377,27 @@ const normE=t=>norm(t).replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim();
 const empDesc=a=>!!a.empresa&&marcas.empresas_descartadas.some(e=>normE(e)===normE(a.empresa));
 const estado=a=>{const m=marcas.avisos[a.id];if(m&&m.estado&&m.estado!=="nuevo")return m.estado;return(a.auto_descartado||empDesc(a))?"descartado":"nuevo"};
 const cerrado=a=>a.vigencia==="cerrado";
-const enVista=(a,id)=>id==="cerrados"?cerrado(a):cerrado(a)?false:id==="activos"?estado(a)!=="descartado":id==="prioritarios"?(a.afinidad===3&&estado(a)!=="descartado"):id==="proceso"?PROCESO.includes(estado(a)):estado(a)===id;
+// Pestañas extra: los avisos de su búsqueda propia y, además, los de la cola principal que calzan.
+const MAULE_JOR=["reemplazo","turnos","part_time","fin_de_semana","honorarios"];
+const CRITERIO={otros:a=>["docencia","investigacion"].includes(a.categoria),remota:a=>/remot|teletrabajo|a distancia|desde casa|home office/.test(norm(a.titulo)),
+  turnos:a=>a.region==="Maule"&&(a.jornada_tipo||[]).some(x=>MAULE_JOR.includes(x)),extranjero:a=>a.region==="Extranjero",industria:a=>a.categoria==="industria"};
+const esGrupo=id=>GRUPOS_DEF.some(([g])=>g===id);
+const enGrupo=(a,id)=>a.grupo===id||(!a.grupo&&CRITERIO[id]&&CRITERIO[id](a));
+const enVista=(a,id)=>{if(esGrupo(id))return !cerrado(a)&&estado(a)!=="descartado"&&enGrupo(a,id);
+  if(a.grupo&&!["proceso","descartado","cerrados"].includes(id))return false;  // los de búsquedas extra, solo en su pestaña
+  return id==="cerrados"?cerrado(a):cerrado(a)?false:id==="activos"?estado(a)!=="descartado":id==="prioritarios"?(a.afinidad===3&&estado(a)!=="descartado"):id==="proceso"?PROCESO.includes(estado(a)):estado(a)===id};
+const esEspecial=id=>ESPECIALES.some(([e])=>e===id);
+const ocultoJor=a=>(a.jornada_tipo||[]).some(x=>jorPref[x]==="ocultar");
+const resaltaJor=a=>(a.jornada_tipo||[]).some(x=>jorPref[x]==="resaltar");
+// Directorio: reconoce el centro o empresa de un aviso por su nombre o alias.
+let _claves=null;
+function clavesDir(){if(_claves)return _claves;_claves=[];[...directorio.centros,...directorio.industria].forEach(c=>{[c.nombre,...(c.alias||[])].forEach(k=>{const n=normE(k);if(n.length>=3)_claves.push([n,c])})});
+  _claves.sort((x,y)=>y[0].length-x[0].length);return _claves}
+function centroDe(empresa){const e=" "+normE(empresa)+" ";if(e.trim()==="")return null;const hit=clavesDir().find(([k])=>e.includes(" "+k+" "));return hit?hit[1]:null}
+const avisosDe=c=>avisos.filter(a=>!a.duplicado_de&&a.empresa&&centroDe(a.empresa)===c);
+const datoCentro=c=>marcas.centros[c.nombre]||{};
+const gbusca=q=>"https://www.google.com/search?q="+encodeURIComponent(q);
+const fmtCLP=n=>"$"+Math.round(n).toLocaleString("es-CL");
 const esAngosta=()=>window.matchMedia("(max-width:1180px)").matches;
 
 // Enlace a config.yml en GitHub, deducido de la URL de Pages (usuario.github.io/repo).
@@ -347,14 +414,23 @@ $("verPrograma").onclick=()=>{const x=$("izq").classList.toggle("expandida");$("
 
 const deFuente=(a,k)=>a.sitio===k||(a.tambien_en||[]).some(o=>o.sitio===k);
 const MOTIVO={perfil:"no calzan con tu perfil",zona:"fuera de tu zona",exclusion:"excluidos (TENS, auxiliar…)",empresa:"de empresas descartadas",antiguedad:"con más de 48 horas"};
-function pool(){return avisos.filter(a=>!a.duplicado_de&&(!sitioF||deFuente(a,sitioF))&&(!q||norm([a.titulo,a.empresa,a.ubicacion].join(" ")).includes(q)))}
+function pool(){return avisos.filter(a=>!a.duplicado_de&&!ocultoJor(a)&&(!sitioF||deFuente(a,sitioF))&&(!q||norm([a.titulo,a.empresa,a.ubicacion].join(" ")).includes(q)))}
 
 function render(){
   const p=pool();
   const v=$("vistas");v.querySelectorAll(".paso").forEach(x=>x.remove());
-  VISTAS.forEach(([id,l])=>{const b=el("button","paso");b.type="button";b.setAttribute("aria-pressed",String(vista===id));
-    const i=el("span","ico");i.innerHTML=ICO[id]||ICO.visto;b.append(i,el("span",null,l),el("span","n",p.filter(a=>enVista(a,id)).length));
-    b.onclick=()=>{vista=id;render()};v.append(b)});
+  v.querySelectorAll("h4").forEach(x=>x.remove());
+  const boton=(id,l,n,ico)=>{const b=el("button","paso");b.type="button";b.setAttribute("aria-pressed",String(vista===id));
+    const i=el("span","ico");i.innerHTML=ico||ICO[id]||ICO.visto;b.append(i,el("span",null,l));if(n!=null)b.append(el("span","n",n));
+    b.onclick=()=>{if(vista!==id)$("lista").scrollTop=0;vista=id;if(esAngosta())$("derecha").classList.remove("abierta");render()};v.append(b)};
+  VISTAS.forEach(([id,l])=>boton(id,l,p.filter(a=>enVista(a,id)).length));
+  const nomG=Object.fromEntries((ultimoEstado.busquedas_extra||[]).map(g=>[g.id,g.nombre]));
+  v.append(el("h4",null,"Otros caminos"));
+  GRUPOS_DEF.forEach(([id,l])=>boton(id,nomG[id]||l,p.filter(a=>enVista(a,id)).length,ICO.grupo));
+  v.append(el("h4",null,"Herramientas"));
+  ESPECIALES.forEach(([id,l])=>boton(id,l,id==="directorio"?directorio.centros.length+directorio.industria.length:id==="oportunidades"?((oport.licitaciones||[]).length+(oport.radar||[]).length):Object.keys(rentas.avisos||{}).length));
+  $("thead").hidden=esEspecial(vista);
+  if(esEspecial(vista)){renderEspecial();pieEstado();return}
   const rango=a=>a.vigencia==="sin_ver"?1:0;  // los que ya no aparecen van al final
   lista=p.filter(a=>enVista(a,vista)).sort((x,y)=>(rango(x)-rango(y))||((y.afinidad||1)-(x.afinidad||1))||String(y.encontrado||"").localeCompare(String(x.encontrado||"")));
   $("contador").textContent=lista.length+" / "+avisos.filter(a=>!a.duplicado_de).length;
@@ -378,6 +454,12 @@ function render(){
     const c=el("div","cargo");if(a.afinidad===3)c.append(el("span","estrella","★"));c.append(a.titulo);
     c.append(el("span","sub solo-movil",[a.empresa,a.ubicacion,NOM[a.sitio]].filter(Boolean).join(" · ")));
     const extra=[a.renta,a.jornada].filter(Boolean).join(" · ");if(extra)c.append(el("span","sub",extra));
+    const tg=el("span","tags");
+    if(a.republicado)tg.append(Object.assign(el("i","rep",`Republicado ${a.republicado.veces}.ª vez`),{title:"Visto por primera vez el "+fecha(a.republicado.primero)}));
+    if(a.grupo&&!esGrupo(vista))tg.append(el("i","grp",nomG[a.grupo]||a.grupo));
+    (a.jornada_tipo||[]).filter(x=>jorPref[x]==="resaltar").forEach(x=>tg.append(el("i",null,JOR[x]||x)));
+    if(tg.childNodes.length)c.append(tg);
+    if(resaltaJor(a))f.classList.add("resalta");
     f.append(ic,c,el("div","col-emp",a.empresa||"—"),el("div","col-ub",a.ubicacion||"—"),el("div","fuente",NOM[a.sitio]||a.sitio),el("div","fecha col-fecha",fmtCorto(a.encontrado)));
     if(lista.indexOf(a)%2)f.classList.add("par");
     f.onclick=()=>{if(f.dataset.deslizado)return;seleccionar(a.id,true)};f.ondblclick=()=>window.open(a.url,"_blank","noopener");
@@ -385,6 +467,9 @@ function render(){
     box.append(w)});
   const actual=avisos.find(a=>a.id===sel);
   tarjeta(actual&&!actual.duplicado_de?actual:null);
+  pieEstado();
+}
+function pieEstado(){
   const vis=avisos.filter(a=>!a.duplicado_de);
   $("eTotal").textContent=vis.filter(a=>!cerrado(a)).length;
   $("ePrio").textContent=vis.filter(a=>a.afinidad===3&&!cerrado(a)&&estado(a)!=="descartado").length;
@@ -456,6 +541,8 @@ function tarjeta(a){const t=$("tarjeta");t.replaceChildren();
   if(a.prioridad_por_descripcion)pe.title="El título es genérico, pero la descripción del aviso menciona resonancia";
   etq.append(a.afinidad===3?pe:el("span",null,"Afín"));
   etq.append(cerrado(a)?el("span","cerrado","Cerrado"):el("span",st,LAB[st]));
+  if(a.grupo){const ng=(ultimoEstado.busquedas_extra||[]).find(g=>g.id===a.grupo);etq.append(el("span","grp",ng?ng.nombre:a.grupo))}
+  if(a.republicado)etq.append(Object.assign(el("span","rep",`Republicado · ${a.republicado.veces}.ª vez`),{title:"La misma empresa publicó este cargo por primera vez el "+fecha(a.republicado.primero)}));
   t.append(etq,el("h2","tit",a.titulo));
   const dl=el("dl","params");
   const fila=(k,v,num)=>{if(!v)return;dl.append(el("dt",null,k));const d=el("dd",num?"num":null);if(v instanceof Node)d.append(v);else d.textContent=v;dl.append(d)};
@@ -467,6 +554,7 @@ function tarjeta(a){const t=$("tarjeta");t.replaceChildren();
   fila("Encontrado",fmt(a.encontrado),true);fila("Visto en sitio",fmt(a.visto_ultima_vez),true);
   fila("Búsquedas",(a.palabras||[]).join(" · "));
   t.append(dl);
+  if(a.empresa&&!/confidencial|reservad/i.test(a.empresa))fichaEmpresa(t,a);
   if(a.descripcion){t.append(el("div","sec","Descripción"));const ds=el("div","desc",a.descripcion);t.append(ds);
     if(a.descripcion.length>420){const b=el("button","mas","Ver todo");b.type="button";b.onclick=()=>{const x=ds.classList.toggle("abierta");b.textContent=x?"Ver menos":"Ver todo"};t.append(b)}}
   else if(a.descripcion_error)t.append(el("div","sec",""),el("div","nota",`Sin descripción: ${a.descripcion_error}.`));
@@ -488,6 +576,130 @@ function tarjeta(a){const t=$("tarjeta");t.replaceChildren();
     h.slice().reverse().forEach(x=>{const li=el("li");li.append(el("span",null,fmtCorto(x.fecha)),el("span",null,LAB[x.estado]||"Sin marca"));ul.append(li)});t.append(ul)}
 }
 
+// ---------------- Ficha de empresa (en la tarjeta del aviso)
+const MARCAS_RM=/siemens|ge healthcare|general electric|\bge\b|philips|canon|toshiba|united imaging|hitachi|fujifilm|esaote/i;
+function equipoDetectado(lista){ // frases de las descripciones que nombran el resonador
+  const out=[];lista.forEach(a=>{const d=a.descripcion||"";const re=/[^.\n]{0,60}(resonador|equipo de resonancia|resonancia magn[ée]tica)[^.\n]{0,80}/gi;let m;
+    while((m=re.exec(d))&&out.length<3){const s=m[0].trim();if((MARCAS_RM.test(s)||/\b\d(?:[.,]\d)?\s?t(?:esla)?\b/i.test(s))&&!out.includes(s))out.push(s)}});return out}
+function fichaEmpresa(t,a){
+  const c=centroDe(a.empresa),dc=c?datoCentro(c):(marcas.centros[a.empresa]||{});
+  t.append(el("div","sec","Empresa"));
+  const dl=el("dl","params");const fila=(k,v)=>{if(!v)return;dl.append(el("dt",null,k));const d=el("dd");if(v instanceof Node)d.append(v);else d.textContent=v;dl.append(d)};
+  if(c){fila("Directorio",[c.nombre,TIPO_C[c.tipo],c.ciudad||c.region].filter(Boolean).join(" · "));if(c.nota)fila("Nota",c.nota)}
+  const eq=dc.equipo||(c&&c.equipo)||"";const det=equipoDetectado(avisosDe(c||{}).length?avisosDe(c):avisos.filter(x=>normE(x.empresa)===normE(a.empresa)));
+  fila("Resonador",eq||(det.length?"En sus avisos: «"+det[0]+"»":""));
+  const otros=c?avisosDe(c):avisos.filter(x=>!x.duplicado_de&&normE(x.empresa)===normE(a.empresa));
+  if(otros.length>1){const s=el("span");otros.filter(x=>x.id!==a.id).slice(0,6).forEach((x,i)=>{if(i)s.append(" · ");const l=el("a",null,x.titulo);l.href="#";l.onclick=e=>{e.preventDefault();if(enVista(x,vista))seleccionar(x.id,true);else{sel=x.id;tarjeta(x)}};s.append(l)});fila(`Otros avisos (${otros.length-1})`,s)}
+  if(dl.childNodes.length)t.append(dl);
+  const ln=el("div","lnks");const L=(txt,url)=>{const x=el("a",null,txt);x.href=url;x.target="_blank";x.rel="noopener";ln.append(x)};
+  if(c&&c.web)L("Sitio web ›",c.web);
+  if(dc.empleo)L("Su página de empleo ›",dc.empleo);
+  L("Buscar «trabaja con nosotros»",gbusca(a.empresa+" trabaja con nosotros"));
+  L("Mapa",`https://www.google.com/maps/search/${encodeURIComponent(a.empresa+" "+(a.ubicacion||""))}`);
+  L("LinkedIn",`https://www.linkedin.com/search/results/companies/?keywords=${encodeURIComponent(a.empresa)}`);
+  L("Opiniones de trabajadores",gbusca(a.empresa+" opiniones trabajadores"));
+  if(c){const b=el("a",null,"Ver en el directorio");b.href="#";b.onclick=e=>{e.preventDefault();selCentro=c.nombre;vista="directorio";render()};ln.append(b)}
+  t.append(ln);
+}
+
+// ---------------- Datos por centro (resonador, página de empleo, nota), sincronizados en marcas.json
+function guardarCentro(nombre,campo,valor){const prev=marcas.centros[nombre]||{};if((prev[campo]||"")===valor)return;
+  marcas.centros[nombre]={...prev,[campo]:valor,cambio:new Date().toISOString()};pendCentros.add(nombre);guardarLocal();programarSubida()}
+
+// ---------------- Vistas especiales: Directorio, Oportunidades, Rentas
+function renderEspecial(){const box=$("lista");box.replaceChildren();lista=[];const w=el("div","esp-vista");box.append(w);
+  $("contador").textContent="";
+  if(vista==="directorio")vistaDirectorio(w);else if(vista==="oportunidades")vistaOportunidades(w);else vistaRentas(w);
+  if(vista!=="directorio")tarjeta(avisos.find(a=>a.id===sel&&!a.duplicado_de)||null)}
+
+function vistaDirectorio(w){
+  const todos=[...directorio.centros,...directorio.industria];
+  const f=el("div","filtros");const s=el("select");s.setAttribute("aria-label","Tipo");s.append(Object.assign(el("option",null,"Todos los tipos"),{value:""}));
+  Object.entries(TIPO_C).forEach(([k,v])=>{if(todos.some(c=>c.tipo===k))s.append(Object.assign(el("option",null,v),{value:k}))});s.value=dirTipo;s.onchange=()=>{dirTipo=s.value;render()};f.append(s);
+  w.append(el("p",null,"Centros, empresas y universidades de Santiago a Valdivia. Toca uno para anotar su resonador o pegar su página de empleo: si la sincronización está conectada, el buscador la vigila y te avisa cuando aparece un cargo."),f);
+  const lst=todos.filter(c=>(!dirTipo||c.tipo===dirTipo)&&(!q||norm([c.nombre,c.ciudad,c.region,...(c.alias||[])].join(" ")).includes(q)));
+  $("contador").textContent=lst.length+" / "+todos.length;
+  const tb=el("table","tbl");tb.innerHTML="<thead><tr><th>Nombre</th><th>Lugar</th><th>Resonador</th><th>Avisos</th></tr></thead>";const bd=el("tbody");
+  lst.forEach(c=>{const tr=el("tr","clic"+(selCentro===c.nombre?" sel":""));const dc=datoCentro(c);const n=avisosDe(c).length;
+    const td1=el("td");td1.append(el("span",null,c.nombre),el("span","sub",TIPO_C[c.tipo]+(dc.empleo?" · empleo vigilado":"")));
+    tr.append(td1,el("td",null,[c.ciudad,c.region].filter(Boolean).join(", ")||"—"),el("td",null,dc.equipo||c.equipo||"—"),el("td","num",n||"—"));
+    tr.onclick=()=>{selCentro=c.nombre;render();if(esAngosta())$("derecha").classList.add("abierta")};bd.append(tr)});
+  tb.append(bd);w.append(tb);
+  if((directorio.eventos||[]).length){w.append(el("h3",null,"Congresos y jornadas"));const te=el("table","tbl");const b2=el("tbody");
+    directorio.eventos.forEach(e=>{const tr=el("tr");const td=el("td");if(e.web){const a=el("a",null,e.nombre);a.href=e.web;a.target="_blank";a.rel="noopener";td.append(a)}else td.append(e.nombre);
+      if(e.nota)td.append(el("span","sub",e.nota));tr.append(td,el("td","num",e.cuando||""));b2.append(tr)});te.append(b2);w.append(te);
+    w.append(el("p",null,"Las fechas son las habituales de cada evento: confírmalas en su sitio antes de planificar."))}
+  const c=todos.find(x=>x.nombre===selCentro);tarjetaCentro(c||null)}
+
+function tarjetaCentro(c){const t=$("tarjeta");t.replaceChildren();
+  if(!c){const d=el("div","vacio");d.append(el("b",null,"Sin centro seleccionado"),"Elige un centro o empresa del directorio.");t.append(d);return}
+  const dc=datoCentro(c);
+  const etq=el("div","etq");etq.append(el("span",null,TIPO_C[c.tipo]||c.tipo));if(c.region)etq.append(el("span",null,c.region));t.append(etq,el("h2","tit",c.nombre));
+  if(c.nota)t.append(el("div","nota",c.nota));
+  const campo=(lab,clave,ph)=>{t.append(el("div","sec",lab));const i=el("input","campo-txt");i.value=dc[clave]||(clave==="equipo"?c.equipo||"":"");i.placeholder=ph;
+    i.onchange=()=>{guardarCentro(c.nombre,clave,i.value.trim());render()};t.append(i)};
+  campo("Resonador","equipo","Ej.: Siemens Aera 1.5T, Philips Ingenia 3T");
+  campo("Página de empleo o concursos","empleo","https://… (la página donde publica sus cargos)");
+  const pv=(ultimoEstado.paginas_vigiladas||[]).find(x=>dc.empleo&&x.url===dc.empleo);
+  if(dc.empleo)t.append(el("div","nota",pv?(pv.error?"No se pudo revisar: "+pv.error:"Vigilada"+(pv.cambiado?" · último cambio "+fmt(pv.cambiado):" · sin cambios por ahora")):
+    token?"Se empezará a vigilar en el próximo chequeo.":"Para que el buscador la vigile, conecta la sincronización (botón de la barra inferior); por ahora queda guardada solo en este navegador."));
+  t.append(el("div","sec","Nota"));const nt=el("textarea","nota-campo");nt.value=dc.nota||"";nt.placeholder="Contactos, jefatura, qué equipos tiene, cuándo contratan…";
+  nt.onblur=()=>guardarCentro(c.nombre,"nota",nt.value.trim());t.append(nt);
+  const ln=el("div","lnks");const L=(txt,url)=>{const x=el("a",null,txt);x.href=url;x.target="_blank";x.rel="noopener";ln.append(x)};
+  if(c.web)L("Sitio web ›",c.web);if(c.empleo)L("Portal de empleo ›",c.empleo);
+  L(c.tipo==="servicio_salud"?"Buscar sus concursos":"Buscar «trabaja con nosotros»",gbusca(c.nombre+(c.tipo==="servicio_salud"?" concurso tecnólogo médico":" trabaja con nosotros")));
+  L("Mapa",`https://www.google.com/maps/search/${encodeURIComponent(c.nombre+" "+(c.ciudad||""))}`);
+  L("LinkedIn",`https://www.linkedin.com/search/results/companies/?keywords=${encodeURIComponent(c.nombre)}`);
+  L("Opiniones de trabajadores",gbusca(c.nombre+" opiniones trabajadores"));
+  t.append(el("div","sec","Enlaces"),ln);
+  const av=avisosDe(c);
+  if(av.length){t.append(el("div","sec",`Avisos en tu lista (${av.length})`));const ul=el("ul","hist");
+    av.forEach(a=>{const li=el("li");const l=el("a",null,a.titulo);l.href="#";l.onclick=e=>{e.preventDefault();sel=a.id;vista=a.grupo||"activos";render();seleccionar(a.id,true)};li.append(el("span",null,fmtCorto(a.encontrado)),l);ul.append(li)});t.append(ul)}
+  const det=equipoDetectado(av);if(det.length){t.append(el("div","sec","Resonador mencionado en sus avisos"));det.forEach(s=>t.append(el("div","nota","«"+s+"»")))}
+}
+
+function vistaOportunidades(w){
+  w.append(el("p",null,"Señales de contratación antes de que salga el aviso. Se revisan cada 6 horas"+(oport.revisado?" · última revisión "+fmt(oport.revisado):"")));
+  w.append(el("h3",null,"Licitaciones de imagenología (Mercado Público)"));
+  const lic=oport.licitaciones||[];
+  if(oport.licitaciones_error==="sin_ticket"){const d=el("div","aviso");d.innerHTML="Falta el <b>ticket</b> gratuito de la API de Mercado Público. Se pide con tu Clave Única desde la página de la <a href=\"https://www.chilecompra.cl/api/\" target=\"_blank\" rel=\"noopener\">API de Mercado Público</a> y guárdalo en el repositorio como secreto <code>MERCADOPUBLICO_TICKET</code> (los pasos están en el CHANGELOG, versión 1.23.0).";w.append(d)}
+  else if(oport.licitaciones_error)w.append(el("div","aviso","No se pudo revisar: "+oport.licitaciones_error));
+  else if(!lic.length)w.append(el("p",null,"Sin licitaciones activas de imagenología por ahora."));
+  if(lic.length){const tb=el("table","tbl");tb.innerHTML="<thead><tr><th>Licitación</th><th>Cierre</th></tr></thead>";const b=el("tbody");
+    lic.forEach(x=>{const tr=el("tr");const td=el("td");const a=el("a",null,x.nombre);a.href=x.url;a.target="_blank";a.rel="noopener";td.append(a,el("span","sub",x.codigo+(x.resonancia?" · resonancia":"")));
+      tr.append(td,el("td","num",x.cierre?fecha(x.cierre):"—"));b.append(tr)});tb.append(b);w.append(tb)}
+  w.append(el("h3",null,"Radar de resonadores nuevos"));
+  const rad=oport.radar||[];
+  if(oport.radar_error&&!rad.length)w.append(el("div","aviso","No se pudo revisar: "+oport.radar_error));
+  else if(!rad.length)w.append(el("p",null,"Sin noticias recientes de resonadores nuevos."));
+  if(rad.length){const tb=el("table","tbl");tb.innerHTML="<thead><tr><th>Noticia</th><th>Fecha</th></tr></thead>";const b=el("tbody");
+    rad.forEach(x=>{const tr=el("tr");const td=el("td");const a=el("a",null,x.titulo);a.href=x.url;a.target="_blank";a.rel="noopener";td.append(a,el("span","sub",[x.fuente,x.en_zona?"en tu zona":""].filter(Boolean).join(" · ")));
+      tr.append(td,el("td","num",x.fecha?fecha(x.fecha):"—"));b.append(tr)});tb.append(b);w.append(tb)}
+}
+
+function vistaRentas(w){
+  const todas=Object.values(rentas.avisos||{}).map(r=>({...r,m:(r.monto[0]+(r.monto[1]||r.monto[0]))/2}));
+  const desde=todas.map(r=>r.fecha).filter(Boolean).sort()[0];
+  w.append(el("p",null,`Rentas publicadas en los avisos que el buscador ha visto${desde?" desde el "+fecha(desde):""} (${todas.length}). Muchos avisos no publican renta, así que tómalo como referencia. Se usa el punto medio cuando el aviso da un rango.`));
+  const f=el("div","filtros");
+  const s1=el("select");s1.append(Object.assign(el("option",null,"Todos los cargos"),{value:""}));Object.entries(CAT).forEach(([k,v])=>{if(todas.some(r=>r.categoria===k))s1.append(Object.assign(el("option",null,v),{value:k}))});s1.value=rentaCat;s1.onchange=()=>{rentaCat=s1.value;render()};
+  const s2=el("select");s2.append(Object.assign(el("option",null,"Todas las regiones"),{value:""}));[...new Set(todas.map(r=>r.region).filter(Boolean))].sort().forEach(r=>s2.append(Object.assign(el("option",null,r),{value:r})));s2.value=rentaReg;s2.onchange=()=>{rentaReg=s2.value;render()};
+  f.append(s1,s2);w.append(f);
+  const lst=todas.filter(r=>(!rentaCat||r.categoria===rentaCat)&&(!rentaReg||r.region===rentaReg));
+  if(!lst.length){w.append(el("p",null,"Sin rentas para este filtro."));return}
+  const med=a=>{const s=a.slice().sort((x,y)=>x-y),n=s.length;return n%2?s[(n-1)/2]:(s[n/2-1]+s[n/2])/2};
+  const max=Math.max(...lst.map(r=>r.m));
+  const porClave=k=>{const g={};lst.forEach(r=>{const c=r[k]||"Sin dato";(g[c]=g[c]||[]).push(r.m)});return Object.entries(g).sort((x,y)=>y[1].length-x[1].length)};
+  const tabla=(tit,k,lab)=>{w.append(el("h3",null,tit));const tb=el("table","tbl");tb.innerHTML="<thead><tr><th>"+lab+"</th><th>Avisos</th><th>Mediana</th><th>Rango</th><th></th></tr></thead>";const b=el("tbody");
+    porClave(k).forEach(([c,v])=>{const tr=el("tr");const lo=Math.min(...v),hi=Math.max(...v),md=med(v);const br=el("div","barra-r");const sp=el("span");sp.style.left=(lo/max*100)+"%";sp.style.width=Math.max(1,(hi-lo)/max*100)+"%";const em=el("em");em.style.left=(md/max*100)+"%";br.append(sp,em);
+      const tdb=el("td");tdb.append(br);tr.append(el("td",null,k==="categoria"?(CAT[c]||c):c),el("td","num",v.length),el("td","num",fmtCLP(md)),el("td","num",fmtCLP(lo)+" – "+fmtCLP(hi)),tdb);b.append(tr)});tb.append(b);w.append(tb)};
+  if(!rentaReg)tabla("Por región","region","Región");
+  if(!rentaCat)tabla("Por tipo de cargo","categoria","Cargo");
+  w.append(el("h3",null,"Avisos con renta"));const tb=el("table","tbl");tb.innerHTML="<thead><tr><th>Cargo</th><th>Renta</th><th>Fecha</th></tr></thead>";const b=el("tbody");
+  lst.slice().sort((x,y)=>String(y.fecha).localeCompare(String(x.fecha))).slice(0,60).forEach(r=>{const tr=el("tr");const td=el("td");td.append(el("span",null,r.titulo),el("span","sub",[r.empresa,r.region].filter(Boolean).join(" · ")));
+    tr.append(td,el("td","num",r.monto.map(fmtCLP).join(" – ")),el("td","num",r.fecha?fecha(r.fecha):"—"));b.append(tr)});tb.append(b);w.append(tb);
+}
+
 // Teclado: flechas para moverse por la cola, Enter para abrir el aviso.
 $("lista").addEventListener("keydown",e=>{if(!lista.length)return;let i=lista.findIndex(a=>a.id===sel);
   if(e.key==="ArrowDown"){i=Math.min(lista.length-1,i+1);seleccionar(lista[i].id);e.preventDefault()}
@@ -497,7 +709,7 @@ $("lista").addEventListener("keydown",e=>{if(!lista.length)return;let i=lista.fi
 function renderEstado(e){ultimoEstado=e;
   $("vBuscador").textContent=e.version?"v"+e.version:"anterior a 1.2.0";
   $("ultimo").textContent=fmtCorto(e.ultimo_chequeo);$("nuevosN").textContent=e.nuevos??"—";$("zonaTop").textContent=e.zona||"Todo Chile";
-  const sit=Object.entries(e.sitios||{});const ok=sit.filter(([,v])=>v.resultados>0).length;
+  const sit=Object.entries(e.sitios||{}).filter(([,v])=>!v.solo_extra);const ok=sit.filter(([,v])=>v.resultados>0).length;
   const sis=$("sistema");sis.replaceChildren(el("span","led "+(!sit.length?"":ok===sit.length?"ok":ok?"warn":"bad")),`${ok}/${sit.length} fuentes`);
   const p=$("palabras");p.replaceChildren();(e.palabras_clave||[]).forEach(k=>{p.append(el("span","chip",k),document.createElement("br"))});
   const s=$("sitios");s.replaceChildren();
@@ -508,10 +720,23 @@ function renderEstado(e){ultimoEstado=e;
     b.title=(mal?v.errores.join("\n")+"\n":"")+`${enLista} en tu lista · ${v.resultados} resultados en el último chequeo`+(desc.length?`\nDescartados: ${desc.join(", ")}`:"");
     b.onclick=()=>{sitioF=sitioF===k?"":k;$("sitioF").value=sitioF;renderEstado(e);render()};s.append(b);
     if(mal&&!v.resultados)s.append(el("div","err-det",v.errores[0]))});
+  renderJornadas();
+  const gx=$("extras");gx.replaceChildren();const be=e.busquedas_extra||[];$("grpExtra").hidden=!be.length;
+  be.forEach(g=>{const eg=(e.grupos||{})[g.id]||{};const mal=(eg.errores||[]).length;const b=el("button","paso");b.type="button";b.setAttribute("aria-pressed",String(vista===g.id));
+    b.append(el("span","led "+(!eg.ultimo?"":eg.resultados>0?(mal?"warn":"ok"):"bad")),el("span",null,g.nombre),el("span","n",avisos.filter(a=>!a.duplicado_de&&enVista(a,g.id)).length));
+    b.title=(g.descripcion?g.descripcion+"\n":"")+"Palabras: "+g.palabras.join(", ")+`\nCada ${g.cada_horas} horas`+(eg.ultimo?` · última vez ${fmt(eg.ultimo)}: ${eg.resultados} resultados, ${eg.aceptados} aceptados`:" · aún no corre")+(mal?"\n"+eg.errores.slice(0,3).join("\n"):"");
+    b.onclick=()=>{vista=g.id;render()};gx.append(b)});
   const vg=$("vigiladas");vg.replaceChildren();const pv=e.paginas_vigiladas||[];$("grpVig").hidden=!pv.length;
   pv.forEach(x=>{const a=el("a","paso");a.href=x.url;a.target="_blank";a.rel="noopener";a.append(el("span","led "+(x.error?"bad":"ok")),el("span",null,x.nombre));
     a.title=x.error||(x.cambiado?"Último cambio: "+fmt(x.cambiado):"Sin cambios desde que se vigila");vg.append(a)});
 }
+
+function renderJornadas(){const box=$("jornadas");box.replaceChildren();
+  const cuenta={};avisos.filter(a=>!a.duplicado_de&&!cerrado(a)).forEach(a=>(a.jornada_tipo||[]).forEach(x=>cuenta[x]=(cuenta[x]||0)+1));
+  Object.entries(JOR).forEach(([k,l])=>{const est=jorPref[k]||"";const b=el("button","jor");b.type="button";
+    b.append(el("span",null,`${l} (${cuenta[k]||0})`),el("b",est,est==="ocultar"?"Oculto":est==="resaltar"?"Resaltado":"Mostrar"));
+    b.title="Toca para cambiar: mostrar → ocultar → resaltar";
+    b.onclick=()=>{jorPref[k]=est===""?"ocultar":est==="ocultar"?"resaltar":"";if(!jorPref[k])delete jorPref[k];ls.set(KJOR,JSON.stringify(jorPref));renderJornadas();render()};box.append(b)})}
 
 // ---------------- Sincronización: lee y escribe docs/data/marcas.json con la API de GitHub.
 const REPO=(()=>{const h=location.hostname,r=location.pathname.split("/").filter(Boolean)[0];
@@ -527,18 +752,19 @@ async function leerRemoto(tk){
   if(!r.ok)throw new Error(r.status===401?"El token no es válido o expiró.":r.status===403?"El token no tiene permiso sobre este repositorio.":"GitHub respondió "+r.status+".");
   const j=await r.json();const d=JSON.parse(b64d(j.content)||"{}");d.avisos=d.avisos||{};d.empresas_descartadas=d.empresas_descartadas||[];return{datos:d,sha:j.sha}}
 // Mezcla: por aviso gana el cambio más reciente; las empresas aplican las altas y bajas pendientes.
-function mezclar(remoto){const out={avisos:{...remoto.avisos},empresas_descartadas:[...remoto.empresas_descartadas]};
+function mezclar(remoto){const out={avisos:{...remoto.avisos},empresas_descartadas:[...remoto.empresas_descartadas],centros:{...(remoto.centros||{})}};
+  for(const[n,c]of Object.entries(marcas.centros||{})){const r=out.centros[n];if(!r||String(c.cambio||"")>String(r.cambio||""))out.centros[n]=c}
   for(const[id,m]of Object.entries(marcas.avisos)){const r=out.avisos[id];if(!r||String(m.cambio||"")>String(r.cambio||""))out.avisos[id]=m}
   for(const[op,e]of pendEmp){out.empresas_descartadas=out.empresas_descartadas.filter(x=>normE(x)!==normE(e));if(op==="+")out.empresas_descartadas.push(e)}
   return out}
 function programarSubida(){if(!token){syncUI("","Solo este navegador");return}syncUI("subiendo","Guardando…");clearTimeout(timer);timer=setTimeout(subir,1500)}
 async function subir(intento=0){if(!token)return;if(subiendo){programarSubida();return}subiendo=true;
-  try{const{datos,sha}=await leerRemoto(token);const nuevo=mezclar(datos);const n=pendIds.size+pendEmp.length;
+  try{const{datos,sha}=await leerRemoto(token);const nuevo=mezclar(datos);const n=pendIds.size+pendEmp.length+pendCentros.size;
     const r=await fetch(API,{method:"PUT",headers:{Accept:"application/vnd.github+json",Authorization:"Bearer "+token},
       body:JSON.stringify({message:`Marcas: ${n||1} cambio${n===1?"":"s"} desde la página`,content:b64e(JSON.stringify(nuevo,null,1)+"\n"),branch:"main",...(sha?{sha}:{})})});
     if((r.status===409||r.status===422)&&intento<2){subiendo=false;return subir(intento+1)}
     if(!r.ok)throw new Error("GitHub respondió "+r.status+" al guardar.");
-    marcas=nuevo;pendIds.clear();pendEmp=[];guardarLocal();syncUI("ok","Sincronizado "+new Date().toLocaleTimeString("es-CL",{hour:"2-digit",minute:"2-digit"}));render()}
+    marcas=nuevo;pendIds.clear();pendEmp=[];pendCentros.clear();guardarLocal();syncUI("ok","Sincronizado "+new Date().toLocaleTimeString("es-CL",{hour:"2-digit",minute:"2-digit"}));render()}
   catch(e){syncUI("error","Sin sincronizar: reintenta");console.error(e);$("syncBtn").title=String(e.message||e)}
   finally{subiendo=false}}
 async function bajar(){ // al abrir: trae las marcas comunes y suma las que estaban solo en este navegador
@@ -553,7 +779,9 @@ async function bajar(){ // al abrir: trae las marcas comunes y suma las que esta
     const locales=Object.keys(marcas.avisos).filter(id=>!remoto.avisos[id]||String(marcas.avisos[id].cambio||"")>String(remoto.avisos[id].cambio||""));
     locales.forEach(id=>pendIds.add(id));
     marcas=mezclar(remoto);guardarLocal();render();
-    if(token){if(pendIds.size||pendEmp.length)subir();else syncUI("ok","Sincronizado")}else syncUI("","Solo este navegador")}
+    const centrosLocales=Object.keys(marcas.centros||{}).filter(n=>!(remoto.centros||{})[n]||String(marcas.centros[n].cambio||"")>String(remoto.centros[n].cambio||""));
+    centrosLocales.forEach(n=>pendCentros.add(n));
+    if(token){if(pendIds.size||pendEmp.length||pendCentros.size)subir();else syncUI("ok","Sincronizado")}else syncUI("","Solo este navegador")}
   catch(e){syncUI("error","Sin sincronizar");$("syncBtn").title=String(e.message||e)}}
 // Diálogo del token
 const dlg=$("dlgSync");
@@ -568,9 +796,10 @@ $("tokenOk").onclick=async()=>{const tk=$("tokenIn").value.trim();const msg=$("d
 window.addEventListener("online",()=>{if(token&&(pendIds.size||pendEmp.length))subir()});
 
 const sinCache=u=>u+"?t="+Date.now();
-Promise.all([fetch(sinCache("data/avisos.json")).then(r=>r.ok?r.json():{avisos:[]}).catch(()=>({avisos:[]})),
-             fetch(sinCache("data/estado.json")).then(r=>r.ok?r.json():{}).catch(()=>({}))])
-  .then(([a,e])=>{avisos=a.avisos||[];renderEstado(e);
+const leer=(u,def)=>fetch(sinCache(u)).then(r=>r.ok?r.json():def).catch(()=>def);
+Promise.all([leer("data/avisos.json",{avisos:[]}),leer("data/estado.json",{}),leer("data/directorio.json",{centros:[],industria:[],eventos:[]}),
+             leer("data/oportunidades.json",{}),leer("data/rentas.json",{avisos:{}})])
+  .then(([a,e,d,o,r])=>{avisos=a.avisos||[];directorio={centros:d.centros||[],industria:d.industria||[],eventos:d.eventos||[]};_claves=null;oport=o||{};rentas=r&&r.avisos?r:{avisos:{}};renderEstado(e);
     if(!sel||!avisos.some(x=>x.id===sel&&!x.duplicado_de)){const prim=avisos.find(x=>!x.duplicado_de&&x.afinidad===3)||avisos.find(x=>!x.duplicado_de);sel=prim?prim.id:null}
     render();bajar()});
 </script>

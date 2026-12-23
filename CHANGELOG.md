@@ -6,6 +6,42 @@ La versión aparece al pie de la página: **Página** es la versión de `docs/in
 - Antigüedad máxima de 48 horas al encontrar un aviso (`antiguedad_maxima_horas`). LinkedIn y Trabajando filtran a 48 h al buscar; Indeed y Google, a su opción más cercana; en todas las fuentes se revisa además la fecha de publicación ("Hace 3 días", "13 de octubre", "2026-10-28"…). Los avisos sin fecha reconocible se admiten.
 - Un aviso admitido no desaparece al cumplir 48 horas: sigue visible mientras esté abierto.
 
+## 1.23.0 · 2026-12-22
+24 ideas de los clasificatorios (tandas 1 a 3).
+
+**Más fuentes y caminos**
+- Búsquedas extra en pestañas propias, aparte de la cola principal (config.yml → `busquedas_extra`), cada una con sus palabras, su perfil y su zona, revisadas cada 6 o 12 horas:
+  - *Otros caminos*: docencia, investigación clínica, instructor de cursos, consultoría y pasantías en imagenología (ideas 5, 68, 70, 71, 72).
+  - *Operación remota*: tecnólogo remoto y operación de resonadores a distancia, en cualquier lugar (6).
+  - *Turnos extra*: reemplazos, turnos y part time en el Maule (34). La pestaña muestra también los avisos de la cola principal que calzan.
+  - *Extranjero*: resonancia en España, vía Indeed España (36).
+  - *Industria*: especialista de aplicaciones o de producto en fabricantes, distribuidores, software de imágenes y medios de contraste (2, 65, 66, 69).
+- El perfil reconoce avisos en inglés: MRI/MR technologist, radiographer, application specialist, clinical specialist… (90).
+- Las palabras clave principales no cambiaron; las nuevas búsquedas van solo en sus grupos.
+
+**Directorio** (vista nueva; 63, 76, 1, 3, 62)
+- 59 centros, servicios de salud, universidades y empresas del rubro de Santiago a Valdivia (`directorio.yml`), con enlaces para buscar su página de empleo o concursos, mapa, LinkedIn y opiniones de trabajadores.
+- Por cada centro puedes anotar su resonador (marca y teslas), una nota y la dirección de su página de empleo. Con la sincronización conectada, el buscador vigila esa página y abre un issue solo si el texto nuevo parece un cargo o concurso. Si un aviso menciona el resonador en su descripción, se muestra.
+- Congresos y jornadas: Congreso Chileno de Radiología, CAIB e ISMRM, con su mes habitual.
+
+**Oportunidades antes del aviso** (vista nueva; 31, 33)
+- Licitaciones activas de Mercado Público sobre resonancia, imagenología, telerradiología o equipos. Requiere un ticket gratuito de la API de ChileCompra (se pide con Clave Única en https://www.chilecompra.cl/api/), guardado como secreto del repositorio. En PowerShell, en tu PC:
+  1. `winget install --id GitHub.cli` (solo la primera vez; luego cierra y abre PowerShell)
+  2. `gh auth login` (elige GitHub.com → HTTPS → Login with a web browser)
+  3. `gh secret set MERCADOPUBLICO_TICKET -R cgolivaresv/buscador_trabajo_tm` y pega el ticket cuando lo pida.
+- Radar de resonadores: noticias recientes de centros que instalan o inauguran un resonador (Google Noticias), destacando las de tu zona.
+
+**Decidir mejor**
+- Filtro de jornada en el panel Programa: reemplazo, turnos, part time, honorarios, fin de semana, jornada completa, indefinido y plazo fijo; cada uno se puede ocultar o resaltar (10).
+- Aviso republicado: si una empresa vuelve a publicar el mismo cargo con otro enlace, se marca «Republicado · 2.ª vez» con la fecha original (11).
+- Ficha de empresa en la tarjeta del aviso: datos del directorio, resonador, otros avisos de la misma empresa y enlaces rápidos (18).
+- Rentas observadas (vista nueva): mediana y rango de las rentas publicadas, por región y tipo de cargo, guardadas en `rentas.json` aunque el aviso se borre (26).
+
+**Técnico**
+- Cada aviso lleva región, tipo de jornada, categoría de cargo y renta en pesos, calculados en cada chequeo.
+- Cambiar el archivo `.github/chequeo-ahora` lanza un chequeo a cualquier hora (para probar cambios). El chequeo puede durar hasta 30 minutos.
+- 17 pruebas nuevas (67 en total).
+
 ## 1.22.1 · 2026-12-11
 - Chequeos cada 2 horas en vez de cada hora: 7:17, 9:17 … 21:17 (hora de Chile), 8 al día. El horario de respaldo de GitHub también pasó a cada 2 horas.
 

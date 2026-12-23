@@ -7,6 +7,10 @@ on:
     # paso "Revisar horario" descarta lo que cae fuera de rango. Minuto 17 para evitar
     # la congestión de la hora en punto.
     - cron: "17 0,10,12,14,16,18,20,22 * * *"
+  push:
+    # Cambiar este archivo lanza un chequeo a cualquier hora (sirve para probar cambios
+    # sin esperar al reloj). Ej.: editar .github/chequeo-ahora desde GitHub y guardar.
+    paths: [".github/chequeo-ahora"]
   workflow_dispatch:          # botón "Run workflow" (manual) o el flujo "Reloj de chequeos"
     inputs:
       origen:
@@ -24,7 +28,7 @@ concurrency:
 jobs:
   buscar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - name: Revisar horario (7:00 a 22:00 en Chile)
         id: horario
@@ -32,6 +36,7 @@ jobs:
           h=$(TZ=America/Santiago date +%-H)
           manual=0
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.origen }}" != "reloj" ]; then manual=1; fi
+          if [ "${{ github.event_name }}" = "push" ]; then manual=1; fi
           if [ "$manual" = "1" ] || { [ "$h" -ge 7 ] && [ "$h" -le 22 ]; }; then
             echo "correr=1" >> "$GITHUB_OUTPUT"
           else
@@ -53,6 +58,9 @@ jobs:
       - name: Revisar portales
         id: buscar
         if: steps.horario.outputs.correr == '1'
+        env:
+          # Ticket gratuito de la API de Mercado Público (opcional, para licitaciones).
+          MERCADOPUBLICO_TICKET: ${{ secrets.MERCADOPUBLICO_TICKET }}
         run: |
           python -m buscador --nuevos nuevos.md --acciones acciones.json || echo "fallo=1" >> "$GITHUB_OUTPUT"
           if [ -s nuevos.md ]; then echo "hay_nuevos=1" >> "$GITHUB_OUTPUT"; fi

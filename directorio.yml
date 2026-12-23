@@ -1,0 +1,91 @@
+# Directorio de centros, empresas y eventos (Santiago a Valdivia).
+# La página lo muestra en la vista "Directorio", con enlaces para buscar empleo en cada
+# uno. Desde la página puedes anotar el resonador de cada centro (marca y teslas) y
+# pegar la dirección de su página de empleo o concursos: si la sincronización está
+# conectada, el buscador la vigila y abre un issue cuando aparece un cargo nuevo.
+#
+# Campos: nombre, tipo, ciudad, region, web (opcional), alias (otros nombres con que
+# aparece en los avisos, para reconocerlo), empleo (página de empleo, opcional;
+# se vigila si vigilar: true), equipo (resonador, si se sabe).
+# Tipos: clinica, hospital, servicio_salud, universidad, fabricante, distribuidor,
+# software, contraste.
+
+centros:
+  # ---------------- Región Metropolitana
+  - {nombre: Clínica Alemana de Santiago, tipo: clinica, ciudad: Vitacura, region: Metropolitana, web: https://www.alemana.cl, alias: [alemana]}
+  - {nombre: Clínica Las Condes, tipo: clinica, ciudad: Las Condes, region: Metropolitana, web: https://www.clinicalascondes.cl, alias: [clc]}
+  - {nombre: Clínica Santa María, tipo: clinica, ciudad: Providencia, region: Metropolitana, web: https://www.clinicasantamaria.cl}
+  - {nombre: Clínica Dávila, tipo: clinica, ciudad: Recoleta, region: Metropolitana, web: https://www.davila.cl, alias: [davila]}
+  - {nombre: Clínica Indisa, tipo: clinica, ciudad: Providencia, region: Metropolitana, web: https://www.indisa.cl, alias: [indisa]}
+  - {nombre: Red de Salud UC Christus, tipo: clinica, ciudad: Santiago, region: Metropolitana, web: https://www.ucchristus.cl, alias: [uc christus, christus]}
+  - {nombre: RedSalud, tipo: clinica, ciudad: Santiago, region: Metropolitana, web: https://www.redsalud.cl, alias: [red salud, empresas redsalud]}
+  - {nombre: Clínica Universidad de los Andes, tipo: clinica, ciudad: Las Condes, region: Metropolitana, web: https://www.clinicauandes.cl, alias: [clinica uandes, uandes]}
+  - {nombre: IntegraMédica (Bupa), tipo: clinica, ciudad: Santiago, region: Metropolitana, web: https://www.integramedica.cl, alias: [integramedica, bupa]}
+  - {nombre: Clínica MEDS, tipo: clinica, ciudad: Santiago, region: Metropolitana, web: https://www.meds.cl, alias: [meds]}
+  - {nombre: Hospital Clínico Universidad de Chile, tipo: hospital, ciudad: Independencia, region: Metropolitana, web: https://www.redclinica.cl, alias: [hospital clinico u de chile, hcuch, jose joaquin aguirre]}
+  - {nombre: Clínica Juan Pablo II, tipo: clinica, ciudad: Santiago, region: Metropolitana, alias: [juan pablo ii]}
+  - {nombre: Mutual de Seguridad, tipo: clinica, ciudad: Santiago, region: Metropolitana, alias: [mutual de seguridad, clinica mutual]}
+  - {nombre: Hospital del Trabajador (Achs Salud), tipo: hospital, ciudad: Santiago, region: Metropolitana, web: https://www.achs.cl, alias: [achs, hospital del trabajador, achs salud]}
+  # ---------------- O'Higgins
+  - {nombre: Servicio de Salud O'Higgins, tipo: servicio_salud, ciudad: Rancagua, region: O'Higgins, alias: [salud ohiggins, saludohiggins, hospital regional rancagua, hospital santa cruz]}
+  - {nombre: Clínica Isamédica, tipo: clinica, ciudad: Rancagua, region: O'Higgins, alias: [isamedica]}
+  # ---------------- Maule
+  - {nombre: Servicio de Salud Maule, tipo: servicio_salud, ciudad: Talca, region: Maule, web: https://www.ssmaule.gob.cl, alias: [ssmaule, hospital de curico, hospital de linares, hospital san juan de dios de curico, hospital de parral, hospital de constitucion, hospital de cauquenes]}
+  - {nombre: Hospital Regional de Talca, tipo: hospital, ciudad: Talca, region: Maule, alias: [hospital de talca, cesar garavagno], nota: Tu lugar de trabajo actual}
+  - {nombre: Clínica Lircay (Achs Salud), tipo: clinica, ciudad: Talca, region: Maule, alias: [lircay, clinica regional lircay]}
+  - {nombre: Clínica Universidad Católica del Maule, tipo: clinica, ciudad: Talca, region: Maule, alias: [clinica ucm, universidad catolica del maule]}
+  - {nombre: Imared, tipo: clinica, ciudad: Talca, region: Maule, alias: [imared]}
+  - {nombre: Centro Médico Kimagen, tipo: clinica, ciudad: Talca, region: Maule, alias: [kimagen]}
+  # ---------------- Ñuble
+  - {nombre: Servicio de Salud Ñuble, tipo: servicio_salud, ciudad: Chillán, region: Ñuble, alias: [hospital clinico herminda martin, herminda martin, servicio de salud nuble]}
+  - {nombre: Clínica Chillán, tipo: clinica, ciudad: Chillán, region: Ñuble, alias: [clinica chillan]}
+  # ---------------- Biobío
+  - {nombre: Clínica Sanatorio Alemán (RedSalud), tipo: clinica, ciudad: Concepción, region: Biobío, alias: [sanatorio aleman]}
+  - {nombre: Clínica Biobío, tipo: clinica, ciudad: Concepción, region: Biobío, alias: [clinica biobio]}
+  - {nombre: Clínica Andes Salud Concepción, tipo: clinica, ciudad: Concepción, region: Biobío, alias: [andes salud]}
+  - {nombre: Servicio de Salud Concepción, tipo: servicio_salud, ciudad: Concepción, region: Biobío, alias: [hospital regional de concepcion, guillermo grant benavente, servicio de salud concepcion]}
+  - {nombre: Servicio de Salud Talcahuano, tipo: servicio_salud, ciudad: Talcahuano, region: Biobío, alias: [hospital las higueras, servicio de salud talcahuano]}
+  - {nombre: Servicio de Salud Biobío, tipo: servicio_salud, ciudad: Los Ángeles, region: Biobío, alias: [complejo asistencial victor rios ruiz, servicio de salud biobio]}
+  # ---------------- Araucanía
+  - {nombre: Clínica Alemana Temuco, tipo: clinica, ciudad: Temuco, region: Araucanía, alias: [alemana temuco]}
+  - {nombre: Servicio de Salud Araucanía Sur, tipo: servicio_salud, ciudad: Temuco, region: Araucanía, alias: [hospital hernan henriquez aravena, araucania sur]}
+  - {nombre: Clínica Mayor Temuco (RedSalud), tipo: clinica, ciudad: Temuco, region: Araucanía, alias: [clinica mayor]}
+  # ---------------- Los Ríos
+  - {nombre: Clínica Alemana Valdivia, tipo: clinica, ciudad: Valdivia, region: Los Ríos, alias: [alemana valdivia]}
+  - {nombre: Servicio de Salud Valdivia, tipo: servicio_salud, ciudad: Valdivia, region: Los Ríos, alias: [hospital base valdivia, servicio de salud valdivia]}
+  # ---------------- Universidades con Tecnología Médica (docencia, investigación, cursos)
+  - {nombre: Universidad de Talca, tipo: universidad, ciudad: Talca, region: Maule, web: https://www.utalca.cl, alias: [utalca]}
+  - {nombre: Universidad Católica del Maule, tipo: universidad, ciudad: Talca, region: Maule, web: https://www.ucm.cl, alias: [ucm]}
+  - {nombre: Universidad de Chile, tipo: universidad, ciudad: Santiago, region: Metropolitana, web: https://www.uchile.cl, alias: [uchile]}
+  - {nombre: Universidad Andrés Bello, tipo: universidad, ciudad: Santiago, region: Metropolitana, web: https://www.unab.cl, alias: [unab, andres bello]}
+  - {nombre: Universidad San Sebastián, tipo: universidad, ciudad: Concepción, region: Biobío, web: https://www.uss.cl, alias: [uss, san sebastian]}
+  - {nombre: Universidad Santo Tomás, tipo: universidad, ciudad: Talca, region: Maule, web: https://www.santotomas.cl, alias: [santo tomas]}
+  - {nombre: Universidad de Concepción, tipo: universidad, ciudad: Concepción, region: Biobío, web: https://www.udec.cl, alias: [udec]}
+  - {nombre: Universidad de La Frontera, tipo: universidad, ciudad: Temuco, region: Araucanía, web: https://www.ufro.cl, alias: [ufro, la frontera]}
+  - {nombre: Universidad Austral de Chile, tipo: universidad, ciudad: Valdivia, region: Los Ríos, web: https://www.uach.cl, alias: [uach, universidad austral]}
+  - {nombre: Universidad Mayor, tipo: universidad, ciudad: Santiago, region: Metropolitana, web: https://www.umayor.cl, alias: [umayor]}
+  - {nombre: Universidad Autónoma de Chile, tipo: universidad, ciudad: Talca, region: Maule, web: https://www.uautonoma.cl, alias: [uautonoma, universidad autonoma]}
+
+industria:
+  # Fabricantes de equipos (especialista de aplicaciones, soporte clínico)
+  - {nombre: Siemens Healthineers, tipo: fabricante, region: Metropolitana, web: https://www.siemens-healthineers.com/latam/careers, empleo: https://jobs.siemens.com/es_ES/externaljobs, alias: [siemens healthineers, siemens healthcare]}
+  - {nombre: GE HealthCare, tipo: fabricante, region: Metropolitana, web: https://careers.gehealthcare.com, alias: [ge healthcare, gehc]}
+  - {nombre: Philips, tipo: fabricante, region: Metropolitana, web: https://www.careers.philips.com, alias: [philips chilena, philips]}
+  - {nombre: Canon Medical Systems, tipo: fabricante, region: Metropolitana, alias: [canon medical, toshiba medical]}
+  - {nombre: United Imaging Healthcare, tipo: fabricante, region: Metropolitana, alias: [united imaging]}
+  - {nombre: Fujifilm Healthcare, tipo: fabricante, region: Metropolitana, alias: [fujifilm, hitachi healthcare]}
+  # Distribuidores y servicio técnico
+  - {nombre: Timed, tipo: distribuidor, region: Metropolitana, web: https://www.timed.cl, alias: [timed], nota: Distribuidor Fujifilm}
+  # Software de imágenes, RIS/PACS y telerradiología
+  - {nombre: Atrys Chile, tipo: software, region: Metropolitana, alias: [atrys, chilerad, chaxa, itms], nota: Telerradiología}
+  - {nombre: Dedalus, tipo: software, region: Metropolitana, alias: [dedalus], nota: RIS/PACS y ficha clínica}
+  - {nombre: PaxeraHealth, tipo: software, alias: [paxera], nota: PACS}
+  # Medios de contraste e inyectores
+  - {nombre: Bayer (Radiología), tipo: contraste, region: Metropolitana, alias: [bayer, medrad]}
+  - {nombre: Bracco Imaging, tipo: contraste, region: Metropolitana, alias: [bracco]}
+  - {nombre: Guerbet, tipo: contraste, region: Metropolitana, alias: [guerbet]}
+
+eventos:
+  - {nombre: Congreso Chileno de Radiología (CChR), cuando: "Octubre (anual, Santiago)", web: https://www.sochradi.cl, nota: Organiza la Sociedad Chilena de Radiología; los fabricantes tienen stands}
+  - {nombre: Congreso Anual de Ingeniería Biomédica (CAIB), cuando: "Noviembre (anual)", nota: En 2026 fue en la Universidad de Concepción}
+  - {nombre: ISMRM Annual Meeting, cuando: "Mayo (anual, sede variable)", web: https://www.ismrm.org, nota: Congreso internacional de resonancia magnética; incluye sesiones para tecnólogos (SMRT)}

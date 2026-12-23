@@ -424,8 +424,9 @@ def trabajando(s, palabra: str) -> list[Aviso]:
 
 
 # ----------------------------------------------------------------------------- Indeed
-def _jobspy(sitio: str, **kw) -> list[Aviso]:
-    """Lee un sitio a través de la librería JobSpy y convierte sus filas en avisos."""
+def _jobspy(sitio: str, etiqueta: str | None = None, **kw) -> list[Aviso]:
+    """Lee un sitio a través de la librería JobSpy y convierte sus filas en avisos.
+    "etiqueta" es el nombre de la fuente en los avisos (por ejemplo, indeed_es)."""
     from jobspy import scrape_jobs
 
     df = scrape_jobs(site_name=[sitio], verbose=0, **kw)
@@ -445,7 +446,7 @@ def _jobspy(sitio: str, **kw) -> list[Aviso]:
         tipo = str(fila.get("job_type")) if ok(fila.get("job_type")) else ""
         out.append(
             Aviso(
-                sitio=sitio,
+                sitio=etiqueta or sitio,
                 titulo=limpio(str(fila["title"])),
                 url=str(url),
                 empresa=limpio(str(fila["company"])) if ok(fila.get("company")) else "",
@@ -466,6 +467,19 @@ def indeed(s, palabra: str) -> list[Aviso]:
         country_indeed="Chile",
         results_wanted=30,
         hours_old=_horas_busqueda(),
+    )
+
+
+def indeed_es(s, palabra: str) -> list[Aviso]:
+    """Indeed España (es.indeed.com), solo para la búsqueda extra «Extranjero»."""
+    return _jobspy(
+        "indeed",
+        etiqueta="indeed_es",
+        search_term=palabra,
+        location="España",
+        country_indeed="Spain",
+        results_wanted=25,
+        hours_old=24 * 14,
     )
 
 
@@ -594,3 +608,6 @@ LECTORES = {
     "laborum": laborum,
     "bne": bne,
 }
+
+# Fuentes que solo usan las búsquedas extra (no la búsqueda principal).
+LECTORES_EXTRA = {**LECTORES, "indeed_es": indeed_es}

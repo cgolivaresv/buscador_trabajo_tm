@@ -1,5 +1,5 @@
 # Configuración del buscador. Edita este archivo directamente en GitHub
-# y el próximo chequeo (cada hora, de 7:00 a 22:00) usará los valores nuevos.
+# y el próximo chequeo (cada 2 horas, de 7:17 a 21:17) usará los valores nuevos.
 
 # ---------------------------------------------------------------------------
 # PALABRAS CLAVE (según CV: TM en Imagenología y Física Médica, 14 años en RM,
@@ -51,6 +51,10 @@ perfil:
     - MR
     - Siemens Healthineers
     - GE HealthCare
+    # En inglés (fabricantes y ofertas del extranjero)
+    - MRI technologist
+    - MR technologist
+    - MRI radiographer
   # En la descripción completa del aviso solo cuentan estos (los cortos como "MR"
   # darían falsos positivos en textos largos).
   prioritario_en_descripcion:
@@ -79,6 +83,13 @@ perfil:
     - tecnólogo médico
     - tecnologo medico
     - TM
+    # En inglés
+    - radiographer
+    - radiologic technologist
+    - CT technologist
+    - imaging
+    - application specialist
+    - clinical specialist
   # Fabricantes de equipos: un aviso de estas empresas cuenta como afín solo si
   # el título calza con "cargos_en_esas_empresas" (evita cargos de finanzas, TI…).
   empresas_del_rubro:
@@ -255,3 +266,103 @@ antiguedad_maxima_horas: 48
 
 # Días sin volver a ver un aviso antes de borrarlo del historial.
 dias_retencion: 60
+
+# ---------------------------------------------------------------------------
+# BÚSQUEDAS EXTRA: grupos con palabras y perfil propios. Sus avisos aparecen en
+# pestañas aparte (no en la cola principal) y se revisan cada "cada_horas".
+#   rol:  el título debe nombrar alguno (si la lista existe)
+#   area: el título, la empresa o la descripción deben nombrar alguno
+#   zona: true = la zona principal; false = cualquier lugar; lista = solo "ubicaciones"
+#   sitios: computrabajo, chiletrabajos, trabajando, laborum, bne, indeed, indeed_es
+# Si un aviso calza también con tu perfil principal, va a la cola principal.
+# ---------------------------------------------------------------------------
+busquedas_extra:
+  - id: otros
+    nombre: Otros caminos
+    descripcion: Docencia, investigación clínica, cursos, consultoría y pasantías en imagenología
+    palabras:
+      - docente tecnología médica
+      - docente imagenología
+      - investigación clínica imagenología
+      - coordinador de investigación clínica
+      - instructor resonancia magnética
+      - relator imagenología
+      - consultor imagenología
+      - pasantía resonancia magnética
+    rol: [docen*, academic*, profesor*, investigaci*, ensayo* clinic*, estudio* clinic*, research, instructor*, relator*, capacitador*, consultor*, asesor*, pasant*, fellowship*]
+    area: [tecnolog* medic*, tecnologia medica, imagen*, resonanci*, radiolog*, MRI, tomograf*, scanner, fisica medica]
+    zona: true
+    sitios: [computrabajo, chiletrabajos, trabajando, laborum, bne]
+    cada_horas: 6
+  - id: remota
+    nombre: Operación remota
+    descripcion: Tecnólogo remoto, centros de operación a distancia de resonadores y soporte remoto
+    palabras:
+      - resonancia remota
+      - tecnólogo médico remoto
+      - teletrabajo tecnólogo médico
+      - remote MRI technologist
+      - remote scanning
+    rol: [remot*, teletrabajo, a distancia, virtual*, home office, desde casa]
+    area: [tecnolog* medic*, imagen*, resonanci*, MRI, MR, scanning, radiolog*, technologist, tomograf*]
+    zona: false
+    sitios: [computrabajo, chiletrabajos, trabajando, laborum, indeed]
+    cada_horas: 12
+  - id: turnos
+    nombre: Turnos extra
+    descripcion: Reemplazos, turnos sueltos y part time cerca de Talca, para complementar tu trabajo
+    palabras:
+      - reemplazo tecnólogo médico
+      - turno tecnólogo médico
+      - tecnólogo médico part time
+      - tecnólogo médico fin de semana
+    rol: [reemplaz*, turno*, part time, parcial, fin de semana, fines de semana, media jornada, extra*, honorario*, sabado*]
+    area: [tecnolog* medic*, imagen*, resonanci*, radiolog*, scanner, tomograf*, rayos]
+    zona: lista
+    ubicaciones: [maule, talca, curico, linares, molina, san javier, constitucion, cauquenes, parral, san clemente, maule sur]
+    sitios: [computrabajo, chiletrabajos, trabajando, laborum, bne]
+    cada_horas: 6
+  - id: extranjero
+    nombre: Extranjero
+    descripcion: Resonancia en España (Indeed España); en España el cargo suele llamarse técnico en imagen para el diagnóstico
+    palabras:
+      - técnico resonancia magnética
+      - técnico superior imagen para el diagnóstico
+      - TSID resonancia
+      - MRI radiographer
+    area: [resonanci*, RM, RMN, MRI, MR, imagen para el diagnostico, TSID, TER, radiographer, radiodiagnostico]
+    zona: false
+    sitios: [indeed_es]
+    cada_horas: 12
+  - id: industria
+    nombre: Industria
+    descripcion: Especialista de aplicaciones o de producto en fabricantes, distribuidores, software de imágenes y medios de contraste
+    palabras:
+      - application specialist
+      - clinical specialist imaging
+      - especialista clínico imágenes
+      - especialista de producto imagenología
+      - product specialist radiology
+      - medios de contraste
+    rol: [aplicacion*, application*, clinical specialist, specialist, especialista*, product*, producto*, soporte clinic*, clinical support, educacion clinic*, ventas, account]
+    area: [imagen*, imaging, resonanci*, MR, MRI, CT, tomograf*, radiolog*, radiology, contraste, inyector*, PACS, RIS, healthineers, healthcare, philips, canon, fujifilm, united imaging, bayer, bracco, guerbet]
+    zona: true
+    sitios: [computrabajo, chiletrabajos, trabajando, laborum, indeed]
+    cada_horas: 6
+
+# ---------------------------------------------------------------------------
+# OPORTUNIDADES ANTES DEL AVISO (vista "Oportunidades" de la página)
+#   licitaciones: Mercado Público, servicios o equipos de imagenología. Pide un ticket
+#     gratuito de la API de ChileCompra, guardado como secreto MERCADOPUBLICO_TICKET.
+#   radar: noticias de centros que instalan o inauguran un resonador.
+# ---------------------------------------------------------------------------
+oportunidades:
+  cada_horas: 6
+  licitaciones: true
+  radar: true
+  radar_consultas:
+    - resonador nuevo hospital
+    - resonador clínica inaugura
+    - '"resonancia magnética" nuevo equipo Chile'
+    - resonador Maule
+    - resonador Biobío

@@ -16,8 +16,8 @@ import yaml
 from . import __version__
 from .comun import fecha_publicacion, normalizar, sesion
 from . import sitios as _sitios
-from .sitios import LECTORES
-from . import descripcion, marcas, salud, vigilancia
+from .sitios import LECTORES, LECTORES_EXTRA
+from . import descripcion, extras, marcas, oportunidades, salud, vigilancia
 
 RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / "docs" / "data"
@@ -28,6 +28,10 @@ SALUD = DATOS / "salud.json"
 VIGILANCIA = DATOS / "vigilancia.json"
 MARCAS = DATOS / "marcas.json"
 RECORDATORIOS = DATOS / "recordatorios.json"
+RENTAS = DATOS / "rentas.json"
+CLAVES = DATOS / "claves.json"
+OPORTUNIDADES = DATOS / "oportunidades.json"
+DIRECTORIO_JSON = DATOS / "directorio.json"
 NOMBRES = {
     "linkedin": "LinkedIn",
     "computrabajo": "Computrabajo",
@@ -38,6 +42,7 @@ NOMBRES = {
     "laborum": "Laborum",
     "linkedin_correo": "LinkedIn (alertas por correo)",
     "bne": "Bolsa Nacional de Empleo",
+    "indeed_es": "Indeed España",
 }
 
 
@@ -69,6 +74,37 @@ def cargar_config() -> dict:
     cfg["_empresas"] = _patrones((cfg["perfil"] or {}).get("empresas_del_rubro"))
     cfg["_cargos_empresa"] = _patrones((cfg["perfil"] or {}).get("cargos_en_esas_empresas"))
     return cfg
+
+
+def cargar_directorio() -> dict:
+    ruta = RAIZ / "directorio.yml"
+    if not ruta.exists():
+        return {"centros": [], "industria": [], "eventos": []}
+    d = yaml.safe_load(ruta.read_text(encoding="utf-8")) or {}
+    for k in ("centros", "industria", "eventos"):
+        d[k] = d.get(k) or []
+    return d
+
+
+def paginas_a_vigilar(cfg: dict, directorio: dict, mk: dict) -> list[dict]:
+    """config.yml (vigilar) + directorio (empleo con vigilar: true) + páginas de empleo
+    que la persona pegó en la página (marcas.json → centros). En las dos últimas solo se
+    avisa si el texto nuevo parece un cargo, para no abrir issues por noticias."""
+    out, vistas = [], set()
+    def agregar(pg):
+        if pg.get("url") and pg["url"] not in vistas:
+            vistas.add(pg["url"])
+            out.append(pg)
+    for pg in cfg.get("vigilar") or []:
+        agregar(dict(pg))
+    for c in directorio["centros"] + directorio["industria"]:
+        if c.get("empleo") and c.get("vigilar"):
+            agregar({"nombre": f"{c['nombre']} · empleo", "url": c["empleo"], "solo_cargos": True})
+    for nombre, c in (mk.get("centros") or {}).items():
+        url = (c or {}).get("empleo") or ""
+        if url.startswith(("http://", "https://")):
+            agregar({"nombre": f"{nombre} · empleo", "url": url, "solo_cargos": True})
+    return out
 
 
 def _patron(termino: str) -> re.Pattern | None:
@@ -174,7 +210,8 @@ def agrupar_duplicados(historial: dict[str, dict]) -> None:
     for miembros in grupos.values():
         if len({m["sitio"] for m in miembros}) < 2:
             continue  # dentro de un mismo sitio pueden ser vacantes distintas
-        miembros.sort(key=lambda m: m.get("encontrado", ""))
+        # Principal: el de la búsqueda principal antes que el de un grupo extra; luego el más antiguo.
+        miembros.sort(key=lambda m: (bool(m.get("grupo")), m.get("encontrado", "")))
         principal = miembros[0]
         vistos = {principal["sitio"]}
         for m in miembros[1:]:
@@ -331,6 +368,55 @@ def main() -> int:
         for err in st["errores"]:
             print(f"  - {err}")
 
+    # ---------------- Búsquedas extra (pestañas aparte), cada N horas por grupo.
+    grupos = extras.grupos(cfg)
+    por_grupo = {g["id"]: g for g in grupos}
+    estado_grupos = dict(previo.get("grupos") or {})
+    for g in grupos:
+        eg = estado_grupos.get(g["id"]) or {}
+        if not extras.toca(g, eg.get("ultimo"), t):
+            continue
+        eg = {"nombre": g["nombre"], "ultimo": t, "resultados": 0, "aceptados": 0, "errores": []}
+        for sitio in g["sitios"]:
+            lector = LECTORES_EXTRA.get(sitio)
+            if not lector:
+                eg["errores"].append(f"fuente desconocida: {sitio}")
+                continue
+            for palabra in g["palabras"]:
+                try:
+                    avisos = lector(s, palabra)
+                except Exception as e:
+                    eg["errores"].append(f"{NOMBRES.get(sitio, sitio)} «{palabra}»: {type(e).__name__}: {str(e)[:120]}")
+                    continue
+                eg["resultados"] += len(avisos)
+                for av in avisos:
+                    if not av.titulo or not av.url or av.id in encontrados:
+                        continue
+                    if evaluar(av.titulo, av.ubicacion, av.empresa, cfg) and av.sitio in LECTORES:
+                        afinidad, grupo = evaluar(av.titulo, av.ubicacion, av.empresa, cfg), None
+                    else:
+                        afinidad = extras.evaluar_grupo(av.titulo, av.ubicacion, av.empresa, "", g, cfg)
+                        grupo = g["id"]
+                    if not afinidad or marcas.empresa_descartada(av.empresa, mk):
+                        continue
+                    if av.id not in historial and demasiado_antiguo(av.publicado, t):
+                        continue
+                    eg["aceptados"] += 1
+                    encontrados[av.id] = {
+                        "id": av.id, "sitio": av.sitio, "titulo": av.titulo, "url": av.url,
+                        "empresa": av.empresa, "ubicacion": av.ubicacion, "publicado": av.publicado,
+                        "palabras": [palabra], "afinidad": afinidad, "renta": av.renta,
+                        "jornada": av.jornada, "contrato": av.contrato, "cierre": av.cierre,
+                        **({"grupo": grupo} if grupo else {}),
+                    }
+        estado_grupos[g["id"]] = eg
+        print(f"Búsqueda extra «{g['nombre']}»: {eg['resultados']} resultados, {eg['aceptados']} aceptados, {len(eg['errores'])} errores")
+        # Para la vigencia: una fuente que solo usan los grupos cuenta como revisada.
+        for sitio in g["sitios"]:
+            if sitio not in estado_sitios and sitio not in LECTORES:
+                estado_sitios[sitio] = {"nombre": NOMBRES.get(sitio, sitio), "resultados": eg["resultados"],
+                                        "errores": eg["errores"][:3], "descartados": {}, "muestra": [], "solo_extra": True}
+
     nuevos = []
     for aid, d in encontrados.items():
         if aid in historial:
@@ -352,9 +438,16 @@ def main() -> int:
     # El historial se vuelve a evaluar en cada chequeo, por si cambió la configuración.
     for v in historial.values():
         v["afinidad"] = evaluar(v.get("titulo", ""), v.get("ubicacion", ""), v.get("empresa", ""), cfg)
+        if v.get("sitio") not in LECTORES:
+            v["afinidad"] = 0  # fuentes de búsquedas extra (Indeed España): solo por su grupo
+        if v["afinidad"]:
+            v.pop("grupo", None)  # calza con el perfil principal: va a la cola principal
+        elif v.get("grupo") in por_grupo:
+            v["afinidad"] = extras.evaluar_grupo(v.get("titulo", ""), v.get("ubicacion", ""), v.get("empresa", ""),
+                                                 v.get("descripcion", ""), por_grupo[v["grupo"]], cfg)
         if v["afinidad"] and marcas.empresa_descartada(v.get("empresa", ""), mk):
             v["afinidad"] = 0
-        if v["afinidad"] == 2 and v.get("descripcion") and any(
+        if v["afinidad"] == 2 and not v.get("grupo") and v.get("descripcion") and any(
             p.search(normalizar(v["descripcion"])) for p in cfg["_prioritario_desc"]
         ):
             v["afinidad"], v["prioridad_por_descripcion"] = 3, True
@@ -369,8 +462,9 @@ def main() -> int:
         or (datetime.fromisoformat(v.get("visto_ultima_vez", t)) >= limite and v["afinidad"])
     }
 
-    acciones = salud.revisar(SALUD, estado_sitios, t)
-    paginas, acc_vig = vigilancia.revisar(s, cfg.get("vigilar") or [], VIGILANCIA, t)
+    acciones = salud.revisar(SALUD, {k: v for k, v in estado_sitios.items() if not v.get("solo_extra")}, t)
+    directorio = cargar_directorio()
+    paginas, acc_vig = vigilancia.revisar(s, paginas_a_vigilar(cfg, directorio, mk), VIGILANCIA, t)
     acciones += acc_vig
     acciones += marcas.seguimiento(mk, RECORDATORIOS, t)
     if args.acciones:
@@ -386,6 +480,11 @@ def main() -> int:
         d.pop("auto_descartado", None)
         if d["id"] not in mk["avisos"] and firma(d) in descartadas:
             d["auto_descartado"] = True
+    for d in historial.values():
+        extras.etiquetar(d)
+    n_rep = extras.marcar_republicados(historial, {d["id"] for d in nuevos}, CLAVES, t)
+    if n_rep:
+        print(f"Republicados: {n_rep}")
     nuevos = [
         d for d in nuevos
         if d["id"] in historial
@@ -398,6 +497,15 @@ def main() -> int:
         if cfg.get("leer_descripcion", True) else {}
     if res_desc:
         print("Descripciones:", res_desc)
+
+    for d in historial.values():
+        extras.etiquetar(d)  # de nuevo, por si la descripción trajo renta o jornada
+    extras.acumular_rentas(historial, RENTAS, t)
+    try:
+        oportunidades.revisar(s, cfg, OPORTUNIDADES, t)
+    except Exception as e:
+        print(f"Oportunidades: {type(e).__name__}: {e}")
+    DIRECTORIO_JSON.write_text(json.dumps(directorio, ensure_ascii=False) + "\n", encoding="utf-8")
 
     lista = sorted(historial.values(), key=lambda a: a.get("encontrado", ""), reverse=True)
     AVISOS.write_text(
@@ -421,6 +529,9 @@ def main() -> int:
                 "paginas_vigiladas": paginas,
                 "descripciones": res_desc,
                 "rss_chiletrabajos": t if _sitios._RSS_CT.get("avisos") else ultimo_rss,
+                "grupos": estado_grupos,
+                "busquedas_extra": [{"id": g["id"], "nombre": g["nombre"], "descripcion": g.get("descripcion", ""),
+                                     "palabras": g["palabras"], "cada_horas": g["cada_horas"]} for g in grupos],
             },
             ensure_ascii=False,
             indent=1,
@@ -433,13 +544,17 @@ def main() -> int:
     # En la primera ejecución todo es "nuevo": se guarda como base sin avisar.
     if args.nuevos and nuevos and not primera_vez:
         lineas = [f"Se encontraron **{len(nuevos)}** avisos nuevos.\n"]
-        for d in sorted(nuevos, key=lambda x: -x.get("afinidad", 1)):
+        for d in sorted(nuevos, key=lambda x: (bool(x.get("grupo")), -x.get("afinidad", 1))):
             extra = " · ".join(x for x in (d["empresa"], d["ubicacion"], d.get("renta"), d.get("jornada")) if x)
             if d.get("tambien_en"):
                 extra += " · también en " + ", ".join(
                     f"[{NOMBRES.get(o['sitio'], o['sitio'])}]({o['url']})" for o in d["tambien_en"]
                 )
             marca = "⭐ " if d.get("afinidad") == 3 else ""
+            if d.get("grupo") in por_grupo:
+                marca += f"[{por_grupo[d['grupo']]['nombre']}] "
+            if d.get("republicado"):
+                extra += f" · republicado ({d['republicado']['veces']}.ª vez, primero el {d['republicado']['primero']})"
             lineas.append(
                 f"- {marca}[{d['titulo']}]({d['url']}) — {NOMBRES.get(d['sitio'], d['sitio'])}"
                 + (f" · {extra}" if extra else "")
@@ -447,7 +562,7 @@ def main() -> int:
         Path(args.nuevos).write_text("\n".join(lineas) + "\n", encoding="utf-8")
 
     sin_ningun_resultado = estado_sitios and all(
-        v["resultados"] == 0 and v["errores"] for v in estado_sitios.values()
+        v["resultados"] == 0 and v["errores"] for v in estado_sitios.values() if not v.get("solo_extra")
     )
     return 1 if sin_ningun_resultado else 0
 

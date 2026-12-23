@@ -395,3 +395,124 @@ def test_correo_linkedin_agregar(tmp_path, monkeypatch):
     assert c.agregar(av, "2026-10-27T00:00:00+00:00") == 2
     assert c.agregar(av, "2026-10-27T01:00:00+00:00") == 0  # sin duplicados
     assert c.agregar([], "2026-12-30T00:00:00+00:00") == 0 and c.cargar()["avisos"] == []  # retención 30 días
+
+
+# ------------------------------------------------------------------ búsquedas extra y etiquetas (v1.23.0)
+from buscador import extras, oportunidades  # noqa: E402
+
+
+def _grupo(cfg, gid):
+    return {g["id"]: g for g in extras.grupos(cfg)}[gid]
+
+
+def test_grupo_otros_pide_rol_y_area(cfg):
+    g = _grupo(cfg, "otros")
+    assert extras.evaluar_grupo("Docente Tecnología Médica Imagenología", "Talca", "Universidad X", "", g, cfg) == 2
+    assert extras.evaluar_grupo("Docente de Matemáticas", "Talca", "Colegio", "", g, cfg) == 0
+    assert extras.evaluar_grupo("Coordinador de investigación clínica", "Santiago", "", "estudios con resonancia magnética", g, cfg) == 3
+    assert extras.evaluar_grupo("Docente Tecnología Médica", "Antofagasta", "", "", g, cfg) == 0  # fuera de zona
+
+
+def test_grupo_turnos_solo_maule(cfg):
+    g = _grupo(cfg, "turnos")
+    assert extras.evaluar_grupo("Reemplazo Tecnólogo Médico Imagenología", "Curicó, Maule", "", "", g, cfg) == 2
+    assert extras.evaluar_grupo("Reemplazo Tecnólogo Médico Imagenología", "Concepción", "", "", g, cfg) == 0
+
+
+def test_grupo_extranjero_sin_zona(cfg):
+    g = _grupo(cfg, "extranjero")
+    assert extras.evaluar_grupo("Técnico Superior en Imagen para el Diagnóstico - Resonancia", "Madrid", "", "", g, cfg) == 3
+    assert extras.evaluar_grupo("Camarero", "Madrid", "", "", g, cfg) == 0
+
+
+def test_perfil_en_ingles(cfg):
+    assert m.evaluar("MRI Technologist", "Santiago", "", cfg) == 3
+    assert m.evaluar("Clinical Specialist", "Santiago", "", cfg) == 2
+
+
+@pytest.mark.parametrize("renta,esperado", [
+    ("$610.001 - $760.000", [610001, 760000]),
+    ("$ 1.141.173", [1141173]),
+    ("$ 11.111.111", []),
+    ("$9.504", []),
+    ("$2.150.000 a $2.150.000", [2150000]),
+    ("", []),
+])
+def test_montos(renta, esperado):
+    assert extras.montos(renta) == esperado
+
+
+def test_etiquetas():
+    d = {"titulo": "Tecnólogo Médico Resonancia (reemplazo)", "ubicacion": "Rancagua, Región VI", "jornada": "Turno 4x3", "renta": "$1.200.000"}
+    extras.etiquetar(d)
+    assert d["region"] == "O'Higgins"
+    assert d["categoria"] == "resonancia"
+    assert "reemplazo" in d["jornada_tipo"] and "turnos" in d["jornada_tipo"]
+    assert d["renta_monto"] == [1200000]
+    assert extras.region("Santiago - Las condes, R.Metropolitana") == "Metropolitana"
+    assert extras.region("4,2", "TM para Temuco") == "Araucanía"
+    assert extras.categoria("Jefe de Imagenología") == "jefatura"
+
+
+def test_republicados(tmp_path):
+    ruta = tmp_path / "claves.json"
+    viejo = {"id": "a1", "sitio": "computrabajo", "titulo": "TM Resonancia", "empresa": "Clínica X", "encontrado": "2026-12-01T10:00:00+00:00"}
+    extras.marcar_republicados({"a1": viejo}, set(), ruta, "2026-12-01T10:00:00+00:00")
+    nuevo = {"id": "b2", "sitio": "computrabajo", "titulo": "TM Resonancia", "empresa": "Clínica X S.A.", "encontrado": "2026-12-10T10:00:00+00:00"}
+    hist = {"a1": viejo, "b2": nuevo}
+    assert extras.marcar_republicados(hist, {"b2"}, ruta, "2026-12-10T10:00:00+00:00") == 1
+    assert nuevo["republicado"] == {"veces": 2, "primero": "2026-12-01"}
+    # En el chequeo siguiente se conserva la marca, sin volver a contarla.
+    nuevo.pop("republicado")
+    assert extras.marcar_republicados(hist, set(), ruta, "2026-12-10T12:00:00+00:00") == 0
+    assert nuevo["republicado"]["veces"] == 2 and "republicado" not in viejo
+
+
+def test_rentas_acumuladas(tmp_path):
+    ruta = tmp_path / "rentas.json"
+    d = {"id": "x", "titulo": "TM", "renta": "$900.000", "encontrado": "2026-12-01T10:00:00+00:00"}
+    extras.etiquetar(d)
+    datos = extras.acumular_rentas({"x": d}, ruta, "2026-12-01T10:00:00+00:00")
+    assert datos["avisos"]["x"]["monto"] == [900000]
+    # Si el aviso desaparece del historial, la renta se conserva.
+    assert extras.acumular_rentas({}, ruta, "2026-12-20T10:00:00+00:00")["avisos"]["x"]["monto"] == [900000]
+
+
+def test_licitaciones_filtra(monkeypatch):
+    js = {"Listado": [
+        {"CodigoExterno": "1-1-LE26", "Nombre": "Servicio de resonancia magnética para el Hospital", "FechaCierre": "2027-01-10T15:00:00"},
+        {"CodigoExterno": "2-2-LP26", "Nombre": "Compra de alimentos", "FechaCierre": "2027-01-05T15:00:00"},
+        {"CodigoExterno": "3-3-LE26", "Nombre": "Informes de imagenología por telerradiología", "FechaCierre": "2027-01-03T15:00:00"},
+    ]}
+    monkeypatch.setattr(oportunidades, "obtener", lambda s, url: R(js=js))
+    lic, err = oportunidades.licitaciones(None, "TICKET")
+    assert not err and [x["codigo"] for x in lic] == ["1-1-LE26", "3-3-LE26"]
+    assert lic[0]["resonancia"] and "idlicitacion=1-1-LE26" in lic[0]["url"]
+    assert oportunidades.licitaciones(None, None) == ([], "sin_ticket")
+
+
+def test_vigilancia_solo_cargos(monkeypatch, tmp_path):
+    ruta = tmp_path / "vig.json"
+    pg = [{"nombre": "Clínica", "url": "https://ejemplo.cl/empleo", "solo_cargos": True}]
+    monkeypatch.setattr(vigilancia, "_permitido", lambda s, u, c: True)
+    html = {"v": "<body><p>Bienvenidos</p></body>"}
+    monkeypatch.setattr(vigilancia, "obtener", lambda s, u: R(text=html["v"]))
+    vigilancia.revisar(None, pg, ruta, "t1")
+    html["v"] = "<body><p>Bienvenidos</p><p>Noticia del aniversario</p></body>"
+    assert vigilancia.revisar(None, pg, ruta, "t2")[1] == []
+    html["v"] = html["v"].replace("</body>", "<p>Concurso Tecnólogo Médico Imagenología</p></body>")
+    assert len(vigilancia.revisar(None, pg, ruta, "t3")[1]) == 1
+
+
+def test_paginas_a_vigilar_incluye_marcas(cfg):
+    mk = {"avisos": {}, "empresas_descartadas": [], "centros": {"Clínica Lircay (Achs Salud)": {"empleo": "https://ejemplo.cl/trabaja"}, "Otra": {"empleo": "no-es-url"}}}
+    pags = m.paginas_a_vigilar(cfg, m.cargar_directorio(), mk)
+    assert [p["url"] for p in pags if p.get("solo_cargos")] == ["https://ejemplo.cl/trabaja"]
+
+
+def test_directorio_valido():
+    d = m.cargar_directorio()
+    assert len(d["centros"]) > 30 and d["industria"] and d["eventos"]
+    for c in d["centros"] + d["industria"]:
+        assert c.get("nombre") and c.get("tipo")
+        assert not c.get("web") or c["web"].startswith("https://")

@@ -1,0 +1,147 @@
+"""Oportunidades antes del aviso: licitaciones de imagenología y radar de resonadores.
+
+- Licitaciones (Mercado Público): servicios de resonancia o imagenología, compras de
+  equipos y asesorías, que suelen traer contrataciones. Usa la API oficial de
+  ChileCompra, que pide un "ticket" gratuito: se guarda como secreto del repositorio
+  (MERCADOPUBLICO_TICKET). Sin ticket, la página explica cómo obtenerlo.
+- Radar de resonadores: noticias recientes (Google Noticias, RSS público) sobre centros
+  que instalan o inauguran un resonador, para postular antes de que salga el aviso.
+  Se respeta el robots.txt.
+
+Ambas se revisan cada cierto número de horas y guardan su resultado en
+docs/data/oportunidades.json.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+from urllib.parse import quote_plus, urlsplit
+from urllib.robotparser import RobotFileParser
+from xml.etree import ElementTree
+
+from .comun import USER_AGENT, limpio, normalizar, obtener
+
+API_MP = "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json"
+FICHA_MP = "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion={}"
+NOTICIAS = "https://news.google.com/rss/search?q={}&hl=es-419&gl=CL&ceid=CL:es-419"
+
+LICITACION_SI = re.compile(
+    r"resonanci|resonador|imagenolog|radiolog|tomograf|scanner|escaner|rayos x|mamograf|"
+    r"tecnolog[oa]s? medic|informe[s]? de imagen|telerradiolog|teleradiolog|pacs\b"
+)
+LICITACION_RM = re.compile(r"resonanci|resonador")
+RADAR_SI = re.compile(r"resonador|resonancia magnetica|resonancia nuclear")
+RADAR_ACCION = re.compile(r"nuev|instal|inaugur|adquir|llega|incorpor|compra|implement|estren|recib|licita|abre|apertura|amplia")
+
+
+def _permitido(s, url: str) -> bool:
+    p = urlsplit(url)
+    rp = RobotFileParser()
+    try:
+        r = s.get(f"{p.scheme}://{p.netloc}/robots.txt", timeout=15)
+        rp.parse(r.text.splitlines() if r.status_code == 200 else [])
+    except Exception:
+        rp.parse([])
+    return rp.can_fetch(USER_AGENT, url)
+
+
+def licitaciones(s, ticket: str | None) -> tuple[list[dict], str]:
+    """Licitaciones activas cuyo nombre calza con imagenología. Devuelve (lista, error)."""
+    if not ticket:
+        return [], "sin_ticket"
+    r = obtener(s, f"{API_MP}?estado=activas&ticket={ticket}")
+    datos = r.json()
+    out = []
+    for x in datos.get("Listado") or []:
+        nombre = limpio(x.get("Nombre") or "")
+        n = normalizar(nombre)
+        if not LICITACION_SI.search(n):
+            continue
+        codigo = x.get("CodigoExterno") or ""
+        out.append({
+            "codigo": codigo,
+            "nombre": nombre,
+            "cierre": (x.get("FechaCierre") or "")[:10],
+            "url": FICHA_MP.format(codigo),
+            "resonancia": bool(LICITACION_RM.search(n)),
+        })
+    out.sort(key=lambda x: (not x["resonancia"], x["cierre"] or "9999"))
+    return out, ""
+
+
+def radar(s, consultas: list[str], zona_si, dias: int = 45) -> tuple[list[dict], str]:
+    """Noticias recientes sobre resonadores nuevos. Devuelve (lista, error)."""
+    out, vistos, errores = [], set(), []
+    limite = datetime.now(timezone.utc) - timedelta(days=dias)
+    for c in consultas:
+        url = NOTICIAS.format(quote_plus(c))
+        if not _permitido(s, url):
+            return [], "el robots.txt de Google Noticias no permite leer su RSS automáticamente"
+        try:
+            xml = obtener(s, url).content
+            raiz = ElementTree.fromstring(xml)
+        except Exception as e:
+            errores.append(f"{type(e).__name__}: {str(e)[:120]}")
+            continue
+        for it in raiz.iter("item"):
+            titulo = limpio(it.findtext("title") or "")
+            enlace = (it.findtext("link") or "").strip()
+            fuente = limpio(it.findtext("source") or "")
+            try:
+                fecha = parsedate_to_datetime(it.findtext("pubDate") or "")
+            except (TypeError, ValueError):
+                fecha = None
+            n = normalizar(titulo)
+            if not titulo or n in vistos or (fecha and fecha < limite):
+                continue
+            if not (RADAR_SI.search(n) and RADAR_ACCION.search(n)):
+                continue
+            vistos.add(n)
+            out.append({
+                "titulo": titulo,
+                "url": enlace,
+                "fuente": fuente,
+                "fecha": fecha.isoformat()[:10] if fecha else "",
+                "en_zona": any(p.search(n) for p in zona_si),
+            })
+    out.sort(key=lambda x: x["fecha"], reverse=True)
+    out.sort(key=lambda x: not x["en_zona"])
+    return out[:40], "; ".join(errores) if errores and not out else ""
+
+
+def revisar(s, cfg: dict, ruta: Path, t: str) -> dict:
+    """Revisa licitaciones y radar si toca (cada N horas) y guarda el resultado."""
+    try:
+        previo = json.loads(ruta.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        previo = {}
+    op = cfg.get("oportunidades") or {}
+    cada = float(op.get("cada_horas", 6) or 6)
+    ult = previo.get("revisado")
+    if ult:
+        try:
+            if (datetime.fromisoformat(t) - datetime.fromisoformat(ult)).total_seconds() < cada * 3600 - 600:
+                return previo
+        except ValueError:
+            pass
+    res = dict(previo)
+    res["revisado"] = t
+    if op.get("licitaciones", True):
+        try:
+            lic, err = licitaciones(s, os.environ.get("MERCADOPUBLICO_TICKET", "").strip() or None)
+            res["licitaciones"], res["licitaciones_error"] = lic, err
+        except Exception as e:
+            res["licitaciones_error"] = f"{type(e).__name__}: {str(e)[:160]}"
+    if op.get("radar", True):
+        consultas = op.get("radar_consultas") or ['resonador nuevo hospital', 'resonador clínica inaugura', '"resonancia magnética" nuevo equipo Chile']
+        try:
+            rad, err = radar(s, consultas, cfg["_zona_si"])
+            res["radar"], res["radar_error"] = rad, err
+        except Exception as e:
+            res["radar_error"] = f"{type(e).__name__}: {str(e)[:160]}"
+    ruta.write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return res
