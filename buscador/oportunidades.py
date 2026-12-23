@@ -4,9 +4,10 @@
   equipos y asesorías, que suelen traer contrataciones. Usa la API oficial de
   ChileCompra, que pide un "ticket" gratuito: se guarda como secreto del repositorio
   (MERCADOPUBLICO_TICKET). Sin ticket, la página explica cómo obtenerlo.
-- Radar de resonadores: noticias recientes (Google Noticias, RSS público) sobre centros
-  que instalan o inauguran un resonador, para postular antes de que salga el aviso.
-  Se respeta el robots.txt.
+- Radar de resonadores: noticias recientes de medios chilenos sobre centros que
+  instalan o inauguran un resonador, para postular antes de que salga el aviso. Usa la
+  API pública de GDELT (índice abierto de noticias, sin clave; pide no más de una
+  consulta cada 5 segundos). Google Noticias no se usa: su robots.txt no lo permite.
 
 Ambas se revisan cada cierto número de horas y guardan su resultado en
 docs/data/oportunidades.json.
@@ -16,18 +17,17 @@ from __future__ import annotations
 import json
 import os
 import re
-from datetime import datetime, timedelta, timezone
-from email.utils import parsedate_to_datetime
+from datetime import datetime
 from pathlib import Path
 from urllib.parse import quote_plus, urlsplit
 from urllib.robotparser import RobotFileParser
-from xml.etree import ElementTree
 
 from .comun import USER_AGENT, limpio, normalizar, obtener
 
 API_MP = "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json"
 FICHA_MP = "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion={}"
-NOTICIAS = "https://news.google.com/rss/search?q={}&hl=es-419&gl=CL&ceid=CL:es-419"
+GDELT = ("https://api.gdeltproject.org/api/v2/doc/doc?query={}&mode=ArtList&format=json"
+         "&maxrecords=150&timespan={}d&sort=DateDesc")
 
 LICITACION_SI = re.compile(
     r"resonanci|resonador|imagenolog|radiolog|tomograf|scanner|escaner|rayos x|mamograf|"
@@ -74,43 +74,34 @@ def licitaciones(s, ticket: str | None) -> tuple[list[dict], str]:
 
 
 def radar(s, consultas: list[str], zona_si, dias: int = 45) -> tuple[list[dict], str]:
-    """Noticias recientes sobre resonadores nuevos. Devuelve (lista, error)."""
-    out, vistos, errores = [], set(), []
-    limite = datetime.now(timezone.utc) - timedelta(days=dias)
-    for c in consultas:
-        url = NOTICIAS.format(quote_plus(c))
-        if not _permitido(s, url):
-            return [], "el robots.txt de Google Noticias no permite leer su RSS automáticamente"
-        try:
-            xml = obtener(s, url).content
-            raiz = ElementTree.fromstring(xml)
-        except Exception as e:
-            errores.append(f"{type(e).__name__}: {str(e)[:120]}")
+    """Noticias recientes de medios chilenos sobre resonadores nuevos. Devuelve (lista, error).
+    "consultas" son términos extra para la búsqueda (además de resonador / resonancia)."""
+    terminos = ['resonador', '"resonancia magnética"', '"resonancia magnetica"'] + [
+        c for c in (consultas or []) if c and len(c) < 60]
+    q = "(" + " OR ".join(dict.fromkeys(terminos)) + ") sourcecountry:chile"
+    url = GDELT.format(quote_plus(q), dias)
+    if not _permitido(s, url):
+        return [], "el robots.txt de GDELT no permite consultar su API automáticamente"
+    datos = obtener(s, url).json()
+    out, vistos = [], set()
+    for x in datos.get("articles") or []:
+        titulo = limpio(x.get("title") or "")
+        n = normalizar(titulo)
+        if not titulo or n in vistos or not (RADAR_SI.search(n) and RADAR_ACCION.search(n)):
             continue
-        for it in raiz.iter("item"):
-            titulo = limpio(it.findtext("title") or "")
-            enlace = (it.findtext("link") or "").strip()
-            fuente = limpio(it.findtext("source") or "")
-            try:
-                fecha = parsedate_to_datetime(it.findtext("pubDate") or "")
-            except (TypeError, ValueError):
-                fecha = None
-            n = normalizar(titulo)
-            if not titulo or n in vistos or (fecha and fecha < limite):
-                continue
-            if not (RADAR_SI.search(n) and RADAR_ACCION.search(n)):
-                continue
-            vistos.add(n)
-            out.append({
-                "titulo": titulo,
-                "url": enlace,
-                "fuente": fuente,
-                "fecha": fecha.isoformat()[:10] if fecha else "",
-                "en_zona": any(p.search(n) for p in zona_si),
-            })
+        vistos.add(n)
+        f = x.get("seendate") or ""
+        fecha = f"{f[:4]}-{f[4:6]}-{f[6:8]}" if re.match(r"\d{8}", f) else ""
+        out.append({
+            "titulo": titulo,
+            "url": x.get("url") or "",
+            "fuente": x.get("domain") or "",
+            "fecha": fecha,
+            "en_zona": any(p.search(n) for p in zona_si),
+        })
     out.sort(key=lambda x: x["fecha"], reverse=True)
     out.sort(key=lambda x: not x["en_zona"])
-    return out[:40], "; ".join(errores) if errores and not out else ""
+    return out[:40], ""
 
 
 def revisar(s, cfg: dict, ruta: Path, t: str) -> dict:
@@ -137,7 +128,7 @@ def revisar(s, cfg: dict, ruta: Path, t: str) -> dict:
         except Exception as e:
             res["licitaciones_error"] = f"{type(e).__name__}: {str(e)[:160]}"
     if op.get("radar", True):
-        consultas = op.get("radar_consultas") or ['resonador nuevo hospital', 'resonador clínica inaugura', '"resonancia magnética" nuevo equipo Chile']
+        consultas = op.get("radar_consultas") or []
         try:
             rad, err = radar(s, consultas, cfg["_zona_si"])
             res["radar"], res["radar_error"] = rad, err

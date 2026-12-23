@@ -516,3 +516,18 @@ def test_directorio_valido():
     for c in d["centros"] + d["industria"]:
         assert c.get("nombre") and c.get("tipo")
         assert not c.get("web") or c["web"].startswith("https://")
+
+
+def test_radar_gdelt(monkeypatch, cfg):
+    js = {"articles": [
+        {"title": "Hospital de Linares inaugura nuevo resonador magnético", "url": "https://diario.cl/a", "domain": "diario.cl", "seendate": "20261215T120000Z"},
+        {"title": "Resonancia magnética: qué es y cómo prepararse", "url": "https://diario.cl/b", "domain": "diario.cl", "seendate": "20261216T120000Z"},
+        {"title": "Clínica de Antofagasta incorpora resonador de 3 teslas", "url": "https://diario.cl/c", "domain": "otro.cl", "seendate": "20261218T120000Z"},
+    ]}
+    vistos = []
+    monkeypatch.setattr(oportunidades, "_permitido", lambda s, u: True)
+    monkeypatch.setattr(oportunidades, "obtener", lambda s, u: (vistos.append(u), R(js=js))[1])
+    rad, err = oportunidades.radar(None, [], cfg["_zona_si"])
+    assert not err and [r["url"] for r in rad] == ["https://diario.cl/a", "https://diario.cl/c"]
+    assert rad[0]["en_zona"] and rad[0]["fecha"] == "2026-12-15" and not rad[1]["en_zona"]
+    assert "sourcecountry%3Achile" in vistos[0]

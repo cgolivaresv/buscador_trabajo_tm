@@ -6,6 +6,9 @@ La versión aparece al pie de la página: **Página** es la versión de `docs/in
 - Antigüedad máxima de 48 horas al encontrar un aviso (`antiguedad_maxima_horas`). LinkedIn y Trabajando filtran a 48 h al buscar; Indeed y Google, a su opción más cercana; en todas las fuentes se revisa además la fecha de publicación ("Hace 3 días", "13 de octubre", "2026-10-28"…). Los avisos sin fecha reconocible se admiten.
 - Un aviso admitido no desaparece al cumplir 48 horas: sigue visible mientras esté abierto.
 
+## 1.23.1 · 2026-12-22
+- Radar de resonadores: ahora usa la API pública de GDELT (noticias de medios chilenos de los últimos 45 días). Google Noticias no permite leer su RSS de forma automática (robots.txt), así que en el primer chequeo de la 1.23.0 el radar quedó vacío.
+
 ## 1.23.0 · 2026-12-22
 24 ideas de los clasificatorios (tandas 1 a 3).
 

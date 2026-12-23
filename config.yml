@@ -354,15 +354,13 @@ busquedas_extra:
 # OPORTUNIDADES ANTES DEL AVISO (vista "Oportunidades" de la página)
 #   licitaciones: Mercado Público, servicios o equipos de imagenología. Pide un ticket
 #     gratuito de la API de ChileCompra, guardado como secreto MERCADOPUBLICO_TICKET.
-#   radar: noticias de centros que instalan o inauguran un resonador.
+#   radar: noticias de centros que instalan o inauguran un resonador (GDELT).
 # ---------------------------------------------------------------------------
 oportunidades:
   cada_horas: 6
   licitaciones: true
   radar: true
-  radar_consultas:
-    - resonador nuevo hospital
-    - resonador clínica inaugura
-    - '"resonancia magnética" nuevo equipo Chile'
-    - resonador Maule
-    - resonador Biobío
+  # Términos extra para el radar (además de "resonador" y "resonancia magnética").
+  # Se buscan en medios chilenos de los últimos 45 días; solo se muestran los
+  # titulares que hablan de un equipo nuevo, instalado, inaugurado, etc.
+  radar_consultas: []
