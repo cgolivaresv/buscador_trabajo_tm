@@ -1,6 +1,6 @@
 {
  "version": "1.23.1",
- "ultimo_chequeo": "2026-12-23T01:48:51+00:00",
+ "ultimo_chequeo": "2026-12-23T10:17:46+00:00",
  "nuevos": 0,
  "total": 130,
  "palabras_clave": [
@@ -28,7 +28,7 @@
    "resultados": 174,
    "errores": [],
    "descartados": {
-    "perfil": 23,
+    "perfil": 24,
     "zona": 20,
     "exclusion": 19
    },
@@ -49,6 +49,16 @@
      "motivo": "zona"
     },
     {
+     "titulo": "Tecnólogos(as) Médicos Volantes",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Técnico Operativo",
+     "ubicacion": "Temuco, Araucanía",
+     "motivo": "perfil"
+    },
+    {
      "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
      "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "perfil"
@@ -57,11 +67,6 @@
      "titulo": "Tecnólogo médico con mención en laboratorio",
      "ubicacion": "Tocopilla, Antofagasta",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogos(as) Médicos Volantes",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
     },
     {
      "titulo": "Técnico en Enfermería de Servicio Médico Quirúrgico (MQ)",
@@ -87,64 +92,44 @@
      "titulo": "Técnico en Enfermería Nivel Superior Unidad Toma de Muestras Independencia",
      "ubicacion": "Santiago - Independencia, R.Metropolitana",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "exclusion"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 239,
+   "resultados": 138,
    "errores": [],
    "descartados": {
-    "exclusion": 14,
-    "zona": 21,
-    "perfil": 17,
-    "antiguedad": 2
+    "exclusion": 19,
+    "perfil": 5,
+    "antiguedad": 13,
+    "zona": 15
    },
    "muestra": [
     {
-     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
+     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Técnico de Laboratorio área Recepción de…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo de laboratorio médico",
-     "ubicacion": "Puerto montt",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "TECNOLOGO MEDICO OSORNO",
-     "ubicacion": "Osorno",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "REMPLAZO PRE Y POST NATAL Tecnólogo…",
-     "ubicacion": "Santiago",
+     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
+     "ubicacion": "Valdivia",
      "motivo": "perfil"
     },
     {
-     "titulo": "Tecnólogo médico reemplazo Imagenología",
-     "ubicacion": "Puerto montt",
+     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
+     "ubicacion": "Concepción",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
+     "ubicacion": "Quillota",
      "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnologo Medico",
+     "ubicacion": "Santiago",
+     "motivo": "antiguedad"
     },
     {
      "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
@@ -152,37 +137,52 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Coquimbo",
+     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
+     "ubicacion": "Talca",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Laboratorio Osorno",
+     "ubicacion": "Osorno",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo/a Medico Mejillones",
+     "ubicacion": "Antofagasta",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Calama",
+     "titulo": "Tecnólogo médico (REEMPLAZO)",
+     "ubicacion": "Valparaíso",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
-     "ubicacion": "Calama",
-     "motivo": "zona"
+     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
+     "ubicacion": "Temuco",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico en Oftalmología ? Jornada Part Time 30 horas",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     }
    ]
   },
   "trabajando": {
    "nombre": "Trabajando.cl",
-   "resultados": 153,
+   "resultados": 149,
    "errores": [],
    "descartados": {
-    "exclusion": 16,
     "perfil": 24,
+    "exclusion": 15,
     "zona": 8,
     "antiguedad": 1
    },
    "muestra": [
     {
-     "titulo": "Tens Diálisis",
+     "titulo": "Alumno en Práctica carrera de Diseño Gráfico",
      "ubicacion": "Recoleta, Metropolitana de Santiago",
-     "motivo": "exclusion"
+     "motivo": "perfil"
     },
     {
      "titulo": "Enfermera(o) - Esterilización",
@@ -190,9 +190,9 @@
      "motivo": "perfil"
     },
     {
-     "titulo": "Alumno en Práctica carrera de Diseño Gráfico",
+     "titulo": "Tens Diálisis",
      "ubicacion": "Recoleta, Metropolitana de Santiago",
-     "motivo": "perfil"
+     "motivo": "exclusion"
     },
     {
      "titulo": "Técnico en Enfermería / TENS / Ayudante Tecnico (Reemplazo de verano)",
@@ -243,15 +243,15 @@
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 24,
+   "resultados": 29,
    "errores": [],
    "descartados": {
     "perfil": 1
    },
    "muestra": [
     {
-     "titulo": "Médico Atención Primaria - Centro Quellón Achs Salud",
-     "ubicacion": "Quellón, LL, Chile",
+     "titulo": "Ingeniero/a en Gestión de Operaciones Logísticas",
+     "ubicacion": "Puente Alto, RM, Chile",
      "motivo": "perfil"
     }
    ]
@@ -283,18 +283,10 @@
   },
   "bne": {
    "nombre": "Bolsa Nacional de Empleo",
-   "resultados": 2,
+   "resultados": 0,
    "errores": [],
-   "descartados": {
-    "exclusion": 1
-   },
-   "muestra": [
-    {
-     "titulo": "Tecnólogo Médico con mención en Oftalmología - Colina",
-     "ubicacion": "Colina, Metropolitana",
-     "motivo": "exclusion"
-    }
-   ]
+   "descartados": {},
+   "muestra": []
   }
  },
  "paginas_vigiladas": [],
@@ -304,14 +296,23 @@
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-22T22:17:25+00:00",
+ "rss_chiletrabajos": "2026-12-23T10:17:46+00:00",
  "grupos": {
   "otros": {
    "nombre": "Otros caminos",
-   "ultimo": "2026-12-23T01:26:50+00:00",
-   "resultados": 130,
+   "ultimo": "2026-12-23T10:17:46+00:00",
+   "resultados": 48,
    "aceptados": 3,
-   "errores": []
+   "errores": [
+    "Laborum «docente tecnología médica»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "Laborum «docente imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "Laborum «investigación clínica imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "Laborum «coordinador de investigación clínica»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "Laborum «instructor resonancia magnética»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "Laborum «relator imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "Laborum «consultor imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "Laborum «pasantía resonancia magnética»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES"
+   ]
   },
   "remota": {
    "nombre": "Operación remota",
@@ -322,10 +323,15 @@
   },
   "turnos": {
    "nombre": "Turnos extra",
-   "ultimo": "2026-12-23T01:26:50+00:00",
-   "resultados": 146,
+   "ultimo": "2026-12-23T10:17:46+00:00",
+   "resultados": 120,
    "aceptados": 1,
-   "errores": []
+   "errores": [
+    "Laborum «reemplazo tecnólogo médico»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "Laborum «turno tecnólogo médico»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "Laborum «tecnólogo médico part time»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "Laborum «tecnólogo médico fin de semana»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES"
+   ]
   },
   "extranjero": {
    "nombre": "Extranjero",
@@ -336,10 +342,17 @@
   },
   "industria": {
    "nombre": "Industria",
-   "ultimo": "2026-12-23T01:26:50+00:00",
-   "resultados": 104,
+   "ultimo": "2026-12-23T10:17:46+00:00",
+   "resultados": 49,
    "aceptados": 0,
-   "errores": []
+   "errores": [
+    "Laborum «application specialist»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "Laborum «clinical specialist imaging»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "Laborum «especialista clínico imágenes»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "Laborum «especialista de producto imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "Laborum «product specialist radiology»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "Laborum «medios de contraste»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES"
+   ]
   }
  },
  "busquedas_extra": [

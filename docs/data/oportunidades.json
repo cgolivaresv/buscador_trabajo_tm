@@ -2,8 +2,14 @@
  "licitaciones": [],
  "licitaciones_error": "sin_ticket",
  "radar": [],
- "radar_error": "GDELT limitó las consultas por ahora (429); se reintenta en el próximo chequeo",
+ "radar_error": "",
  "radar_revisados": 0,
  "radar_muestra": [],
- "radar_intentos": []
+ "radar_intentos": [
+  {
+   "consulta": "(resonador OR \"resonancia magnetica\") sourcecountry:CI",
+   "titulares": 0
+  }
+ ],
+ "revisado": "2026-12-23T10:17:46+00:00"
 }
