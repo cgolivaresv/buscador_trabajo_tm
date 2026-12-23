@@ -2,5 +2,6 @@
  "licitaciones": [],
  "licitaciones_error": "sin_ticket",
  "radar": [],
- "radar_error": "el robots.txt de Google Noticias no permite leer su RSS automáticamente"
+ "radar_error": "",
+ "revisado": "2026-12-23T01:34:38+00:00"
 }

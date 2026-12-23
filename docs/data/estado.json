@@ -1,7 +1,7 @@
 {
- "version": "1.23.0",
- "ultimo_chequeo": "2026-12-23T01:26:50+00:00",
- "nuevos": 2,
+ "version": "1.23.1",
+ "ultimo_chequeo": "2026-12-23T01:34:38+00:00",
+ "nuevos": 0,
  "total": 130,
  "palabras_clave": [
   "tecnólogo médico",
@@ -337,19 +337,11 @@
      "motivo": "exclusion"
     }
    ]
-  },
-  "indeed_es": {
-   "nombre": "Indeed España",
-   "resultados": 6,
-   "errores": [],
-   "descartados": {},
-   "muestra": [],
-   "solo_extra": true
   }
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 1,
+  "leidas": 0,
   "sin_permiso": 0,
   "errores": 1,
   "subieron_a_prioritario": 0
