@@ -2,5 +2,8 @@
  "licitaciones": [],
  "licitaciones_error": "sin_ticket",
  "radar": [],
- "radar_error": ""
+ "radar_error": "",
+ "revisado": "2026-12-23T01:38:59+00:00",
+ "radar_revisados": 0,
+ "radar_muestra": []
 }
