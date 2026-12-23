@@ -1,6 +1,6 @@
 {
  "version": "1.23.1",
- "ultimo_chequeo": "2026-12-23T18:17:24+00:00",
+ "ultimo_chequeo": "2026-12-23T20:17:27+00:00",
  "nuevos": 0,
  "total": 132,
  "palabras_clave": [
@@ -28,11 +28,16 @@
    "resultados": 170,
    "errores": [],
    "descartados": {
-    "zona": 21,
-    "perfil": 23,
-    "exclusion": 18
+    "zona": 23,
+    "perfil": 22,
+    "exclusion": 17
    },
    "muestra": [
+    {
+     "titulo": "Tecnólogo Medico Imagines, Mejillones",
+     "ubicacion": "Mejillones, Antofagasta",
+     "motivo": "zona"
+    },
     {
      "titulo": "Tecnólogo/a Médico/a",
      "ubicacion": "Mejillones, Antofagasta",
@@ -87,49 +92,59 @@
      "titulo": "Técnico en Enfermería de Servicio Médico Quirúrgico (MQ)",
      "ubicacion": "Pitrufquén, Araucanía",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Buscamos Tecnólogo/a Médico/a en Imagenología – Osorno",
-     "ubicacion": "Osorno, Los Lagos",
-     "motivo": "zona"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 138,
+   "resultados": 237,
    "errores": [],
    "descartados": {
-    "exclusion": 19,
-    "perfil": 5,
-    "antiguedad": 13,
-    "zona": 15
+    "exclusion": 13,
+    "zona": 19,
+    "perfil": 19,
+    "antiguedad": 2
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
+     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
-     "ubicacion": "Valdivia",
-     "motivo": "perfil"
+     "titulo": "Técnico de Laboratorio área Recepción de…",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
-     "ubicacion": "Concepción",
-     "motivo": "antiguedad"
+     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
-     "ubicacion": "Quillota",
+     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo de laboratorio médico",
+     "ubicacion": "Puerto montt",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "TECNOLOGO MEDICO OSORNO",
+     "ubicacion": "Osorno",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnologo Medico",
+     "titulo": "REMPLAZO PRE Y POST NATAL Tecnólogo…",
      "ubicacion": "Santiago",
-     "motivo": "antiguedad"
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo médico reemplazo Imagenología",
+     "ubicacion": "Puerto montt",
+     "motivo": "zona"
     },
     {
      "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
@@ -137,48 +152,48 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
-     "ubicacion": "Talca",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Laboratorio Osorno",
-     "ubicacion": "Osorno",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo/a Medico Mejillones",
-     "ubicacion": "Antofagasta",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Coquimbo",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo médico (REEMPLAZO)",
-     "ubicacion": "Valparaíso",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Calama",
      "motivo": "zona"
     },
     {
-     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
-     "ubicacion": "Temuco",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico en Oftalmología ? Jornada Part Time 30 horas",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
+     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
+     "ubicacion": "Calama",
+     "motivo": "zona"
     }
    ]
   },
   "trabajando": {
    "nombre": "Trabajando.cl",
-   "resultados": 155,
+   "resultados": 157,
    "errores": [],
    "descartados": {
-    "perfil": 25,
-    "zona": 11,
     "exclusion": 12,
+    "zona": 12,
+    "perfil": 23,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Tecnólogo Médico Centro Médico Oftalmología - RedSalud Santiago",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "TENS Neurología - RedSalud Providencia",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Enfermero o Enfermera / Proyecto Minero Vallenar",
+     "ubicacion": "Vallenar, Atacama",
+     "motivo": "zona"
+    },
     {
      "titulo": "Práctica Profesional - Atracción de Talento RedSalud CChC",
      "ubicacion": "Providencia, Metropolitana de Santiago",
@@ -223,27 +238,12 @@
      "titulo": "Enfermera(o) UPC Pediátrica (Vacaciones) - RedSalud Santiago",
      "ubicacion": "Estación Central, Metropolitana de Santiago",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogo Medico PART TIME 30 HRS - Centro Medico y Dental - RedSalud Osorno",
-     "ubicacion": "Osorno, Los Lagos",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Enfermera/o Asistencial - Volante - Centros Médicos",
-     "ubicacion": "Santiago, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Analista Comercial - RedSalud Providencia",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
-     "motivo": "perfil"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 35,
+   "resultados": 37,
    "errores": [],
    "descartados": {
     "zona": 1
