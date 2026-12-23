@@ -7,7 +7,7 @@ La versión aparece al pie de la página: **Página** es la versión de `docs/in
 - Un aviso admitido no desaparece al cumplir 48 horas: sigue visible mientras esté abierto.
 
 ## 1.23.1 · 2026-12-22
-- Radar de resonadores: ahora usa la API pública de GDELT (noticias de medios chilenos de los últimos 45 días). Google Noticias no permite leer su RSS de forma automática (robots.txt), así que en el primer chequeo de la 1.23.0 el radar quedó vacío. Se registra cuántos titulares revisó (`radar_revisados`) y el filtro acepta más formas de anunciar un equipo nuevo (habilita, pone en marcha, moderniza…).
+- Radar de resonadores: ahora usa la API pública de GDELT (noticias de medios chilenos de los últimos 45 días). Google Noticias no permite leer su RSS de forma automática (robots.txt), así que en el primer chequeo de la 1.23.0 el radar quedó vacío. Se registra cuántos titulares revisó (`radar_revisados`) y el filtro acepta más formas de anunciar un equipo nuevo (habilita, pone en marcha, moderniza…). GDELT limita las consultas desde los servidores de GitHub: se hace una sola por ciclo y, si la rechaza, se reintenta en el chequeo siguiente.
 
 ## 1.23.0 · 2026-12-22
 24 ideas de los clasificatorios (tandas 1 a 3).

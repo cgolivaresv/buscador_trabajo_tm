@@ -17,7 +17,6 @@ from __future__ import annotations
 import json
 import os
 import re
-import time
 from datetime import datetime
 from pathlib import Path
 from urllib.parse import quote_plus, urlsplit
@@ -84,24 +83,20 @@ def radar(s, consultas: list[str], zona_si, dias: int = 45) -> tuple[list[dict],
     Se prueban variantes del filtro de país hasta que GDELT devuelva titulares."""
     terminos = ["resonador", '"resonancia magnetica"'] + [c for c in (consultas or []) if c and len(c) < 60]
     base = "(" + " OR ".join(dict.fromkeys(terminos)) + ")"
-    variantes = [f"{base} sourcecountry:CI", f"{base} sourcecountry:chile", f"{base} sourcelang:spanish"]
-    arts, intentos = [], []
-    for i, q in enumerate(variantes):
-        url = GDELT.format(quote_plus(q), dias)
-        if i == 0 and not _permitido(s, url):
-            return [], "el robots.txt de GDELT no permite consultar su API automáticamente"
-        if i:
-            time.sleep(6)  # GDELT pide no más de una consulta cada 5 segundos
-        r = obtener(s, url)
-        try:
-            arts = r.json().get("articles") or []
-        except ValueError:
-            arts = []
-        if q.endswith("sourcelang:spanish"):  # sin filtro de país: solo medios .cl
-            arts = [x for x in arts if (x.get("domain") or "").endswith(".cl") or x.get("sourcecountry") == "Chile"]
-        intentos.append({"consulta": q[-24:], "titulares": len(arts), "respuesta": r.text[:160] if not arts else ""})
-        if arts:
-            break
+    q = f"{base} sourcecountry:CI"  # CI: código de Chile en GDELT
+    url = GDELT.format(quote_plus(q), dias)
+    if not _permitido(s, url):
+        return [], "el robots.txt de GDELT no permite consultar su API automáticamente"
+    # Una sola consulta: GDELT limita a los servidores compartidos (como los de GitHub).
+    r = s.get(url, timeout=30)
+    if r.status_code == 429:
+        return [], "GDELT limitó las consultas por ahora (429); se reintenta en el próximo chequeo"
+    r.raise_for_status()
+    try:
+        arts = r.json().get("articles") or []
+    except ValueError:
+        return [], "GDELT respondió sin datos: " + limpio(r.text)[:140]
+    intentos = [{"consulta": q, "titulares": len(arts)}]
     ULTIMO_RADAR.clear()
     ULTIMO_RADAR.update({"titulares": len(arts), "muestra": [limpio(x.get("title") or "")[:120] for x in arts[:8]], "intentos": intentos})
     out, vistos = [], set()
@@ -158,5 +153,7 @@ def revisar(s, cfg: dict, ruta: Path, t: str) -> dict:
             res["radar_intentos"] = ULTIMO_RADAR.get("intentos", [])
         except Exception as e:
             res["radar_error"] = f"{type(e).__name__}: {str(e)[:160]}"
+    if res.get("radar_error", "").startswith("GDELT"):
+        res.pop("revisado", None)  # se reintenta en el próximo chequeo (2 horas)
     ruta.write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return res

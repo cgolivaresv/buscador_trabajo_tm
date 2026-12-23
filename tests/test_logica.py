@@ -526,8 +526,20 @@ def test_radar_gdelt(monkeypatch, cfg):
     ]}
     vistos = []
     monkeypatch.setattr(oportunidades, "_permitido", lambda s, u: True)
-    monkeypatch.setattr(oportunidades, "obtener", lambda s, u: (vistos.append(u), R(js=js))[1])
-    rad, err = oportunidades.radar(None, [], cfg["_zona_si"])
+    class S:
+        def get(self, u, timeout=0):
+            vistos.append(u)
+            return R(js=js)
+    rad, err = oportunidades.radar(S(), [], cfg["_zona_si"])
     assert not err and [r["url"] for r in rad] == ["https://diario.cl/a", "https://diario.cl/c"]
     assert rad[0]["en_zona"] and rad[0]["fecha"] == "2026-12-15" and not rad[1]["en_zona"]
     assert "sourcecountry%3ACI" in vistos[0] and len(vistos) == 1
+
+
+def test_radar_429(monkeypatch, cfg):
+    monkeypatch.setattr(oportunidades, "_permitido", lambda s, u: True)
+    class S:
+        def get(self, u, timeout=0):
+            return R(status=429)
+    rad, err = oportunidades.radar(S(), [], cfg["_zona_si"])
+    assert rad == [] and err.startswith("GDELT")

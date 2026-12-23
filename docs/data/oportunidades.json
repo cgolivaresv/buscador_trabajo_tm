@@ -4,6 +4,5 @@
  "radar": [],
  "radar_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28resonador+OR+%22resonancia+magnetica%22%29+sourcecountry%3Achi",
  "radar_revisados": 0,
- "radar_muestra": [],
- "revisado": "2026-12-23T01:43:10+00:00"
+ "radar_muestra": []
 }
