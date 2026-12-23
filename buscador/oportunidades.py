@@ -35,7 +35,8 @@ LICITACION_SI = re.compile(
 )
 LICITACION_RM = re.compile(r"resonanci|resonador")
 RADAR_SI = re.compile(r"resonador|resonancia magnetica|resonancia nuclear")
-RADAR_ACCION = re.compile(r"nuev|instal|inaugur|adquir|llega|incorpor|compra|implement|estren|recib|licita|abre|apertura|amplia")
+RADAR_ACCION = re.compile(r"nuev|instal|inaugur|adquir|llega|incorpor|compra|implement|estren|recib|licita|abre|apertura|amplia|"
+                          r"habilit|marcha|funcionamiento|inicia|entreg|moderniz|primer|suma|dispone|cuenta con|operativ")
 
 
 def _permitido(s, url: str) -> bool:
@@ -73,6 +74,9 @@ def licitaciones(s, ticket: str | None) -> tuple[list[dict], str]:
     return out, ""
 
 
+ULTIMO_RADAR: dict = {}  # cuántos titulares trajo GDELT y una muestra, para el diagnóstico
+
+
 def radar(s, consultas: list[str], zona_si, dias: int = 45) -> tuple[list[dict], str]:
     """Noticias recientes de medios chilenos sobre resonadores nuevos. Devuelve (lista, error).
     "consultas" son términos extra para la búsqueda (además de resonador / resonancia)."""
@@ -83,6 +87,9 @@ def radar(s, consultas: list[str], zona_si, dias: int = 45) -> tuple[list[dict],
     if not _permitido(s, url):
         return [], "el robots.txt de GDELT no permite consultar su API automáticamente"
     datos = obtener(s, url).json()
+    arts = datos.get("articles") or []
+    ULTIMO_RADAR.clear()
+    ULTIMO_RADAR.update({"titulares": len(arts), "muestra": [limpio(x.get("title") or "")[:120] for x in arts[:8]]})
     out, vistos = [], set()
     for x in datos.get("articles") or []:
         titulo = limpio(x.get("title") or "")
@@ -132,6 +139,8 @@ def revisar(s, cfg: dict, ruta: Path, t: str) -> dict:
         try:
             rad, err = radar(s, consultas, cfg["_zona_si"])
             res["radar"], res["radar_error"] = rad, err
+            res["radar_revisados"] = ULTIMO_RADAR.get("titulares", 0)
+            res["radar_muestra"] = ULTIMO_RADAR.get("muestra", [])
         except Exception as e:
             res["radar_error"] = f"{type(e).__name__}: {str(e)[:160]}"
     ruta.write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
