@@ -1,6 +1,6 @@
 {
  "version": "1.23.1",
- "ultimo_chequeo": "2026-12-23T22:59:43+00:00",
+ "ultimo_chequeo": "2026-12-24T00:17:28+00:00",
  "nuevos": 0,
  "total": 135,
  "palabras_clave": [
@@ -243,7 +243,7 @@
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 37,
+   "resultados": 39,
    "errores": [],
    "descartados": {
     "exclusion": 1
