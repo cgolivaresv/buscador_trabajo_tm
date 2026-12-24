@@ -1,6 +1,6 @@
 {
  "version": "1.23.1",
- "ultimo_chequeo": "2026-12-24T14:17:26+00:00",
+ "ultimo_chequeo": "2026-12-24T16:17:23+00:00",
  "nuevos": 0,
  "total": 136,
  "palabras_clave": [
@@ -28,11 +28,16 @@
    "resultados": 172,
    "errores": [],
    "descartados": {
-    "perfil": 25,
-    "exclusion": 18,
+    "perfil": 26,
+    "exclusion": 17,
     "zona": 20
    },
    "muestra": [
+    {
+     "titulo": "Jefe/a Técnico de Calidad Reemplazo Licencia Médica Santiago",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
      "ubicacion": "Santiago Centro, R.Metropolitana",
@@ -47,6 +52,11 @@
      "titulo": "Tecnólogo/a Médico – 4° turno, Laboratorio Clínico – Tomé, Región del Biobío",
      "ubicacion": "Tomé, Bíobío",
      "motivo": "exclusion"
+    },
+    {
+     "titulo": "Ingeniero/ técnico en Equipos médicos",
+     "ubicacion": "Santiago - La Reina, R.Metropolitana",
+     "motivo": "perfil"
     },
     {
      "titulo": "Tecnólogo Medico Imagines, Mejillones",
@@ -82,54 +92,64 @@
      "titulo": "Técnico Operativo",
      "ubicacion": "Temuco, Araucanía",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnico Operativo",
-     "ubicacion": "Temuco, Araucanía",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 140,
+   "resultados": 237,
    "errores": [],
    "descartados": {
-    "exclusion": 18,
-    "perfil": 5,
-    "antiguedad": 13,
-    "zona": 16
+    "exclusion": 13,
+    "zona": 17,
+    "perfil": 21,
+    "antiguedad": 2
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
+     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
-     "ubicacion": "Valdivia",
-     "motivo": "perfil"
+     "titulo": "Técnico de Laboratorio área Recepción de…",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
-     "ubicacion": "Concepción",
-     "motivo": "antiguedad"
+     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
-     "ubicacion": "Quillota",
+     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Calama",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnologo Medico",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Coquimbo",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "TECNOLOGO MEDICO OSORNO",
+     "ubicacion": "Osorno",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "REMPLAZO PRE Y POST NATAL Tecnólogo…",
      "ubicacion": "Santiago",
-     "motivo": "antiguedad"
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo médico reemplazo Imagenología",
+     "ubicacion": "Puerto montt",
+     "motivo": "zona"
     },
     {
      "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
@@ -137,32 +157,12 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
-     "ubicacion": "Talca",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Laboratorio Osorno",
-     "ubicacion": "Osorno",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo/a Medico Mejillones",
-     "ubicacion": "Antofagasta",
+     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
+     "ubicacion": "Calama",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo médico (REEMPLAZO)",
-     "ubicacion": "Valparaíso",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
-     "ubicacion": "Temuco",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico en Oftalmología ? Jornada Part Time 30 horas",
+     "titulo": "TENS de Imágenes (Reemplazo de vacaciones)",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     }
@@ -173,12 +173,52 @@
    "resultados": 147,
    "errores": [],
    "descartados": {
-    "perfil": 20,
-    "exclusion": 14,
-    "zona": 15,
+    "exclusion": 19,
+    "perfil": 17,
+    "zona": 14,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Tecnólogo Médico Mención Oftalmología Part Time 20 hrs - Calama",
+     "ubicacion": "Calama, Antofagasta",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Coquimbo",
+     "ubicacion": "Coquimbo, Coquimbo",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Mención Oftalmología 20 hrs - Temuco",
+     "ubicacion": "Temuco, La Araucanía",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tens POOL (Vacaciones) - Clínica RedSalud Vitacura",
+     "ubicacion": "Vitacura, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Enfermero/a POOL (Vacaciones) - RedSalud Vitacura",
+     "ubicacion": "Vitacura, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "TENS Pool Volante - Clínica RedSalud Santiago",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Enfermero/a Pool Volante - RedSalud Santiago",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tens Pool Volante (Vacaciones) - RedSalud Providencia",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
     {
      "titulo": "Enfermero/a Hospitalización Transitoria - RedSalud Vitacura",
      "ubicacion": "Vitacura, Metropolitana de Santiago",
@@ -198,52 +238,12 @@
      "titulo": "Convocatoria Tens",
      "ubicacion": "Estación Central, Metropolitana de Santiago",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Centro Médico Oftalmología - RedSalud Santiago",
-     "ubicacion": "Estación Central, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "TENS Neurología - RedSalud Providencia",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Enfermero o Enfermera / Proyecto Minero Vallenar",
-     "ubicacion": "Vallenar, Atacama",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Práctica Profesional - Atracción de Talento RedSalud CChC",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Analista de Crédito y Cobranza",
-     "ubicacion": "Huechuraba, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Analista Senior de Remuneraciones | Pudahuel",
-     "ubicacion": "Pudahuel, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogo Médico / Proyecto Minero Antofagasta",
-     "ubicacion": "Antofagasta, Antofagasta",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Analista operaciones Comerciales Senior",
-     "ubicacion": "Santiago, Metropolitana de Santiago",
-     "motivo": "perfil"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 37,
+   "resultados": 38,
    "errores": [],
    "descartados": {
     "exclusion": 1
@@ -342,8 +342,8 @@
  "grupos": {
   "otros": {
    "nombre": "Otros caminos",
-   "ultimo": "2026-12-24T10:17:30+00:00",
-   "resultados": 49,
+   "ultimo": "2026-12-24T16:17:23+00:00",
+   "resultados": 132,
    "aceptados": 3,
    "errores": []
   },
@@ -356,8 +356,8 @@
   },
   "turnos": {
    "nombre": "Turnos extra",
-   "ultimo": "2026-12-24T10:17:30+00:00",
-   "resultados": 130,
+   "ultimo": "2026-12-24T16:17:23+00:00",
+   "resultados": 148,
    "aceptados": 1,
    "errores": []
   },
@@ -370,8 +370,8 @@
   },
   "industria": {
    "nombre": "Industria",
-   "ultimo": "2026-12-24T10:17:30+00:00",
-   "resultados": 47,
+   "ultimo": "2026-12-24T16:17:23+00:00",
+   "resultados": 104,
    "aceptados": 1,
    "errores": []
   }
