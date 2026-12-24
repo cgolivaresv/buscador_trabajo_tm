@@ -1,6 +1,6 @@
 {
  "version": "1.23.1",
- "ultimo_chequeo": "2026-12-24T00:17:28+00:00",
+ "ultimo_chequeo": "2026-12-24T10:17:30+00:00",
  "nuevos": 0,
  "total": 135,
  "palabras_clave": [
@@ -28,11 +28,16 @@
    "resultados": 170,
    "errores": [],
    "descartados": {
-    "zona": 23,
-    "perfil": 22,
-    "exclusion": 17
+    "exclusion": 18,
+    "zona": 20,
+    "perfil": 25
    },
    "muestra": [
+    {
+     "titulo": "Tecnólogo/a Médico – 4° turno, Laboratorio Clínico – Tomé, Región del Biobío",
+     "ubicacion": "Tomé, Bíobío",
+     "motivo": "exclusion"
+    },
     {
      "titulo": "Tecnólogo Medico Imagines, Mejillones",
      "ubicacion": "Mejillones, Antofagasta",
@@ -44,14 +49,14 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
-     "ubicacion": "Santiago - Las condes, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
      "titulo": "tecnologo medico",
      "ubicacion": "Osorno, Los Lagos",
      "motivo": "zona"
+    },
+    {
+     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
+     "ubicacion": "Santiago - Las condes, R.Metropolitana",
+     "motivo": "perfil"
     },
     {
      "titulo": "Tecnólogos(as) Médicos Volantes",
@@ -87,64 +92,44 @@
      "titulo": "Tecnólogo médico con mención en laboratorio",
      "ubicacion": "Tocopilla, Antofagasta",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Técnico en Enfermería de Servicio Médico Quirúrgico (MQ)",
-     "ubicacion": "Pitrufquén, Araucanía",
-     "motivo": "exclusion"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 237,
+   "resultados": 140,
    "errores": [],
    "descartados": {
-    "exclusion": 13,
-    "zona": 19,
-    "perfil": 19,
-    "antiguedad": 2
+    "exclusion": 18,
+    "perfil": 5,
+    "antiguedad": 13,
+    "zona": 16
    },
    "muestra": [
     {
-     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
+     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Técnico de Laboratorio área Recepción de…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo de laboratorio médico",
-     "ubicacion": "Puerto montt",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "TECNOLOGO MEDICO OSORNO",
-     "ubicacion": "Osorno",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "REMPLAZO PRE Y POST NATAL Tecnólogo…",
-     "ubicacion": "Santiago",
+     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
+     "ubicacion": "Valdivia",
      "motivo": "perfil"
     },
     {
-     "titulo": "Tecnólogo médico reemplazo Imagenología",
-     "ubicacion": "Puerto montt",
+     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
+     "ubicacion": "Concepción",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
+     "ubicacion": "Quillota",
      "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnologo Medico",
+     "ubicacion": "Santiago",
+     "motivo": "antiguedad"
     },
     {
      "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
@@ -152,33 +137,53 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Coquimbo",
+     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
+     "ubicacion": "Talca",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Laboratorio Osorno",
+     "ubicacion": "Osorno",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo/a Medico Mejillones",
+     "ubicacion": "Antofagasta",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Calama",
+     "titulo": "Tecnólogo médico (REEMPLAZO)",
+     "ubicacion": "Valparaíso",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
-     "ubicacion": "Calama",
-     "motivo": "zona"
+     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
+     "ubicacion": "Temuco",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico en Oftalmología ? Jornada Part Time 30 horas",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     }
    ]
   },
   "trabajando": {
    "nombre": "Trabajando.cl",
-   "resultados": 157,
+   "resultados": 147,
    "errores": [],
    "descartados": {
-    "exclusion": 13,
+    "exclusion": 15,
     "zona": 12,
-    "perfil": 22,
+    "perfil": 21,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Tecnólogo Médico Oftalmología - RedSalud Vitacura",
+     "ubicacion": "Vitacura, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
     {
      "titulo": "Convocatoria Tens",
      "ubicacion": "Estación Central, Metropolitana de Santiago",
@@ -233,26 +238,21 @@
      "titulo": "TONS/Asistente Dental -Clínica Dental RedSalud Huechuraba",
      "ubicacion": "Huechuraba, Metropolitana de Santiago",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Asistente Dental / TONS - RedSalud Clínica Dental Vitacura",
-     "ubicacion": "Santiago, Metropolitana de Santiago",
-     "motivo": "perfil"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 39,
+   "resultados": 25,
    "errores": [],
    "descartados": {
-    "exclusion": 1
+    "perfil": 1
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico Centro Médico Oftalmología - RedSalud Santiago",
-     "ubicacion": "Estación Central, RM, Chile",
-     "motivo": "exclusion"
+     "titulo": "Coordinador E-Commerce - Lider Quilicura",
+     "ubicacion": "Quilicura, RM, Chile",
+     "motivo": "perfil"
     }
    ]
   },
@@ -329,6 +329,14 @@
    "errores": [],
    "descartados": {},
    "muestra": []
+  },
+  "indeed_es": {
+   "nombre": "Indeed España",
+   "resultados": 8,
+   "errores": [],
+   "descartados": {},
+   "muestra": [],
+   "solo_extra": true
   }
  },
  "paginas_vigiladas": [],
@@ -338,46 +346,40 @@
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-23T22:17:31+00:00",
+ "rss_chiletrabajos": "2026-12-24T10:17:30+00:00",
  "grupos": {
   "otros": {
    "nombre": "Otros caminos",
-   "ultimo": "2026-12-23T22:17:31+00:00",
+   "ultimo": "2026-12-24T10:17:30+00:00",
    "resultados": 49,
    "aceptados": 3,
    "errores": []
   },
   "remota": {
    "nombre": "Operación remota",
-   "ultimo": "2026-12-23T14:17:44+00:00",
-   "resultados": 56,
+   "ultimo": "2026-12-24T10:17:30+00:00",
+   "resultados": 57,
    "aceptados": 0,
-   "errores": [
-    "Laborum «resonancia remota»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "Laborum «tecnólogo médico remoto»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "Laborum «teletrabajo tecnólogo médico»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "Laborum «remote MRI technologist»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "Laborum «remote scanning»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES"
-   ]
+   "errores": []
   },
   "turnos": {
    "nombre": "Turnos extra",
-   "ultimo": "2026-12-23T22:17:31+00:00",
+   "ultimo": "2026-12-24T10:17:30+00:00",
    "resultados": 130,
    "aceptados": 1,
    "errores": []
   },
   "extranjero": {
    "nombre": "Extranjero",
-   "ultimo": "2026-12-23T14:17:44+00:00",
-   "resultados": 7,
+   "ultimo": "2026-12-24T10:17:30+00:00",
+   "resultados": 8,
    "aceptados": 1,
    "errores": []
   },
   "industria": {
    "nombre": "Industria",
-   "ultimo": "2026-12-23T22:17:31+00:00",
-   "resultados": 48,
+   "ultimo": "2026-12-24T10:17:30+00:00",
+   "resultados": 47,
    "aceptados": 1,
    "errores": []
   }
