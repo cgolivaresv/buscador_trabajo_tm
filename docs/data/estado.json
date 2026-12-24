@@ -1,6 +1,6 @@
 {
  "version": "1.23.1",
- "ultimo_chequeo": "2026-12-24T16:17:23+00:00",
+ "ultimo_chequeo": "2026-12-24T17:17:31+00:00",
  "nuevos": 0,
  "total": 136,
  "palabras_clave": [
@@ -34,13 +34,18 @@
    },
    "muestra": [
     {
+     "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "perfil"
+    },
+    {
      "titulo": "Jefe/a Técnico de Calidad Reemplazo Licencia Médica Santiago",
      "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "perfil"
     },
     {
-     "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "titulo": "Ingeniero/ técnico en Equipos médicos",
+     "ubicacion": "Santiago - La Reina, R.Metropolitana",
      "motivo": "perfil"
     },
     {
@@ -52,11 +57,6 @@
      "titulo": "Tecnólogo/a Médico – 4° turno, Laboratorio Clínico – Tomé, Región del Biobío",
      "ubicacion": "Tomé, Bíobío",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Ingeniero/ técnico en Equipos médicos",
-     "ubicacion": "Santiago - La Reina, R.Metropolitana",
-     "motivo": "perfil"
     },
     {
      "titulo": "Tecnólogo Medico Imagines, Mejillones",
@@ -243,7 +243,7 @@
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 38,
+   "resultados": 39,
    "errores": [],
    "descartados": {
     "exclusion": 1
