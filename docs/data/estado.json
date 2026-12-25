@@ -1,6 +1,6 @@
 {
  "version": "1.23.1",
- "ultimo_chequeo": "2026-12-25T00:17:30+00:00",
+ "ultimo_chequeo": "2026-12-25T10:17:28+00:00",
  "nuevos": 0,
  "total": 136,
  "palabras_clave": [
@@ -25,84 +25,111 @@
   },
   "computrabajo": {
    "nombre": "Computrabajo",
-   "resultados": 0,
-   "errores": [
-    "«tecnólogo médico»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecn%C3%B3logo+m%C3%A9dico",
-    "«tecnologo medico»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecnologo+medico",
-    "«tecnólogo médico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecn%C3%B3logo+m%C3%A9dico+resonancia",
-    "«tecnologo medico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecnologo+medico+resonancia",
-    "«resonancia magnética»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=resonancia+magn%C3%A9tica",
-    "«resonancia magnetica»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=resonancia+magnetica",
-    "«tecnólogo médico imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecn%C3%B3logo+m%C3%A9dico+imagenolog%C3%ADa",
-    "«tecnologo medico imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecnologo+medico+imagenologia",
-    "«tecnólogo médico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecn%C3%B3logo+m%C3%A9dico+scanner",
-    "«tecnologo medico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecnologo+medico+scanner",
-    "«tecnólogo médico radiología»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecn%C3%B3logo+m%C3%A9dico+radiolog%C3%ADa",
-    "«tecnologo medico radiologia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecnologo+medico+radiologia",
-    "«especialista de aplicaciones»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=especialista+de+aplicaciones",
-    "«coordinador imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=coordinador+imagenolog%C3%ADa",
-    "«coordinador imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=coordinador+imagenologia",
-    "«jefe imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=jefe+imagenolog%C3%ADa",
-    "«jefe imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=jefe+imagenologia"
-   ],
-   "descartados": {},
-   "muestra": []
-  },
-  "chiletrabajos": {
-   "nombre": "Chiletrabajos",
-   "resultados": 237,
+   "resultados": 172,
    "errores": [],
    "descartados": {
-    "exclusion": 15,
+    "exclusion": 18,
     "zona": 20,
-    "perfil": 16,
-    "antiguedad": 2
+    "perfil": 27
    },
    "muestra": [
     {
-     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
-     "ubicacion": "Santiago",
+     "titulo": "Técnico en Enfermería Nivel Superior Toma de Muestras Volante",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Técnico de Laboratorio área Recepción de…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Coquimbo",
+     "titulo": "Tecnólogo/a Médico/a Mejillones",
+     "ubicacion": "Mejillones, Antofagasta",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Calama",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "TECNOLOGO MEDICO OSORNO",
-     "ubicacion": "Osorno",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "REMPLAZO PRE Y POST NATAL Tecnólogo…",
-     "ubicacion": "Santiago",
+     "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "perfil"
     },
     {
-     "titulo": "Tecnólogo médico reemplazo Imagenología",
-     "ubicacion": "Puerto montt",
+     "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Jefe/a Técnico de Calidad Reemplazo Licencia Médica Santiago",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Ingeniero/ técnico en Equipos médicos",
+     "ubicacion": "Santiago - La Reina, R.Metropolitana",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico – Diurno, Oftalmología y Laboratorio – Tomé, Región del Biobío",
+     "ubicacion": "Tomé, Bíobío",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico – 4° turno, Laboratorio Clínico – Tomé, Región del Biobío",
+     "ubicacion": "Tomé, Bíobío",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Medico Imagines, Mejillones",
+     "ubicacion": "Mejillones, Antofagasta",
      "motivo": "zona"
+    },
+    {
+     "titulo": "tecnologo medico",
+     "ubicacion": "Osorno, Los Lagos",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico/a",
+     "ubicacion": "Mejillones, Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
+     "ubicacion": "Santiago - Las condes, R.Metropolitana",
+     "motivo": "perfil"
+    }
+   ]
+  },
+  "chiletrabajos": {
+   "nombre": "Chiletrabajos",
+   "resultados": 140,
+   "errores": [],
+   "descartados": {
+    "exclusion": 18,
+    "perfil": 5,
+    "antiguedad": 13,
+    "zona": 16
+   },
+   "muestra": [
+    {
+     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
+     "ubicacion": "Valdivia",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
+     "ubicacion": "Concepción",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
+     "ubicacion": "Quillota",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnologo Medico",
+     "ubicacion": "Santiago",
+     "motivo": "antiguedad"
     },
     {
      "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
@@ -110,12 +137,32 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
-     "ubicacion": "Calama",
+     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
+     "ubicacion": "Talca",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Laboratorio Osorno",
+     "ubicacion": "Osorno",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo/a Medico Mejillones",
+     "ubicacion": "Antofagasta",
      "motivo": "zona"
     },
     {
-     "titulo": "TENS de Imágenes (Reemplazo de vacaciones)",
+     "titulo": "Tecnólogo médico (REEMPLAZO)",
+     "ubicacion": "Valparaíso",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
+     "ubicacion": "Temuco",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico en Oftalmología ? Jornada Part Time 30 horas",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     }
@@ -123,7 +170,7 @@
   },
   "trabajando": {
    "nombre": "Trabajando.cl",
-   "resultados": 147,
+   "resultados": 151,
    "errores": [],
    "descartados": {
     "exclusion": 19,
@@ -138,13 +185,13 @@
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Coquimbo",
-     "ubicacion": "Coquimbo, Coquimbo",
+     "titulo": "Tecnólogo Médico Mención Oftalmología 20 hrs - Temuco",
+     "ubicacion": "Temuco, La Araucanía",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico Mención Oftalmología 20 hrs - Temuco",
-     "ubicacion": "Temuco, La Araucanía",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Coquimbo",
+     "ubicacion": "Coquimbo, Coquimbo",
      "motivo": "exclusion"
     },
     {
@@ -196,7 +243,7 @@
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 29,
+   "resultados": 23,
    "errores": [],
    "descartados": {
     "exclusion": 1
@@ -282,6 +329,14 @@
    "errores": [],
    "descartados": {},
    "muestra": []
+  },
+  "indeed_es": {
+   "nombre": "Indeed España",
+   "resultados": 9,
+   "errores": [],
+   "descartados": {},
+   "muestra": [],
+   "solo_extra": true
   }
  },
  "paginas_vigiladas": [],
@@ -291,40 +346,40 @@
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-24T22:17:33+00:00",
+ "rss_chiletrabajos": "2026-12-25T10:17:28+00:00",
  "grupos": {
   "otros": {
    "nombre": "Otros caminos",
-   "ultimo": "2026-12-24T22:17:33+00:00",
+   "ultimo": "2026-12-25T10:17:28+00:00",
    "resultados": 52,
    "aceptados": 3,
    "errores": []
   },
   "remota": {
    "nombre": "Operación remota",
-   "ultimo": "2026-12-24T22:17:33+00:00",
+   "ultimo": "2026-12-25T10:17:28+00:00",
    "resultados": 56,
    "aceptados": 0,
    "errores": []
   },
   "turnos": {
    "nombre": "Turnos extra",
-   "ultimo": "2026-12-24T22:17:33+00:00",
+   "ultimo": "2026-12-25T10:17:28+00:00",
    "resultados": 130,
    "aceptados": 1,
    "errores": []
   },
   "extranjero": {
    "nombre": "Extranjero",
-   "ultimo": "2026-12-24T22:17:33+00:00",
+   "ultimo": "2026-12-25T10:17:28+00:00",
    "resultados": 9,
    "aceptados": 1,
    "errores": []
   },
   "industria": {
    "nombre": "Industria",
-   "ultimo": "2026-12-24T22:17:33+00:00",
-   "resultados": 49,
+   "ultimo": "2026-12-25T10:17:28+00:00",
+   "resultados": 48,
    "aceptados": 1,
    "errores": []
   }
