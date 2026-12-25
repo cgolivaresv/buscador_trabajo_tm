@@ -1,6 +1,6 @@
 {
  "version": "1.23.1",
- "ultimo_chequeo": "2026-12-24T22:58:32+00:00",
+ "ultimo_chequeo": "2026-12-25T00:17:30+00:00",
  "nuevos": 0,
  "total": 136,
  "palabras_clave": [
@@ -25,75 +25,28 @@
   },
   "computrabajo": {
    "nombre": "Computrabajo",
-   "resultados": 172,
-   "errores": [],
-   "descartados": {
-    "perfil": 27,
-    "exclusion": 17,
-    "zona": 20
-   },
-   "muestra": [
-    {
-     "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Jefe/a Técnico de Calidad Reemplazo Licencia Médica Santiago",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Ingeniero/ técnico en Equipos médicos",
-     "ubicacion": "Santiago - La Reina, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogo/a Médico – Diurno, Oftalmología y Laboratorio – Tomé, Región del Biobío",
-     "ubicacion": "Tomé, Bíobío",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo/a Médico – 4° turno, Laboratorio Clínico – Tomé, Región del Biobío",
-     "ubicacion": "Tomé, Bíobío",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Medico Imagines, Mejillones",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo/a Médico/a",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "tecnologo medico",
-     "ubicacion": "Osorno, Los Lagos",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
-     "ubicacion": "Santiago - Las condes, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogos(as) Médicos Volantes",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnico en Enfermería Nivel Superior",
-     "ubicacion": "Santiago - Las condes, R.Metropolitana",
-     "motivo": "exclusion"
-    }
-   ]
+   "resultados": 0,
+   "errores": [
+    "«tecnólogo médico»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecn%C3%B3logo+m%C3%A9dico",
+    "«tecnologo medico»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecnologo+medico",
+    "«tecnólogo médico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecn%C3%B3logo+m%C3%A9dico+resonancia",
+    "«tecnologo medico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecnologo+medico+resonancia",
+    "«resonancia magnética»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=resonancia+magn%C3%A9tica",
+    "«resonancia magnetica»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=resonancia+magnetica",
+    "«tecnólogo médico imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecn%C3%B3logo+m%C3%A9dico+imagenolog%C3%ADa",
+    "«tecnologo medico imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecnologo+medico+imagenologia",
+    "«tecnólogo médico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecn%C3%B3logo+m%C3%A9dico+scanner",
+    "«tecnologo medico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecnologo+medico+scanner",
+    "«tecnólogo médico radiología»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecn%C3%B3logo+m%C3%A9dico+radiolog%C3%ADa",
+    "«tecnologo medico radiologia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecnologo+medico+radiologia",
+    "«especialista de aplicaciones»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=especialista+de+aplicaciones",
+    "«coordinador imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=coordinador+imagenolog%C3%ADa",
+    "«coordinador imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=coordinador+imagenologia",
+    "«jefe imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=jefe+imagenolog%C3%ADa",
+    "«jefe imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=jefe+imagenologia"
+   ],
+   "descartados": {},
+   "muestra": []
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
@@ -101,8 +54,8 @@
    "errores": [],
    "descartados": {
     "exclusion": 15,
-    "zona": 19,
-    "perfil": 17,
+    "zona": 20,
+    "perfil": 16,
     "antiguedad": 2
    },
    "muestra": [
@@ -243,7 +196,7 @@
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 30,
+   "resultados": 29,
    "errores": [],
    "descartados": {
     "exclusion": 1
@@ -258,28 +211,70 @@
   },
   "laborum": {
    "nombre": "Laborum",
-   "resultados": 0,
-   "errores": [
-    "«tecnólogo médico»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/empleos-busqueda-tecn%C3%B3logo-m%C3%A9dico.html",
-    "«tecnologo medico»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«resonancia magnética»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«resonancia magnetica»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico radiología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico radiologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«especialista de aplicaciones»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«coordinador imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«coordinador imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«jefe imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«jefe imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES"
-   ],
-   "descartados": {},
-   "muestra": []
+   "resultados": 89,
+   "errores": [],
+   "descartados": {
+    "exclusion": 4,
+    "zona": 6,
+    "perfil": 1
+   },
+   "muestra": [
+    {
+     "titulo": "Tecnólogo Médico en Oftalmología Part Time 18 hrs. OPV Mall Alto Las Condes",
+     "ubicacion": "Las Condes, Región Metropolitana",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico",
+     "ubicacion": "Viña del Mar, Región V",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "TECNOLOGO MEDICO LABORATORIO - REEMPLAZO FERIADO LEGAL",
+     "ubicacion": "La Reina, Región Metropolitana",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico o Técnico de Rayos – Antofagasta",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo Médico – Turnos de Cobertura – Antofagasta",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo Médico con Mención en Morfofisiopatología y Citodiagnóstico – Antofagasta",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico/a Imágenes - La serena",
+     "ubicacion": "La Serena, Región IV",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico/a de Resonancia Magnética - Iquique",
+     "ubicacion": "Iquique, Región I",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo(a) Médico en Oftalmología",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Fonoaudiólogo/a y/o Tecnólogo Médico Otorrinolaringología - Concepción",
+     "ubicacion": "Concepción, Región VIII",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Especialista de Desarrollo de Aplicaciones - PwC Chile",
+     "ubicacion": "Las Condes, Región Metropolitana",
+     "motivo": "perfil"
+    }
+   ]
   },
   "bne": {
    "nombre": "Bolsa Nacional de Empleo",

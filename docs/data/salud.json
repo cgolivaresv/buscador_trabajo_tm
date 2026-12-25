@@ -11,17 +11,17 @@
  },
  "chiletrabajos": {
   "desde": "2026-10-29T19:56:48+00:00",
-  "ultimo_ok": "2026-12-24T22:58:32+00:00",
+  "ultimo_ok": "2026-12-25T00:17:30+00:00",
   "alerta": false
  },
  "trabajando": {
   "desde": "2026-10-29T19:56:48+00:00",
-  "ultimo_ok": "2026-12-24T22:58:32+00:00",
+  "ultimo_ok": "2026-12-25T00:17:30+00:00",
   "alerta": false
  },
  "indeed": {
   "desde": "2026-10-29T19:56:48+00:00",
-  "ultimo_ok": "2026-12-24T22:58:32+00:00",
+  "ultimo_ok": "2026-12-25T00:17:30+00:00",
   "alerta": false
  },
  "google": {
@@ -31,7 +31,7 @@
  },
  "laborum": {
   "desde": "2026-10-29T19:56:48+00:00",
-  "ultimo_ok": "2026-12-24T22:17:33+00:00",
+  "ultimo_ok": "2026-12-25T00:17:30+00:00",
   "alerta": false
  },
  "linkedin_correo": {
