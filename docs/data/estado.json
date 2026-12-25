@@ -1,6 +1,6 @@
 {
  "version": "1.23.1",
- "ultimo_chequeo": "2026-12-25T12:17:28+00:00",
+ "ultimo_chequeo": "2026-12-25T14:17:26+00:00",
  "nuevos": 0,
  "total": 136,
  "palabras_clave": [
@@ -28,9 +28,9 @@
    "resultados": 172,
    "errores": [],
    "descartados": {
-    "exclusion": 18,
+    "exclusion": 17,
     "zona": 20,
-    "perfil": 27
+    "perfil": 28
    },
    "muestra": [
     {
@@ -42,6 +42,11 @@
      "titulo": "Tecnólogo/a Médico/a Mejillones",
      "ubicacion": "Mejillones, Antofagasta",
      "motivo": "zona"
+    },
+    {
+     "titulo": "Ingeniero/ técnico en Equipos médicos",
+     "ubicacion": "Santiago - La Reina, R.Metropolitana",
+     "motivo": "perfil"
     },
     {
      "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
@@ -87,69 +92,44 @@
      "titulo": "Tecnólogo/a Médico/a",
      "ubicacion": "Mejillones, Antofagasta",
      "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogos(as) Médicos Volantes",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 235,
+   "resultados": 140,
    "errores": [],
    "descartados": {
-    "exclusion": 14,
-    "zona": 20,
-    "perfil": 16,
-    "antiguedad": 2
+    "exclusion": 18,
+    "perfil": 5,
+    "antiguedad": 13,
+    "zona": 16
    },
    "muestra": [
     {
-     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
+     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Técnico de Laboratorio área Recepción de…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Coquimbo",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Calama",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "TECNOLOGO MEDICO OSORNO",
-     "ubicacion": "Osorno",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "REMPLAZO PRE Y POST NATAL Tecnólogo…",
-     "ubicacion": "Santiago",
+     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
+     "ubicacion": "Valdivia",
      "motivo": "perfil"
     },
     {
-     "titulo": "Tecnólogo médico reemplazo Imagenología",
-     "ubicacion": "Puerto montt",
+     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
+     "ubicacion": "Concepción",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
+     "ubicacion": "Quillota",
      "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnologo Medico",
+     "ubicacion": "Santiago",
+     "motivo": "antiguedad"
     },
     {
      "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
@@ -157,12 +137,32 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
-     "ubicacion": "Calama",
+     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
+     "ubicacion": "Talca",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Laboratorio Osorno",
+     "ubicacion": "Osorno",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo/a Medico Mejillones",
+     "ubicacion": "Antofagasta",
      "motivo": "zona"
     },
     {
-     "titulo": "TENS de Imágenes (Reemplazo de vacaciones)",
+     "titulo": "Tecnólogo médico (REEMPLAZO)",
+     "ubicacion": "Valparaíso",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
+     "ubicacion": "Temuco",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico en Oftalmología ? Jornada Part Time 30 horas",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     }
@@ -338,7 +338,7 @@
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-25T10:17:28+00:00",
+ "rss_chiletrabajos": "2026-12-25T14:17:26+00:00",
  "grupos": {
   "otros": {
    "nombre": "Otros caminos",
