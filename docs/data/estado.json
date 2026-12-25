@@ -1,6 +1,6 @@
 {
  "version": "1.23.1",
- "ultimo_chequeo": "2026-12-25T16:17:31+00:00",
+ "ultimo_chequeo": "2026-12-25T17:15:08+00:00",
  "nuevos": 0,
  "total": 136,
  "palabras_clave": [
@@ -28,30 +28,30 @@
    "resultados": 170,
    "errores": [],
    "descartados": {
-    "exclusion": 17,
-    "zona": 20,
-    "perfil": 28
+    "perfil": 27,
+    "exclusion": 18,
+    "zona": 20
    },
    "muestra": [
-    {
-     "titulo": "Técnico en Enfermería Nivel Superior Toma de Muestras Volante",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo/a Médico/a Mejillones",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
-    },
     {
      "titulo": "Ingeniero/ técnico en Equipos médicos",
      "ubicacion": "Santiago - La Reina, R.Metropolitana",
      "motivo": "perfil"
     },
     {
+     "titulo": "Técnico en Enfermería Nivel Superior Toma de Muestras Volante",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "exclusion"
+    },
+    {
      "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
      "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico/a Mejillones",
+     "ubicacion": "Mejillones, Antofagasta",
+     "motivo": "zona"
     },
     {
      "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
@@ -61,11 +61,6 @@
     {
      "titulo": "Jefe/a Técnico de Calidad Reemplazo Licencia Médica Santiago",
      "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Ingeniero/ técnico en Equipos médicos",
-     "ubicacion": "Santiago - La Reina, R.Metropolitana",
      "motivo": "perfil"
     },
     {
@@ -79,13 +74,18 @@
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Medico Imagines, Mejillones",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
+     "titulo": "Ingeniero/ técnico en Equipos médicos",
+     "ubicacion": "Santiago - La Reina, R.Metropolitana",
+     "motivo": "perfil"
     },
     {
      "titulo": "tecnologo medico",
      "ubicacion": "Osorno, Los Lagos",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo Medico Imagines, Mejillones",
+     "ubicacion": "Mejillones, Antofagasta",
      "motivo": "zona"
     },
     {
