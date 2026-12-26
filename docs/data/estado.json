@@ -1,8 +1,8 @@
 {
  "version": "1.23.1",
- "ultimo_chequeo": "2026-12-26T00:17:27+00:00",
- "nuevos": 0,
- "total": 136,
+ "ultimo_chequeo": "2026-12-26T10:17:32+00:00",
+ "nuevos": 1,
+ "total": 137,
  "palabras_clave": [
   "tecnólogo médico",
   "tecnólogo médico resonancia",
@@ -28,11 +28,21 @@
    "resultados": 172,
    "errores": [],
    "descartados": {
-    "perfil": 27,
-    "exclusion": 18,
+    "exclusion": 19,
+    "perfil": 26,
     "zona": 20
    },
    "muestra": [
+    {
+     "titulo": "Tecnólogos Médicos Laboratorio Microbiología",
+     "ubicacion": "Santiago - San Joaquín, R.Metropolitana",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "exclusion"
+    },
     {
      "titulo": "Ingeniero/ técnico en Equipos médicos",
      "ubicacion": "Santiago - La Reina, R.Metropolitana",
@@ -74,82 +84,52 @@
      "motivo": "exclusion"
     },
     {
-     "titulo": "Ingeniero/ técnico en Equipos médicos",
-     "ubicacion": "Santiago - La Reina, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
      "titulo": "tecnologo medico",
      "ubicacion": "Osorno, Los Lagos",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo Medico Imagines, Mejillones",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo/a Médico/a",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
+     "titulo": "Ingeniero/ técnico en Equipos médicos",
+     "ubicacion": "Santiago - La Reina, R.Metropolitana",
+     "motivo": "perfil"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 233,
+   "resultados": 140,
    "errores": [],
    "descartados": {
-    "exclusion": 14,
-    "zona": 19,
-    "perfil": 16,
-    "antiguedad": 2
+    "exclusion": 18,
+    "perfil": 5,
+    "antiguedad": 13,
+    "zona": 16
    },
    "muestra": [
     {
-     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
+     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Técnico de Laboratorio área Recepción de…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico-Asesor Oftalmología Vitacura",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Medico Mencion Otorrino para Venta…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Coquimbo",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Calama",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "TECNOLOGO MEDICO OSORNO",
-     "ubicacion": "Osorno",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "REMPLAZO PRE Y POST NATAL Tecnólogo…",
-     "ubicacion": "Santiago",
+     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
+     "ubicacion": "Valdivia",
      "motivo": "perfil"
     },
     {
-     "titulo": "Tecnólogo médico reemplazo Imagenología",
-     "ubicacion": "Puerto montt",
+     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
+     "ubicacion": "Concepción",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
+     "ubicacion": "Quillota",
      "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnologo Medico",
+     "ubicacion": "Santiago",
+     "motivo": "antiguedad"
     },
     {
      "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
@@ -157,12 +137,32 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
-     "ubicacion": "Calama",
+     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
+     "ubicacion": "Talca",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Laboratorio Osorno",
+     "ubicacion": "Osorno",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo/a Medico Mejillones",
+     "ubicacion": "Antofagasta",
      "motivo": "zona"
     },
     {
-     "titulo": "TENS de Imágenes (Reemplazo de vacaciones)",
+     "titulo": "Tecnólogo médico (REEMPLAZO)",
+     "ubicacion": "Valparaíso",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
+     "ubicacion": "Temuco",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico en Oftalmología ? Jornada Part Time 30 horas",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     }
@@ -170,11 +170,11 @@
   },
   "trabajando": {
    "nombre": "Trabajando.cl",
-   "resultados": 151,
+   "resultados": 149,
    "errores": [],
    "descartados": {
     "exclusion": 19,
-    "perfil": 17,
+    "perfil": 16,
     "zona": 14,
     "antiguedad": 1
    },
@@ -205,6 +205,11 @@
      "motivo": "perfil"
     },
     {
+     "titulo": "Enfermero/a Pool Volante - RedSalud Santiago",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
      "titulo": "TENS Pool Volante - Clínica RedSalud Santiago",
      "ubicacion": "Estación Central, Metropolitana de Santiago",
      "motivo": "exclusion"
@@ -213,11 +218,6 @@
      "titulo": "Tens Pool Volante (Vacaciones) - RedSalud Providencia",
      "ubicacion": "Providencia, Metropolitana de Santiago",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Enfermero/a Pool Volante - RedSalud Santiago",
-     "ubicacion": "Estación Central, Metropolitana de Santiago",
-     "motivo": "perfil"
     },
     {
      "titulo": "Enfermero/a Hospitalización Transitoria - RedSalud Vitacura",
@@ -243,15 +243,15 @@
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 5,
+   "resultados": 3,
    "errores": [],
    "descartados": {
     "exclusion": 1
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico Oftalmología - RedSalud Vitacura",
-     "ubicacion": "Vitacura, RM, Chile",
+     "titulo": "Tecnologo Medico Laboratorio",
+     "ubicacion": "Chicureo Abajo, RM, Chile",
      "motivo": "exclusion"
     }
    ]
@@ -329,50 +329,58 @@
    "errores": [],
    "descartados": {},
    "muestra": []
+  },
+  "indeed_es": {
+   "nombre": "Indeed España",
+   "resultados": 9,
+   "errores": [],
+   "descartados": {},
+   "muestra": [],
+   "solo_extra": true
   }
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 0,
+  "leidas": 1,
   "sin_permiso": 0,
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-25T22:17:40+00:00",
+ "rss_chiletrabajos": "2026-12-26T10:17:32+00:00",
  "grupos": {
   "otros": {
    "nombre": "Otros caminos",
-   "ultimo": "2026-12-25T22:17:40+00:00",
-   "resultados": 52,
+   "ultimo": "2026-12-26T10:17:32+00:00",
+   "resultados": 51,
    "aceptados": 3,
    "errores": []
   },
   "remota": {
    "nombre": "Operación remota",
-   "ultimo": "2026-12-25T22:17:40+00:00",
-   "resultados": 56,
+   "ultimo": "2026-12-26T10:17:32+00:00",
+   "resultados": 55,
    "aceptados": 0,
    "errores": []
   },
   "turnos": {
    "nombre": "Turnos extra",
-   "ultimo": "2026-12-25T22:17:40+00:00",
-   "resultados": 130,
+   "ultimo": "2026-12-26T10:17:32+00:00",
+   "resultados": 129,
    "aceptados": 1,
    "errores": []
   },
   "extranjero": {
    "nombre": "Extranjero",
-   "ultimo": "2026-12-25T22:17:40+00:00",
+   "ultimo": "2026-12-26T10:17:32+00:00",
    "resultados": 9,
    "aceptados": 1,
    "errores": []
   },
   "industria": {
    "nombre": "Industria",
-   "ultimo": "2026-12-25T22:17:40+00:00",
-   "resultados": 45,
-   "aceptados": 1,
+   "ultimo": "2026-12-26T10:17:32+00:00",
+   "resultados": 47,
+   "aceptados": 2,
    "errores": []
   }
  },
