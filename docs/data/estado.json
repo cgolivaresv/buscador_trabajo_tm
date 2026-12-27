@@ -1,6 +1,6 @@
 {
- "version": "1.23.2",
- "ultimo_chequeo": "2026-12-27T01:39:20+00:00",
+ "version": "1.24.0",
+ "ultimo_chequeo": "2026-12-27T02:04:34+00:00",
  "nuevos": 0,
  "total": 137,
  "palabras_clave": [
@@ -250,70 +250,28 @@
   },
   "laborum": {
    "nombre": "Laborum",
-   "resultados": 89,
-   "errores": [],
-   "descartados": {
-    "exclusion": 4,
-    "zona": 6,
-    "perfil": 1
-   },
-   "muestra": [
-    {
-     "titulo": "Tecnólogo Médico en Oftalmología Part Time 18 hrs. OPV Mall Alto Las Condes",
-     "ubicacion": "Las Condes, Región Metropolitana",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico",
-     "ubicacion": "Viña del Mar, Región V",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "TECNOLOGO MEDICO LABORATORIO - REEMPLAZO FERIADO LEGAL",
-     "ubicacion": "La Reina, Región Metropolitana",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico o Técnico de Rayos – Antofagasta",
-     "ubicacion": "Provincia de Antofagasta, Región II",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico – Turnos de Cobertura – Antofagasta",
-     "ubicacion": "Provincia de Antofagasta, Región II",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico con Mención en Morfofisiopatología y Citodiagnóstico – Antofagasta",
-     "ubicacion": "Provincia de Antofagasta, Región II",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo/a Médico/a Imágenes - La serena",
-     "ubicacion": "La Serena, Región IV",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo/a Médico/a de Resonancia Magnética - Iquique",
-     "ubicacion": "Iquique, Región I",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo(a) Médico en Oftalmología",
-     "ubicacion": "Provincia de Antofagasta, Región II",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Fonoaudiólogo/a y/o Tecnólogo Médico Otorrinolaringología - Concepción",
-     "ubicacion": "Concepción, Región VIII",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Especialista de Desarrollo de Aplicaciones - PwC Chile",
-     "ubicacion": "Las Condes, Región Metropolitana",
-     "motivo": "perfil"
-    }
-   ]
+   "resultados": 0,
+   "errores": [
+    "«tecnólogo médico»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/empleos-busqueda-tecn%C3%B3logo-m%C3%A9dico.html",
+    "«tecnologo medico»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "«tecnólogo médico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "«tecnologo medico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "«resonancia magnética»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "«resonancia magnetica»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "«tecnólogo médico imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "«tecnologo medico imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "«tecnólogo médico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "«tecnologo medico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "«tecnólogo médico radiología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "«tecnologo medico radiologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "«especialista de aplicaciones»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "«coordinador imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "«coordinador imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "«jefe imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
+    "«jefe imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES"
+   ],
+   "descartados": {},
+   "muestra": []
   },
   "bne": {
    "nombre": "Bolsa Nacional de Empleo",
@@ -367,6 +325,284 @@
    "aceptados": 2,
    "errores": []
   }
+ },
+ "configuracion": {
+  "palabras_clave": [
+   "tecnólogo médico",
+   "tecnólogo médico resonancia",
+   "resonancia magnética",
+   "tecnólogo médico imagenología",
+   "tecnólogo médico scanner",
+   "tecnólogo médico radiología",
+   "especialista de aplicaciones",
+   "coordinador imagenología",
+   "jefe imagenología"
+  ],
+  "sin_tildes_en": [
+   "bne",
+   "computrabajo",
+   "chiletrabajos",
+   "trabajando",
+   "laborum"
+  ],
+  "sitios": {
+   "linkedin": false,
+   "computrabajo": true,
+   "chiletrabajos": true,
+   "trabajando": true,
+   "indeed": true,
+   "laborum": true,
+   "linkedin_correo": true,
+   "bne": true,
+   "google": false
+  },
+  "perfil": {
+   "prioritario": [
+    "resonancia*",
+    "resonador*",
+    "cardioresonancia",
+    "RMN",
+    "MRI",
+    "MR",
+    "Siemens Healthineers",
+    "GE HealthCare",
+    "MRI technologist",
+    "MR technologist",
+    "MRI radiographer"
+   ],
+   "prioritario_en_descripcion": [
+    "resonancia*",
+    "resonador*",
+    "cardioresonancia",
+    "RMN",
+    "MRI"
+   ],
+   "afin": [
+    "imagenolog*",
+    "imagen",
+    "imagenes",
+    "scanner",
+    "escáner",
+    "tomograf*",
+    "TC",
+    "TAC",
+    "radiolog*",
+    "rayos",
+    "radiograf*",
+    "mamograf*",
+    "ecograf*",
+    "densitometr*",
+    "física médica",
+    "especialista clínico",
+    "tecnólogo médico",
+    "tecnologo medico",
+    "TM",
+    "radiographer",
+    "radiologic technologist",
+    "CT technologist",
+    "imaging",
+    "application specialist",
+    "clinical specialist"
+   ],
+   "empresas_del_rubro": [
+    "Siemens*",
+    "GE HealthCare",
+    "Philips",
+    "Canon Medical",
+    "United Imaging",
+    "Fujifilm",
+    "Agfa"
+   ],
+   "cargos_en_esas_empresas": [
+    "aplicacion*",
+    "application*",
+    "clinic*",
+    "especialista",
+    "specialist",
+    "tecnolog*",
+    "technolog*",
+    "educacion*",
+    "education*"
+   ]
+  },
+  "solo_afines": true,
+  "excluir": [
+   "TENS",
+   "técnico en enfermería",
+   "auxiliar",
+   "laboratorio",
+   "banco de sangre",
+   "oftalmolog*",
+   "otorrino*",
+   "técnico en imagen*",
+   "administrativ*",
+   "técnico radiólogo",
+   "ginecolog*"
+  ],
+  "zona_nombre": "Santiago a Valdivia",
+  "ubicaciones": [
+   "metropolitan*",
+   "santiago",
+   "RM",
+   "higgins",
+   "libertador*",
+   "rancagua",
+   "san fernando",
+   "maule",
+   "talca",
+   "curico",
+   "linares",
+   "cauquenes",
+   "constitucion",
+   "nuble",
+   "chillan",
+   "biobio",
+   "bio bio",
+   "concepcion",
+   "talcahuano",
+   "los angeles",
+   "coronel",
+   "araucania",
+   "temuco",
+   "angol",
+   "villarrica",
+   "los rios",
+   "valdivia"
+  ],
+  "ubicaciones_excluir": [
+   "arica",
+   "parinacota",
+   "tarapaca",
+   "iquique",
+   "antofagasta",
+   "calama",
+   "atacama",
+   "copiapo",
+   "coquimbo",
+   "la serena",
+   "ovalle",
+   "valparaiso",
+   "vina del mar",
+   "quilpue",
+   "quillota",
+   "los andes",
+   "san antonio",
+   "los lagos",
+   "puerto montt",
+   "osorno",
+   "chiloe",
+   "castro",
+   "aysen",
+   "aisen",
+   "coyhaique",
+   "magallanes",
+   "punta arenas",
+   "taltal",
+   "mejillones",
+   "tocopilla",
+   "vallenar",
+   "illapel"
+  ],
+  "antiguedad_maxima_horas": 48,
+  "dias_retencion": 60,
+  "leer_descripcion": true,
+  "rss_chiletrabajos_cada_horas": 4,
+  "vigilar": 0,
+  "busquedas_extra": [
+   {
+    "nombre": "Otros caminos",
+    "palabras": [
+     "docente tecnología médica",
+     "docente imagenología",
+     "investigación clínica imagenología",
+     "coordinador de investigación clínica",
+     "instructor resonancia magnética",
+     "relator imagenología",
+     "consultor imagenología",
+     "pasantía resonancia magnética"
+    ],
+    "zona": true,
+    "sitios": [
+     "computrabajo",
+     "chiletrabajos",
+     "trabajando",
+     "laborum",
+     "bne"
+    ],
+    "cada_horas": 6
+   },
+   {
+    "nombre": "Operación remota",
+    "palabras": [
+     "resonancia remota",
+     "tecnólogo médico remoto",
+     "teletrabajo tecnólogo médico",
+     "remote MRI technologist",
+     "remote scanning"
+    ],
+    "zona": false,
+    "sitios": [
+     "computrabajo",
+     "chiletrabajos",
+     "trabajando",
+     "laborum",
+     "indeed"
+    ],
+    "cada_horas": 12
+   },
+   {
+    "nombre": "Turnos extra",
+    "palabras": [
+     "reemplazo tecnólogo médico",
+     "turno tecnólogo médico",
+     "tecnólogo médico part time",
+     "tecnólogo médico fin de semana"
+    ],
+    "zona": "lista",
+    "sitios": [
+     "computrabajo",
+     "chiletrabajos",
+     "trabajando",
+     "laborum",
+     "bne"
+    ],
+    "cada_horas": 6
+   },
+   {
+    "nombre": "Extranjero",
+    "palabras": [
+     "técnico resonancia magnética",
+     "técnico superior imagen para el diagnóstico",
+     "TSID resonancia",
+     "MRI radiographer"
+    ],
+    "zona": false,
+    "sitios": [
+     "indeed_es"
+    ],
+    "cada_horas": 12
+   },
+   {
+    "nombre": "Industria",
+    "palabras": [
+     "application specialist",
+     "clinical specialist imaging",
+     "especialista clínico imágenes",
+     "especialista de producto imagenología",
+     "product specialist radiology",
+     "medios de contraste"
+    ],
+    "zona": true,
+    "sitios": [
+     "computrabajo",
+     "chiletrabajos",
+     "trabajando",
+     "laborum",
+     "indeed"
+    ],
+    "cada_horas": 6
+   }
+  ]
  },
  "busquedas_extra": [
   {
