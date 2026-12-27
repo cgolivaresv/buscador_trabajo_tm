@@ -1122,7 +1122,7 @@
      "titulo": "Guardar desde cualquier página",
      "detalle": "Un botón en el navegador para agregar a tu lista un aviso de cualquier sitio, aunque el buscador no lo haya encontrado",
      "grupo": "Lo que hacen otras herramientas",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1131,7 +1131,7 @@
      "titulo": "Búsquedas guardadas",
      "detalle": "Guardar un filtro (ej.: «Concepción + scanner») con su contador de nuevos",
      "grupo": "Lo que hacen otras herramientas",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1140,7 +1140,7 @@
      "titulo": "Cuántos postularon",
      "detalle": "Mostrar el número de postulantes cuando el sitio lo publica",
      "grupo": "Lo que hacen otras herramientas",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1149,7 +1149,7 @@
      "titulo": "Seguir empresas",
      "detalle": "Marcar empresas como favoritas y que sus avisos salgan destacados arriba",
      "grupo": "Lo que hacen otras herramientas",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1158,7 +1158,7 @@
      "titulo": "Refresca tus perfiles",
      "detalle": "Recordatorio quincenal de actualizar tu CV en cada portal, con enlaces directos (varios ordenan por actualización)",
      "grupo": "Lo que hacen otras herramientas",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1167,7 +1167,7 @@
      "titulo": "Ficha resumida",
      "detalle": "Arriba de la descripción, 3 líneas con lo clave: renta, jornada, requisitos y cierre",
      "grupo": "Lo que hacen otras herramientas",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1176,7 +1176,7 @@
      "titulo": "Tu CV en una página",
      "detalle": "Una página web de tu CV, con enlace para mandar en vez de un PDF",
      "grupo": "Que te encuentren a ti",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1185,7 +1185,7 @@
      "titulo": "Reclutadores de salud",
      "detalle": "Lista de consultoras y headhunters del área salud en Chile para enviarles tu CV",
      "grupo": "Que te encuentren a ti",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1194,7 +1194,7 @@
      "titulo": "Visitas a tu CV",
      "detalle": "Saber cuántas veces se abrió tu CV web, sin rastrear a nadie",
      "grupo": "Que te encuentren a ti",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1203,7 +1203,7 @@
      "titulo": "Me ofrezco para reemplazos",
      "detalle": "Un texto y enlace listos para ofrecerte como TM de resonancia disponible para reemplazos",
      "grupo": "Que te encuentren a ti",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1212,7 +1212,7 @@
      "titulo": "QR a tu CV",
      "detalle": "Código QR a tu CV para congresos y jornadas",
      "grupo": "Que te encuentren a ti",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1221,7 +1221,7 @@
      "titulo": "Señal de crecimiento",
      "detalle": "Avisar cuando un centro del directorio publica cualquier cargo nuevo: suele anticipar contrataciones",
      "grupo": "Que te encuentren a ti",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1230,7 +1230,7 @@
      "titulo": "Tu ventaja",
      "detalle": "Destacar los avisos que piden lo que te distingue: cardio RM, pediatría, Siemens, GE y Philips",
      "grupo": "Como lo haría un reclutador de salud",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1239,7 +1239,7 @@
      "titulo": "Alerta de rotación",
      "detalle": "Marcar los cargos que una empresa republica 3 o más veces: señal de alta rotación",
      "grupo": "Como lo haría un reclutador de salud",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1248,7 +1248,7 @@
      "titulo": "Preguntas que hacer tú",
      "detalle": "Lista de preguntas para la entrevista: turnos, equipos, protocolos, dotación",
      "grupo": "Como lo haría un reclutador de salud",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1257,7 +1257,7 @@
      "titulo": "Qué negociar",
      "detalle": "Lista para negociar: renta, turnos, bonos, capacitación, horas de docencia",
      "grupo": "Como lo haría un reclutador de salud",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1266,7 +1266,7 @@
      "titulo": "Contra tu trabajo actual",
      "detalle": "Comparar un aviso con tu situación actual (renta, turnos, traslado)",
      "grupo": "Como lo haría un reclutador de salud",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1275,7 +1275,7 @@
      "titulo": "Tus referencias",
      "detalle": "Lista de colegas que pueden darte referencias y a quién avisaste",
      "grupo": "Como lo haría un reclutador de salud",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1284,7 +1284,7 @@
      "titulo": "Token por vencer",
      "detalle": "Avisar antes de que venza el token de sincronización",
      "grupo": "Seguridad y privacidad",
-     "estado": "propuesta",
+     "estado": "elegida",
      "version": null,
      "puntaje": null
     },
@@ -1293,7 +1293,7 @@
      "titulo": "Página fuera de Google",
      "detalle": "Pedir a los buscadores que no indexen tu página de avisos",
      "grupo": "Seguridad y privacidad",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1302,7 +1302,7 @@
      "titulo": "Revisión de datos públicos",
      "detalle": "Revisar qué datos personales quedan en el repositorio público y sacar los sobrantes",
      "grupo": "Seguridad y privacidad",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1311,7 +1311,7 @@
      "titulo": "Dependencias al día",
      "detalle": "Revisión automática de las librerías del buscador (Dependabot)",
      "grupo": "Seguridad y privacidad",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1320,7 +1320,7 @@
      "titulo": "Robots vigilados",
      "detalle": "Avisar si un sitio cambia su robots.txt y deja de permitir la lectura",
      "grupo": "Seguridad y privacidad",
-     "estado": "propuesta",
+     "estado": "elegida",
      "version": null,
      "puntaje": null
     },
@@ -1329,7 +1329,7 @@
      "titulo": "Ritmo por sitio",
      "detalle": "Fijar en la configuración cuántos pedidos por minuto se hacen a cada sitio",
      "grupo": "Seguridad y privacidad",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1338,7 +1338,7 @@
      "titulo": "Historial de tu búsqueda",
      "detalle": "Cuántos avisos, postulaciones y entrevistas tuviste cada mes",
      "grupo": "Tu carrera a largo plazo",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1347,7 +1347,7 @@
      "titulo": "Bitácora de logros",
      "detalle": "Anotar logros y proyectos (como tus webs o la consultoría) para actualizar el CV",
      "grupo": "Tu carrera a largo plazo",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1356,7 +1356,7 @@
      "titulo": "CV por camino",
      "detalle": "Plantillas de CV para clínica, industria y docencia, con lo que pide cada camino",
      "grupo": "Tu carrera a largo plazo",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1365,7 +1365,7 @@
      "titulo": "Plantilla para un colega",
      "detalle": "Dejar el buscador listo para que otro tecnólogo lo copie con su configuración",
      "grupo": "Tu carrera a largo plazo",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1374,7 +1374,7 @@
      "titulo": "Ferias de empleo en salud",
      "detalle": "Calendario de ferias laborales de universidades y municipios de tu zona",
      "grupo": "Tu carrera a largo plazo",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1383,7 +1383,7 @@
      "titulo": "Equipos que más aparecen",
      "detalle": "Qué marcas y modelos de resonador piden más los avisos, para saber qué conviene dominar",
      "grupo": "Tu carrera a largo plazo",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     }
