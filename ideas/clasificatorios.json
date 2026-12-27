@@ -1,0 +1,1116 @@
+{
+ "app": "buscador_trabajo_tm",
+ "meta": null,
+ "angulos": [
+  "fuentes nuevas, filtros, postulación, notificaciones y análisis (tanda 1)",
+  "cobertura, calidad de datos, interfaz, perfil y técnico (tanda 2)",
+  "oportunidades antes del aviso, ampliar el perfil, decidir mejor, rutina y robustez (tanda 3)",
+  "datos sin aprovechar, lo que molesta hoy, automatizar, el teléfono y qué quitar (tanda 4)"
+ ],
+ "tandas": [
+  {
+   "n": 1,
+   "fecha": "2026-12-22",
+   "ideas": [
+    {
+     "num": 1,
+     "titulo": "Trabaja con nosotros de clínicas",
+     "detalle": "Llenar la vigilancia con las páginas de empleo de clínicas y centros de imágenes de tu zona",
+     "grupo": "Encontrar más avisos",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 2,
+     "titulo": "Fabricantes de equipos",
+     "detalle": "Revisar las ofertas de Siemens Healthineers, GE HealthCare, Philips, Canon y United Imaging en Chile",
+     "grupo": "Encontrar más avisos",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 3,
+     "titulo": "Concursos de Servicios de Salud",
+     "detalle": "Vigilar las páginas de concursos de hospitales y Servicios de Salud de Santiago a Valdivia",
+     "grupo": "Encontrar más avisos",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 4,
+     "titulo": "Más alertas por correo",
+     "detalle": "Importar también las alertas de Computrabajo, Indeed o Laborum que lleguen a Gmail",
+     "grupo": "Encontrar más avisos",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 5,
+     "titulo": "Docencia universitaria",
+     "detalle": "Buscar cargos docentes de imagenología en carreras de Tecnología Médica",
+     "grupo": "Encontrar más avisos",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 6,
+     "titulo": "Operación remota de RM",
+     "detalle": "Buscar avisos de tecnólogo remoto u operación a distancia de resonadores",
+     "grupo": "Encontrar más avisos",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 7,
+     "titulo": "Calce con tu CV",
+     "detalle": "Puntaje 0-100 por aviso según la descripción",
+     "grupo": "Filtrar y ordenar mejor",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 8,
+     "titulo": "Renta mínima",
+     "detalle": "Atenuar u ocultar avisos con renta bajo un piso",
+     "grupo": "Filtrar y ordenar mejor",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 9,
+     "titulo": "Distancia desde Talca",
+     "detalle": "Kilómetros y tiempo a cada ciudad, y orden por cercanía",
+     "grupo": "Filtrar y ordenar mejor",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 10,
+     "titulo": "Filtro de jornada",
+     "detalle": "Resaltar u ocultar part time, reemplazos, turnos",
+     "grupo": "Filtrar y ordenar mejor",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 11,
+     "titulo": "Aviso republicado",
+     "detalle": "Detectar cuando una empresa vuelve a publicar el mismo aviso",
+     "grupo": "Filtrar y ordenar mejor",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 12,
+     "titulo": "Consultora o empleador directo",
+     "detalle": "Etiquetar avisos de consultoras o reclutadoras",
+     "grupo": "Filtrar y ordenar mejor",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 13,
+     "titulo": "Borrador de carta",
+     "detalle": "Carta de presentación con los datos del aviso y el CV",
+     "grupo": "Postular y seguimiento",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 14,
+     "titulo": "Checklist de requisitos",
+     "detalle": "Extraer requisitos y marcar cuáles cumple",
+     "grupo": "Postular y seguimiento",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 15,
+     "titulo": "Agregar al calendario",
+     "detalle": "Guardar cierre o entrevista en el calendario (.ics)",
+     "grupo": "Postular y seguimiento",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 16,
+     "titulo": "Contactos por empresa",
+     "detalle": "Anotar contactos o correo de RR.HH. por empresa",
+     "grupo": "Postular y seguimiento",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 17,
+     "titulo": "Exportar postulaciones",
+     "detalle": "Descargar postulaciones en Excel o CSV",
+     "grupo": "Postular y seguimiento",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 18,
+     "titulo": "Ficha de empresa",
+     "detalle": "Enlaces a sitio, mapa, LinkedIn y notas para entrevistas",
+     "grupo": "Postular y seguimiento",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 19,
+     "titulo": "Push al teléfono",
+     "detalle": "Notificación instantánea (ntfy) solo para prioritarios",
+     "grupo": "Avisos y notificaciones",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 20,
+     "titulo": "Resumen diario",
+     "detalle": "Un correo diario en vez de un issue por chequeo",
+     "grupo": "Avisos y notificaciones",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 21,
+     "titulo": "Cierre próximo",
+     "detalle": "Avisar cuando un aviso de interés cierra en menos de 48 h",
+     "grupo": "Avisos y notificaciones",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 22,
+     "titulo": "Qué cambió desde tu visita",
+     "detalle": "Resumen de nuevos, cerrados y cambios desde la última visita",
+     "grupo": "Avisos y notificaciones",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 23,
+     "titulo": "Reaparición",
+     "detalle": "Avisar si un aviso cerrado o descartado se vuelve a publicar",
+     "grupo": "Avisos y notificaciones",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 24,
+     "titulo": "Contador en la pestaña",
+     "detalle": "Número de nuevos en el título e instalar como app",
+     "grupo": "Avisos y notificaciones",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 25,
+     "titulo": "Panel de mercado",
+     "detalle": "Avisos por mes, región y tipo de cargo",
+     "grupo": "Mantención y análisis",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 26,
+     "titulo": "Rentas observadas",
+     "detalle": "Rango de rentas publicadas por región",
+     "grupo": "Mantención y análisis",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 27,
+     "titulo": "Ranking de palabras clave",
+     "detalle": "Qué palabra clave trae avisos útiles y cuál ruido",
+     "grupo": "Mantención y análisis",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 28,
+     "titulo": "Monitor del reloj",
+     "detalle": "Issue si pasan más de 4 horas sin chequeos",
+     "grupo": "Mantención y análisis",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 29,
+     "titulo": "Pausar búsqueda",
+     "detalle": "Botón para pausar los chequeos unos días",
+     "grupo": "Mantención y análisis",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 30,
+     "titulo": "Comparar avisos",
+     "detalle": "Dos o tres avisos lado a lado",
+     "grupo": "Mantención y análisis",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "fecha": "2026-12-22",
+   "ideas": [
+    {
+     "num": 31,
+     "titulo": "Licitaciones de imagenología",
+     "detalle": "Licitaciones de Mercado Público de resonancia o imagenología",
+     "grupo": "Más fuentes y cobertura",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 32,
+     "titulo": "Canales públicos de Telegram",
+     "detalle": "Canales públicos de empleo en salud",
+     "grupo": "Más fuentes y cobertura",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 33,
+     "titulo": "Radar de resonadores nuevos",
+     "detalle": "Centros que instalan un resonador, según la prensa",
+     "grupo": "Más fuentes y cobertura",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 34,
+     "titulo": "Turnos extra en tu zona",
+     "detalle": "Reemplazos y turnos sueltos de resonancia cerca",
+     "grupo": "Más fuentes y cobertura",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 35,
+     "titulo": "Prioritarios fuera de zona",
+     "detalle": "Avisos de resonancia fuera de Santiago-Valdivia, aparte",
+     "grupo": "Más fuentes y cobertura",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 36,
+     "titulo": "Resonancia en el extranjero",
+     "detalle": "Ofertas en España u otros países, en pestaña propia",
+     "grupo": "Más fuentes y cobertura",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 37,
+     "titulo": "Avisos sospechosos",
+     "detalle": "Señales de estafa",
+     "grupo": "Calidad de los datos",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 38,
+     "titulo": "Nombres de empresa unificados",
+     "detalle": "Reconocer variantes del nombre de una empresa",
+     "grupo": "Calidad de los datos",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 39,
+     "titulo": "Ubicación completa",
+     "detalle": "Completar la región cuando solo dice la comuna",
+     "grupo": "Calidad de los datos",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 40,
+     "titulo": "Categorías de cargo",
+     "detalle": "Agrupar títulos por tipo de cargo",
+     "grupo": "Calidad de los datos",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 41,
+     "titulo": "Enlaces rotos",
+     "detalle": "Marcar avisos cuyo enlace ya no abre",
+     "grupo": "Calidad de los datos",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 42,
+     "titulo": "Archivo permanente",
+     "detalle": "Guardar la ficha de los avisos postulados",
+     "grupo": "Calidad de los datos",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 43,
+     "titulo": "Tablero de postulaciones",
+     "detalle": "Columnas Postulé, Entrevista, Oferta",
+     "grupo": "Interfaz",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 44,
+     "titulo": "Atajos para marcar",
+     "detalle": "Teclas para marcar sin mouse",
+     "grupo": "Interfaz",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 45,
+     "titulo": "Resaltar palabras",
+     "detalle": "Destacar resonancia, equipos, turnos y renta en la descripción",
+     "grupo": "Interfaz",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 46,
+     "titulo": "Modo lectura en celular",
+     "detalle": "Tarjeta a pantalla completa y deslizar al siguiente",
+     "grupo": "Interfaz",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 47,
+     "titulo": "Mapa de avisos",
+     "detalle": "Mapa de Chile con avisos por ciudad",
+     "grupo": "Interfaz",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 48,
+     "titulo": "Tema claro opcional",
+     "detalle": "Alternativa clara a la consola oscura",
+     "grupo": "Interfaz",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 49,
+     "titulo": "Versiones de CV",
+     "detalle": "Qué versión del CV se envió a cada aviso",
+     "grupo": "Tu perfil y postulación",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 50,
+     "titulo": "Editar perfil desde la página",
+     "detalle": "Cambiar palabras, exclusiones y zona desde la página",
+     "grupo": "Tu perfil y postulación",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 51,
+     "titulo": "Respuestas tipo",
+     "detalle": "Textos guardados para preguntas frecuentes",
+     "grupo": "Tu perfil y postulación",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 52,
+     "titulo": "Registro de entrevistas",
+     "detalle": "Fecha, con quién, preguntas e impresión",
+     "grupo": "Tu perfil y postulación",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 53,
+     "titulo": "Documentos al día",
+     "detalle": "Documentos para postular con vencimientos",
+     "grupo": "Tu perfil y postulación",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 54,
+     "titulo": "Resultado y motivo",
+     "detalle": "Registrar rechazos y tasa de respuesta",
+     "grupo": "Tu perfil y postulación",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 55,
+     "titulo": "Funciona sin conexión",
+     "detalle": "Ver avisos y notas sin internet",
+     "grupo": "Técnico y mantención",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 56,
+     "titulo": "Respaldo exportable",
+     "detalle": "Descargar y cargar marcas y notas",
+     "grupo": "Técnico y mantención",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 57,
+     "titulo": "Panel de salud visual",
+     "detalle": "Estado de cada fuente en 7 días",
+     "grupo": "Técnico y mantención",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 58,
+     "titulo": "Novedades en la página",
+     "detalle": "Ver el CHANGELOG al tocar la versión",
+     "grupo": "Técnico y mantención",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 59,
+     "titulo": "Marcas privadas",
+     "detalle": "Cifrar o mover las notas fuera del repositorio público",
+     "grupo": "Técnico y mantención",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 60,
+     "titulo": "Limpieza de issues",
+     "detalle": "Cerrar solos los issues viejos",
+     "grupo": "Técnico y mantención",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "fecha": "2026-12-22",
+   "ideas": [
+    {
+     "num": 61,
+     "titulo": "Hospitales en construcción",
+     "detalle": "Hospitales nuevos con fecha de apertura",
+     "grupo": "Oportunidades antes del aviso",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 62,
+     "titulo": "Congresos y jornadas",
+     "detalle": "Calendario de congresos de imagenología",
+     "grupo": "Oportunidades antes del aviso",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 63,
+     "titulo": "Directorio de centros con RM",
+     "detalle": "Lista de centros con resonancia, web y contacto",
+     "grupo": "Oportunidades antes del aviso",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 64,
+     "titulo": "Postulación espontánea",
+     "detalle": "Registro de CV enviados por iniciativa propia",
+     "grupo": "Oportunidades antes del aviso",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 65,
+     "titulo": "Distribuidores y servicio técnico",
+     "detalle": "Empresas que representan o mantienen equipos",
+     "grupo": "Oportunidades antes del aviso",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 66,
+     "titulo": "Software de imágenes",
+     "detalle": "RIS/PACS, telerradiología o IA en imágenes",
+     "grupo": "Oportunidades antes del aviso",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 67,
+     "titulo": "Seguridad en RM",
+     "detalle": "Cargos de seguridad en resonancia",
+     "grupo": "Ampliar tu perfil",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 68,
+     "titulo": "Investigación clínica",
+     "detalle": "Coordinación de estudios con RM",
+     "grupo": "Ampliar tu perfil",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 69,
+     "titulo": "Medios de contraste",
+     "detalle": "Especialista de producto en contraste e inyectores",
+     "grupo": "Ampliar tu perfil",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 70,
+     "titulo": "Instructor de cursos",
+     "detalle": "Docente de cursos de RM",
+     "grupo": "Ampliar tu perfil",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 71,
+     "titulo": "Consultoría en RM",
+     "detalle": "Asesorías para optimizar servicios de resonancia",
+     "grupo": "Ampliar tu perfil",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 72,
+     "titulo": "Fellowships y pasantías",
+     "detalle": "Pasantías en RM en Chile o afuera",
+     "grupo": "Ampliar tu perfil",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 73,
+     "titulo": "Sueldo líquido",
+     "detalle": "Líquido desde el bruto o retención a honorarios",
+     "grupo": "Decidir mejor",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 74,
+     "titulo": "Costo de vivir allí",
+     "detalle": "Arriendo promedio comparado con Talca",
+     "grupo": "Decidir mejor",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 75,
+     "titulo": "Reputación del empleador",
+     "detalle": "Enlace a opiniones de trabajadores",
+     "grupo": "Decidir mejor",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 76,
+     "titulo": "Equipo del centro",
+     "detalle": "Qué resonador tiene el centro",
+     "grupo": "Decidir mejor",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    },
+    {
+     "num": 77,
+     "titulo": "Tu calificación y finalistas",
+     "detalle": "Estrellas y lista corta de finalistas",
+     "grupo": "Decidir mejor",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 78,
+     "titulo": "Pros y contras",
+     "detalle": "Dos columnas por aviso",
+     "grupo": "Decidir mejor",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 79,
+     "titulo": "Meta semanal",
+     "detalle": "Postulaciones por semana con contador",
+     "grupo": "Rutina",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 80,
+     "titulo": "Revisión del domingo",
+     "detalle": "Resumen semanal",
+     "grupo": "Rutina",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 81,
+     "titulo": "Pendientes de hoy",
+     "detalle": "Lo que toca hacer hoy",
+     "grupo": "Rutina",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 82,
+     "titulo": "Modo discreto",
+     "detalle": "Ocultar la página con una tecla",
+     "grupo": "Rutina",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 83,
+     "titulo": "Tu empleador actual",
+     "detalle": "Ocultar o etiquetar avisos del Hospital Regional de Talca",
+     "grupo": "Rutina",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 84,
+     "titulo": "Notas de voz",
+     "detalle": "Dictar notas desde el celular",
+     "grupo": "Rutina",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 85,
+     "titulo": "Reintentos con espera",
+     "detalle": "Reintentar un sitio que falla en el mismo chequeo",
+     "grupo": "Robustez",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 86,
+     "titulo": "Pruebas con páginas guardadas",
+     "detalle": "Detectar cambios de diseño de cada sitio",
+     "grupo": "Robustez",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 87,
+     "titulo": "Caché de descripciones",
+     "detalle": "No volver a descargar fichas ya leídas",
+     "grupo": "Robustez",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 88,
+     "titulo": "Repositorio liviano",
+     "detalle": "Compactar los commits de datos",
+     "grupo": "Robustez",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 89,
+     "titulo": "Accesibilidad",
+     "detalle": "Contraste y tamaño de letra ajustable",
+     "grupo": "Robustez",
+     "estado": "descartada",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 90,
+     "titulo": "Avisos en inglés",
+     "detalle": "Reconocer MRI technologist y similares",
+     "grupo": "Robustez",
+     "estado": "implementada",
+     "version": "v1.23.0",
+     "puntaje": null
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "fecha": "2026-12-26",
+   "ideas": [
+    {
+     "num": 91,
+     "titulo": "Quién contrata más",
+     "detalle": "Ranking de centros y empresas que más publican avisos de imagenología, con el historial que ya se guarda",
+     "grupo": "Datos que ya existen y no se aprovechan",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 92,
+     "titulo": "Mejor momento para buscar",
+     "detalle": "Meses y días de la semana en que salen más avisos de tu perfil",
+     "grupo": "Datos que ya existen y no se aprovechan",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 93,
+     "titulo": "Cuánto dura un aviso",
+     "detalle": "Días que suele estar abierto un aviso por sitio, para saber si apurarse («suele cerrar en ~10 días»)",
+     "grupo": "Datos que ya existen y no se aprovechan",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 94,
+     "titulo": "Renta estimada",
+     "detalle": "Si el aviso no publica renta, un rango estimado con avisos parecidos, marcado como estimado",
+     "grupo": "Datos que ya existen y no se aprovechan",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 95,
+     "titulo": "Empresa nueva en tu radar",
+     "detalle": "Etiqueta cuando una empresa publica por primera vez un aviso de tu perfil",
+     "grupo": "Datos que ya existen y no se aprovechan",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 96,
+     "titulo": "Lo que más piden",
+     "detalle": "Requisitos más repetidos en las descripciones (cursos, equipos, especialidades), para destacarlos en tu CV",
+     "grupo": "Datos que ya existen y no se aprovechan",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 97,
+     "titulo": "Aviso de sitio con cuenta",
+     "detalle": "Advertir antes de abrir que el sitio pide iniciar sesión para postular",
+     "grupo": "Lo que molesta hoy",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 98,
+     "titulo": "Buscador con sinónimos",
+     "detalle": "Que la barra de búsqueda entienda RM = resonancia, TC = scanner, TM = tecnólogo médico",
+     "grupo": "Lo que molesta hoy",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 99,
+     "titulo": "Historial de acciones",
+     "detalle": "Ver y deshacer tus últimas 20 acciones, no solo la última",
+     "grupo": "Lo que molesta hoy",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 100,
+     "titulo": "Marcar varios a la vez",
+     "detalle": "Selección múltiple para descartar o marcar vistos en lote",
+     "grupo": "Lo que molesta hoy",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 101,
+     "titulo": "Ordenar la cola",
+     "detalle": "Ordenar por fecha, renta, prioridad o cierre más cercano",
+     "grupo": "Lo que molesta hoy",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 102,
+     "titulo": "Visto automático",
+     "detalle": "Marcar como visto el aviso que tuviste abierto unos segundos",
+     "grupo": "Lo que molesta hoy",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 103,
+     "titulo": "Reglas propias",
+     "detalle": "Combinar condiciones para descartar solo (ej.: part time y fuera del Maule)",
+     "grupo": "Lo que se puede automatizar",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 104,
+     "titulo": "Ya postulaste aquí",
+     "detalle": "Avisar si un aviso nuevo es de una empresa donde ya postulaste, con la fecha",
+     "grupo": "Lo que se puede automatizar",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 105,
+     "titulo": "Sin respuesta automático",
+     "detalle": "Pasar a «Sin respuesta» las postulaciones sin novedades en 30 días",
+     "grupo": "Lo que se puede automatizar",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 106,
+     "titulo": "Directorio que crece solo",
+     "detalle": "Proponer agregar al directorio las empresas que aparecen seguido en tus avisos",
+     "grupo": "Lo que se puede automatizar",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 107,
+     "titulo": "Fuentes que no aportan",
+     "detalle": "Aviso mensual de sitios o búsquedas extra que no trajeron nada útil",
+     "grupo": "Lo que se puede automatizar",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 108,
+     "titulo": "Prueba de la página",
+     "detalle": "Probar la página automáticamente en GitHub antes de publicar cada cambio",
+     "grupo": "Lo que se puede automatizar",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 109,
+     "titulo": "Compartir aviso",
+     "detalle": "Botón para mandar el aviso por WhatsApp u otra app del teléfono",
+     "grupo": "En el teléfono",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 110,
+     "titulo": "Contacto directo",
+     "detalle": "Si la descripción trae teléfono o correo, botones para llamar o escribir",
+     "grupo": "En el teléfono",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 111,
+     "titulo": "Deslizar a la derecha",
+     "detalle": "Gesto para marcar «Postulé», como ya existe deslizar a la izquierda para descartar",
+     "grupo": "En el teléfono",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 112,
+     "titulo": "Vista compacta",
+     "detalle": "Una línea por aviso en el celular, para ver más avisos sin desplazarse",
+     "grupo": "En el teléfono",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 113,
+     "titulo": "Botones al pulgar",
+     "detalle": "Acciones de la tarjeta fijas abajo, al alcance de una mano",
+     "grupo": "En el teléfono",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 114,
+     "titulo": "Notas rápidas",
+     "detalle": "Botones «Llamé», «Me llamaron», «Envié CV» que agregan la nota con fecha",
+     "grupo": "En el teléfono",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 115,
+     "titulo": "Ocultar vistas vacías",
+     "detalle": "Esconder las pestañas sin avisos",
+     "grupo": "Lo que se puede quitar o simplificar",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 116,
+     "titulo": "Modo simple",
+     "detalle": "Ocultar el panel Programa y dejar solo la cola y la tarjeta",
+     "grupo": "Lo que se puede quitar o simplificar",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 117,
+     "titulo": "Menos botones en la tarjeta",
+     "detalle": "Juntar Entrevista y Oferta dentro de Postulé como etapas",
+     "grupo": "Lo que se puede quitar o simplificar",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 118,
+     "titulo": "Limpiar fuentes desactivadas",
+     "detalle": "Quitar del código y de la página LinkedIn directo y Google Empleos, que ya no se usan",
+     "grupo": "Lo que se puede quitar o simplificar",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 119,
+     "titulo": "Ver mi configuración",
+     "detalle": "Página de solo lectura con tus palabras clave, zona y exclusiones actuales",
+     "grupo": "Lo que se puede quitar o simplificar",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    },
+    {
+     "num": 120,
+     "titulo": "Olvidar descartados antes",
+     "detalle": "Borrar los avisos descartados a los 15 días en vez de 60, para aligerar la página",
+     "grupo": "Lo que se puede quitar o simplificar",
+     "estado": "propuesta",
+     "version": null,
+     "puntaje": null
+    }
+   ]
+  }
+ ]
+}
