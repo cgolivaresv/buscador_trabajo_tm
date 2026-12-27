@@ -179,6 +179,9 @@ def montos(renta: str) -> list[int]:
 
 
 def etiquetar(d: dict) -> None:
+    for k in ("titulo", "empresa", "ubicacion"):  # algunos sitios entregan "&amp;" en vez de "&"
+        if d.get(k) and "&" in d[k]:
+            d[k] = __import__("html").unescape(d[k])
     d["region"] = region(d.get("ubicacion", ""), d.get("titulo", ""))
     d["jornada_tipo"] = tipos_jornada(d)
     d["categoria"] = categoria(d.get("titulo", ""))
@@ -271,3 +274,56 @@ def marcar_republicados(historial: dict[str, dict], nuevos_ids: set[str], ruta: 
             marcados += 1
     ruta.write_text(json.dumps(claves, ensure_ascii=False) + "\n", encoding="utf-8")
     return marcados
+
+
+# ----------------------------------------------------------------------------- empresas
+def clave_empresa(nombre: str) -> str:
+    e = normalizar(nombre)
+    e = re.sub(r"\b(s\.?a\.?|spa|ltda|limitada|chile|e\.?i\.?r\.?l\.?)\b|[^a-z0-9 ]", " ", e)
+    e = re.sub(r"\s+", " ", e).strip()
+    if e in ("", "confidencial", "empresa confidencial", "reservado", "empresa") or e.startswith(
+            ("importante empresa", "empresa confidencial", "prestigiosa", "reconocida empresa", "empresa del rubro")):
+        return ""
+    return e
+
+
+def acumular_empresas(historial: dict[str, dict], ruta: Path, t: str, dias_nueva: int = 14) -> dict:
+    """Registro permanente de empresas (empresas.json): cuándo se vio cada una por primera
+    vez y qué avisos publicó. Marca en el aviso "empresa_nueva" (fecha) si la empresa
+    apareció por primera vez hace menos de dias_nueva días. En la primera corrida todas
+    las empresas quedan como base (no se marcan como nuevas)."""
+    try:
+        datos = json.loads(ruta.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        datos = {}
+    base = not datos
+    emp = datos.setdefault("empresas", {})
+    datos.setdefault("desde", t)
+    hoy = t[:10]
+    for d in sorted(historial.values(), key=lambda x: x.get("encontrado", "")):
+        if d.get("duplicado_de"):
+            continue
+        k = clave_empresa(d.get("empresa", ""))
+        if not k:
+            continue
+        e = emp.get(k)
+        fecha = (d.get("encontrado") or t)[:10]
+        if e is None:
+            e = emp[k] = {"nombre": d["empresa"], "primero": fecha, "avisos": {}, "sitios": [], "base": base}
+        e["avisos"][d["id"]] = e["avisos"].get(d["id"]) or fecha
+        if len(e["avisos"]) > 300:
+            e["avisos"] = dict(sorted(e["avisos"].items(), key=lambda x: x[1])[-300:])
+        if d.get("sitio") and d["sitio"] not in e["sitios"]:
+            e["sitios"].append(d["sitio"])
+        e["ultimo"] = max(e.get("ultimo", ""), fecha)
+        try:
+            dias = (datetime.fromisoformat(hoy) - datetime.fromisoformat(e["primero"])).days
+        except ValueError:
+            dias = 99
+        if not e.get("base") and dias <= dias_nueva:
+            d["empresa_nueva"] = e["primero"]
+        else:
+            d.pop("empresa_nueva", None)
+    datos["hasta"] = t
+    ruta.write_text(json.dumps(datos, ensure_ascii=False) + "\n", encoding="utf-8")
+    return datos

@@ -214,6 +214,10 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 .tags i{font:600 10px/1 var(--ui);font-style:normal;letter-spacing:.08em;text-transform:uppercase;padding:3px 5px;border:1px solid var(--line);border-radius:2px;color:#bdbdbd}
 .tags i.rep{border-color:var(--warn);color:var(--warn)}
 .tags i.grp{border-color:#5a7fa8;color:#8fb3da}
+.tags i.nueva,.etq .nueva{border-color:var(--ok);color:var(--ok)}
+.sub2{color:var(--muted);font-size:12px}
+.barra-c{height:8px;background:var(--panel-3);border-radius:1px;min-width:80px}.barra-c span{display:block;height:100%;background:var(--orange);opacity:.75}
+.cfg-lista{display:flex;flex-wrap:wrap;gap:5px}.cfg-lista code{font-size:12.5px;padding:3px 6px;border:1px solid var(--line);border-radius:2px;background:var(--panel-2)}
 .etq .rep{border-color:var(--warn);color:var(--warn)}
 .etq .grp{border-color:#5a7fa8;color:#8fb3da}
 .jor{display:flex;align-items:center;gap:6px;width:100%;border:0;background:none;padding:5px 12px;cursor:pointer;text-align:left;font:500 13.5px/1.2 var(--ui);color:#cfcfcf}
@@ -257,7 +261,8 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
       <div class="cab">Programa <em id="totalProg"></em></div>
       <div class="scroll">
         <div class="grupo vistas" id="vistas"><h3>Vistas</h3></div>
-        <div class="grupo"><h3>Jornada</h3><div id="jornadas"></div><p class="nota" style="margin-top:4px">Toca un tipo para ocultarlo o resaltarlo en la cola.</p></div>
+        <div class="grupo"><h3>Jornada</h3><div id="jornadas"></div><p class="nota" style="margin-top:4px">Toca un tipo para ocultarlo o resaltarlo en la cola.</p>
+          <button class="jor" type="button" id="autoVisto"><span>Visto automático (4 s)</span><b></b></button></div>
         <div class="grupo"><h3>Fuentes</h3><div id="sitios"></div></div>
         <div class="grupo" id="grpExtra" hidden><h3>Búsquedas extra</h3><div id="extras"></div></div>
         <div class="grupo"><h3>Palabras clave</h3><div id="palabras"></div></div>
@@ -275,7 +280,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
       <div class="barra">
         <button class="ver-programa" type="button" id="verPrograma" aria-expanded="false">Programa</button>
         <label class="campo"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg>
-          <input type="search" id="q" placeholder="Filtrar por cargo, empresa o lugar" aria-label="Filtrar por texto"></label>
+          <input type="search" id="q" placeholder="Filtrar: cargo, empresa o lugar (entiende RM, TC, TM…)" aria-label="Filtrar por texto"></label>
         <select id="sitioF" aria-label="Filtrar por fuente"><option value="">Todas las fuentes</option></select>
       </div>
       <div class="tabla thead" id="thead">
@@ -317,6 +322,8 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     <li>Genera el token, cópialo y pégalo aquí.</li>
   </ol>
   <input type="password" id="tokenIn" placeholder="github_pat_…" autocomplete="off" aria-label="Token de GitHub">
+  <label style="display:grid;gap:4px;font-size:13px;color:#cfcfcf">Fecha en que vence el token (opcional, para avisarte antes)
+    <input type="date" id="tokenExp" aria-label="Fecha de vencimiento del token"></label>
   <div class="msg" id="dlgMsg" role="status"></div>
   <div class="adv">Si el repositorio es público, cualquiera que lo encuentre puede ver tus marcas y notas. No escribas datos sensibles en las notas.</div>
   <div class="fila-btn">
@@ -328,10 +335,10 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 </div></dialog>
 
 <script>
-const VERSION="1.23.2";
+const VERSION="1.24.0";
 const NOM={linkedin:"LinkedIn",computrabajo:"Computrabajo",chiletrabajos:"Chiletrabajos",trabajando:"Trabajando.cl",indeed:"Indeed",laborum:"Laborum",google:"Google Empleos",bne:"BNE (SENCE)",linkedin_correo:"LinkedIn (correo)",indeed_es:"Indeed España"};
 const VISTAS=[["activos","Activos"],["prioritarios","Prioritarios"],["nuevo","Nuevos"],["visto","Vistos"],["proceso","En proceso"],["descartado","Descartados"],["cerrados","Cerrados"]];
-const ESPECIALES=[["directorio","Directorio"],["oportunidades","Oportunidades"],["rentas","Rentas"]];
+const ESPECIALES=[["directorio","Directorio"],["mercado","Mercado"],["oportunidades","Oportunidades"],["rentas","Rentas"],["config","Mi configuración"]];
 const GRUPOS_DEF=[["otros","Otros caminos"],["remota","Operación remota"],["turnos","Turnos extra"],["extranjero","Extranjero"],["industria","Industria"]];
 const JOR={reemplazo:"Reemplazo",turnos:"Turnos",part_time:"Part time",honorarios:"Honorarios",fin_de_semana:"Fin de semana",completa:"Jornada completa",indefinido:"Indefinido",plazo_fijo:"Plazo fijo"};
 const TIPO_C={clinica:"Clínica",hospital:"Hospital",servicio_salud:"Servicio de Salud",universidad:"Universidad",fabricante:"Fabricante",distribuidor:"Distribuidor",software:"Software de imágenes",contraste:"Contraste e inyectores"};
@@ -352,11 +359,15 @@ const ICO={
   grupo:'<svg viewBox="0 0 16 16" fill="none" stroke="#8fb3da" stroke-width="1.5"><path d="M2 5h12M2 8h12M2 11h12"/><circle cx="5" cy="5" r="1.2" fill="#8fb3da"/></svg>',
   directorio:'<svg viewBox="0 0 16 16" fill="none" stroke="#bdbdbd" stroke-width="1.5"><rect x="2.5" y="2" width="11" height="12" rx="1"/><path d="M5 5h6M5 8h6M5 11h4"/></svg>',
   oportunidades:'<svg viewBox="0 0 16 16" fill="none" stroke="#e8b23a" stroke-width="1.5"><circle cx="8" cy="8" r="5.5"/><circle cx="8" cy="8" r="2.5"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2"/></svg>',
+  mercado:'<svg viewBox="0 0 16 16" fill="none" stroke="#e8823a" stroke-width="1.5"><path d="M2 14V7l4-3 4 3 4-3v10z"/><path d="M6 14v-4h4v4"/></svg>',
+  config:'<svg viewBox="0 0 16 16" fill="none" stroke="#bdbdbd" stroke-width="1.5"><circle cx="8" cy="8" r="2.2"/><path d="M8 1.5v2M8 12.5v2M1.5 8h2M12.5 8h2M3.4 3.4l1.4 1.4M11.2 11.2l1.4 1.4M3.4 12.6l1.4-1.4M11.2 4.8l1.4-1.4"/></svg>',
   rentas:'<svg viewBox="0 0 16 16" fill="none" stroke="#4fbf6b" stroke-width="1.6"><path d="M2 13h12M4 11V7M8 11V4M12 11V8"/></svg>',
   sinver:'<svg viewBox="0 0 16 16" fill="none" stroke="#e8b23a" stroke-width="1.6"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3.5l2 1.5"/></svg>'
 };
 const KEY_VIEJO="buscador-tm-estados",KSEL="buscador-tm-sel",KMARCAS="buscador-tm-marcas",KTOKEN="buscador-tm-token";
 let avisos=[],vista="activos",sitioF="",q="",sel=null,lista=[],ultimoEstado={};
+let empresasReg={empresas:{}},autoT=null;
+const KAUTO="buscador-tm-visto-auto",KTOKENEXP="buscador-tm-token-vence";
 let directorio={centros:[],industria:[],eventos:[]},oport={},rentas={avisos:{}},selCentro=null,dirTipo="",rentaCat="",rentaReg="";
 const KJOR="buscador-tm-jornada";
 const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}};
@@ -398,6 +409,15 @@ const avisosDe=c=>avisos.filter(a=>!a.duplicado_de&&a.empresa&&centroDe(a.empres
 const datoCentro=c=>marcas.centros[c.nombre]||{};
 const gbusca=q=>"https://www.google.com/search?q="+encodeURIComponent(q);
 const fmtCLP=n=>"$"+Math.round(n).toLocaleString("es-CL");
+// Renta estimada: mediana de avisos parecidos (mismo tipo de cargo y región, o solo tipo de cargo).
+const _med=v=>{const s=v.slice().sort((x,y)=>x-y),n=s.length;return n%2?s[(n-1)/2]:(s[n/2-1]+s[n/2])/2};
+const _q=(v,p)=>{const s=v.slice().sort((x,y)=>x-y);return s[Math.min(s.length-1,Math.max(0,Math.round((s.length-1)*p)))]};
+function rentaEstimada(a){if(a.renta_monto||!a.categoria)return null;
+  const todas=Object.values(rentas.avisos||{}).filter(r=>r.grupo!=="extranjero").map(r=>({...r,m:(r.monto[0]+(r.monto[1]||r.monto[0]))/2}));
+  let base=todas.filter(r=>r.categoria===a.categoria&&r.region&&r.region===a.region),donde=a.region;
+  if(base.length<3){base=todas.filter(r=>r.categoria===a.categoria);donde="todas las regiones"}
+  if(base.length<(donde==="todas las regiones"?5:3))return null;
+  const v=base.map(r=>r.m);return{med:_med(v),lo:_q(v,.25),hi:_q(v,.75),n:v.length,donde}}
 const esAngosta=()=>window.matchMedia("(max-width:1180px)").matches;
 
 // Enlace a config.yml en GitHub, deducido de la URL de Pages (usuario.github.io/repo).
@@ -414,7 +434,14 @@ $("verPrograma").onclick=()=>{const x=$("izq").classList.toggle("expandida");$("
 
 const deFuente=(a,k)=>a.sitio===k||(a.tambien_en||[]).some(o=>o.sitio===k);
 const MOTIVO={perfil:"no calzan con tu perfil",zona:"fuera de tu zona",exclusion:"excluidos (TENS, auxiliar…)",empresa:"de empresas descartadas",antiguedad:"con más de 48 horas"};
-function pool(){return avisos.filter(a=>!a.duplicado_de&&!ocultoJor(a)&&(!sitioF||deFuente(a,sitioF))&&(!q||norm([a.titulo,a.empresa,a.ubicacion].join(" ")).includes(q)))}
+// Búsqueda con sinónimos: cada palabra debe aparecer (o alguno de sus sinónimos).
+const SINONIMOS=[["rm","resonancia","resonador","rmn","mri"],["tc","tac","scanner","escaner","tomografia","tomografo","ct"],["tm","tecnologo medico","tecnologo","tecnologa"],
+  ["rx","radiologia","rayos","radiografia"],["eco","ecografia","ultrasonido"],["mamo","mamografia"],["stgo","santiago","metropolitana"],["conce","concepcion"],
+  ["imagen","imagenologia","imagenes"],["jefe","jefatura","coordinador","encargado","supervisor"],["reemplazo","suplencia"],["part","part time","parcial","media jornada"]];
+const variantes=w=>{const g=SINONIMOS.find(s=>s.includes(w));return g?g:[w]};
+const contiene=(txt,v)=>v.length<=3?new RegExp("(^|[^a-z0-9])"+v.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"($|[^a-z0-9])").test(txt):txt.includes(v);
+const calzaQ=(txt,qq)=>qq.split(/\s+/).filter(Boolean).every(w=>variantes(w).some(v=>contiene(txt,v)));
+function pool(){return avisos.filter(a=>!a.duplicado_de&&!ocultoJor(a)&&(!sitioF||deFuente(a,sitioF))&&(!q||calzaQ(norm([a.titulo,a.empresa,a.ubicacion,a.region].join(" ")),q)))}
 
 function render(){
   const p=pool();
@@ -428,7 +455,9 @@ function render(){
   v.append(el("h4",null,"Otros caminos"));
   GRUPOS_DEF.forEach(([id,l])=>boton(id,nomG[id]||l,p.filter(a=>enVista(a,id)).length,ICO.grupo));
   v.append(el("h4",null,"Herramientas"));
-  ESPECIALES.forEach(([id,l])=>boton(id,l,id==="directorio"?directorio.centros.length+directorio.industria.length:id==="oportunidades"?((oport.licitaciones||[]).length+(oport.radar||[]).length):Object.keys(rentas.avisos||{}).length));
+  const nEsp={directorio:directorio.centros.length+directorio.industria.length,oportunidades:(oport.licitaciones||[]).length+(oport.radar||[]).length,
+    rentas:Object.keys(rentas.avisos||{}).length,mercado:Object.keys(empresasReg.empresas||{}).length,config:null};
+  ESPECIALES.forEach(([id,l])=>boton(id,l,nEsp[id]));
   $("thead").hidden=esEspecial(vista);
   if(esEspecial(vista)){renderEspecial();pieEstado();return}
   const rango=a=>a.vigencia==="sin_ver"?1:0;  // los que ya no aparecen van al final
@@ -453,10 +482,12 @@ function render(){
     sp.innerHTML=cerrado(a)?ICO.cerrados:(a.vigencia==="sin_ver"&&st==="nuevo")?ICO.sinver:(ICO[st]||ICO.visto);ic.append(sp);
     const c=el("div","cargo");if(a.afinidad===3)c.append(el("span","estrella","★"));c.append(a.titulo);
     c.append(el("span","sub solo-movil",[a.empresa,a.ubicacion,NOM[a.sitio]].filter(Boolean).join(" · ")));
-    const extra=[a.renta,a.jornada].filter(Boolean).join(" · ");if(extra)c.append(el("span","sub",extra));
+    const est=!a.renta?rentaEstimada(a):null;
+    const extra=[a.renta||(est?"~"+fmtCLP(est.med)+" (estimada)":""),a.jornada].filter(Boolean).join(" · ");if(extra)c.append(el("span","sub",extra));
     const tg=el("span","tags");
     if(a.republicado)tg.append(Object.assign(el("i","rep",`Republicado ${a.republicado.veces}.ª vez`),{title:"Visto por primera vez el "+fecha(a.republicado.primero)}));
     if(a.grupo&&!esGrupo(vista))tg.append(el("i","grp",nomG[a.grupo]||a.grupo));
+    if(a.empresa_nueva)tg.append(Object.assign(el("i","nueva","Empresa nueva"),{title:"Primer aviso de esta empresa en tu radar: "+fecha(a.empresa_nueva)}));
     (a.jornada_tipo||[]).filter(x=>jorPref[x]==="resaltar").forEach(x=>tg.append(el("i",null,JOR[x]||x)));
     if(tg.childNodes.length)c.append(tg);
     if(resaltaJor(a))f.classList.add("resalta");
@@ -482,7 +513,12 @@ function pieEstado(){
 
 function seleccionar(id,abrir){sel=id;try{localStorage.setItem(KSEL,id)}catch(e){}
   document.querySelectorAll(".fila").forEach(f=>{const s=f.dataset.id===id;f.classList.toggle("sel",s);f.setAttribute("aria-selected",String(s));if(s)f.scrollIntoView({block:"nearest"})});
-  tarjeta(avisos.find(a=>a.id===id));if(abrir&&esAngosta())$("derecha").classList.add("abierta")}
+  const av=avisos.find(a=>a.id===id);tarjeta(av);if(abrir&&esAngosta())$("derecha").classList.add("abierta");
+  // Visto automático: si el aviso nuevo queda abierto 4 segundos, se marca como visto.
+  clearTimeout(autoT);if(av&&ls.get(KAUTO)!=="no"&&estado(av)==="nuevo")autoT=setTimeout(()=>{if(sel===id&&estado(av)==="nuevo")marcar(av,"visto")},4000)}
+async function compartir(a){const txt=[a.titulo,a.empresa,a.ubicacion].filter(Boolean).join(" · ");
+  if(navigator.share){try{await navigator.share({title:a.titulo,text:txt,url:a.url});return}catch(e){if(e&&e.name==="AbortError")return}}
+  try{await navigator.clipboard.writeText(txt+"\n"+a.url);avisoFlotante("Enlace del aviso copiado")}catch(e){avisoFlotante("No se pudo copiar: mantén presionado «Abrir aviso» para copiar el enlace")}}
 
 function marcar(a,s){const ahora=new Date().toISOString(),prev=marcas.avisos[a.id]||{};
   // "nuevo" también se guarda (con fecha), para que deshacer una marca se sincronice.
@@ -542,11 +578,14 @@ function tarjeta(a){const t=$("tarjeta");t.replaceChildren();
   etq.append(a.afinidad===3?pe:el("span",null,"Afín"));
   etq.append(cerrado(a)?el("span","cerrado","Cerrado"):el("span",st,LAB[st]));
   if(a.grupo){const ng=(ultimoEstado.busquedas_extra||[]).find(g=>g.id===a.grupo);etq.append(el("span","grp",ng?ng.nombre:a.grupo))}
+  if(a.empresa_nueva)etq.append(Object.assign(el("span","nueva","Empresa nueva"),{title:"Primer aviso de esta empresa en tu radar: "+fecha(a.empresa_nueva)}));
   if(a.republicado)etq.append(Object.assign(el("span","rep",`Republicado · ${a.republicado.veces}.ª vez`),{title:"La misma empresa publicó este cargo por primera vez el "+fecha(a.republicado.primero)}));
   t.append(etq,el("h2","tit",a.titulo));
   const dl=el("dl","params");
   const fila=(k,v,num)=>{if(!v)return;dl.append(el("dt",null,k));const d=el("dd",num?"num":null);if(v instanceof Node)d.append(v);else d.textContent=v;dl.append(d)};
-  fila("Empresa",a.empresa||"No informada");fila("Ubicación",a.ubicacion||"No informada");fila("Renta",a.renta);fila("Jornada",a.jornada);fila("Contrato",a.contrato);
+  fila("Empresa",a.empresa||"No informada");fila("Ubicación",a.ubicacion||"No informada");fila("Renta",a.renta);
+  if(!a.renta){const est=rentaEstimada(a);if(est){const sp=el("span",null,`~${fmtCLP(est.med)} `);sp.append(el("span","sub2",`(entre ${fmtCLP(est.lo)} y ${fmtCLP(est.hi)}; ${est.n} avisos de ${CAT[a.categoria]||a.categoria} en ${est.donde})`));fila("Renta estimada",sp)}}
+  fila("Jornada",a.jornada);fila("Contrato",a.contrato);
   if(a.cierre&&/^\d{4}-\d{2}-\d{2}/.test(a.cierre))fila(cerrado(a)?"Cerró":"Cierre",fecha(a.cierre),true);
   fila("Fuente",NOM[a.sitio]||a.sitio);
   if(a.tambien_en&&a.tambien_en.length){const s=el("span");a.tambien_en.forEach((o,i)=>{if(i)s.append(", ");const l=el("a",null,NOM[o.sitio]||o.sitio);l.href=o.url;l.target="_blank";l.rel="noopener";s.append(l)});fila("También en",s)}
@@ -562,10 +601,12 @@ function tarjeta(a){const t=$("tarjeta");t.replaceChildren();
   const ac=el("div","acciones");
   const ir=el("a","btn go","Abrir aviso ›");ir.href=a.url;ir.target="_blank";ir.rel="noopener";ir.onclick=()=>{if(st==="nuevo")marcar(a,"visto")};
   ac.append(ir);
+  const comp=el("button","btn","Compartir");comp.type="button";comp.onclick=()=>compartir(a);
   [["visto","Visto"],["postule","Postulé"],["entrevista","Entrevista"],["oferta","Oferta"],["descartado","Descartar"],["nuevo","Restaurar"]].forEach(([s,l])=>{
     if(s==="nuevo"&&st==="nuevo")return;const b=el("button","btn",l);b.type="button";b.setAttribute("aria-pressed",String(st===s));b.onclick=()=>s==="descartado"&&st!=="descartado"?descartar(a):marcar(a,st===s?"nuevo":s);ac.append(b)});
   if(a.empresa&&!/confidencial/i.test(a.empresa)){const b=el("button","btn chico peligro",empDesc(a)?"Empresa descartada":"Descartar empresa");b.type="button";b.disabled=empDesc(a);
     b.title="No mostrar ni notificar más avisos de "+a.empresa;b.onclick=()=>descartarEmpresa(a);b.style.gridColumn="1/-1";ac.append(b)}
+  ac.append(comp);
   t.append(ac);
   const m=marcas.avisos[a.id]||{};
   t.append(el("div","sec","Nota"));
@@ -609,7 +650,8 @@ function guardarCentro(nombre,campo,valor){const prev=marcas.centros[nombre]||{}
 // ---------------- Vistas especiales: Directorio, Oportunidades, Rentas
 function renderEspecial(){const box=$("lista");box.replaceChildren();lista=[];const w=el("div","esp-vista");box.append(w);
   $("contador").textContent="";
-  if(vista==="directorio")vistaDirectorio(w);else if(vista==="oportunidades")vistaOportunidades(w);else vistaRentas(w);
+  if(vista==="directorio")vistaDirectorio(w);else if(vista==="oportunidades")vistaOportunidades(w);else if(vista==="mercado")vistaMercado(w);
+  else if(vista==="config")vistaConfig(w);else vistaRentas(w);
   if(vista!=="directorio")tarjeta(avisos.find(a=>a.id===sel&&!a.duplicado_de)||null)}
 
 function vistaDirectorio(w){
@@ -677,6 +719,66 @@ function vistaOportunidades(w){
       tr.append(td,el("td","num",x.fecha?fecha(x.fecha):"—"));b.append(tr)});tb.append(b);w.append(tb)}
 }
 
+// ---------------- Mercado: quién contrata más y lo que más piden
+const REQUISITOS=[
+ ["Áreas","Resonancia",/resonanci|resonador|\brmn?\b|\bmri\b/],["Áreas","Scanner / tomografía",/scanner|escaner|tomograf|\btac?\b|\bct\b/],["Áreas","Radiología",/radiolog|rayos x|radiograf/],
+ ["Áreas","Mamografía",/mamograf/],["Áreas","Ecografía",/ecograf|ultrason/],["Áreas","Angiografía / hemodinamia",/angiograf|hemodinami|intervencion/],["Áreas","Medicina nuclear / PET",/medicina nuclear|\bpet\b|spect/],
+ ["Especialidad RM","Cardio",/cardi/],["Especialidad RM","Neuro",/neuro|cerebr/],["Especialidad RM","Musculoesquelético",/musculoesquel|osteoarticular|traumatolog/],
+ ["Especialidad RM","Pediatría",/pediatri|infantil|neonat|ninos/],["Especialidad RM","Mama",/\bmama\b|mamaria/],["Especialidad RM","Próstata / pelvis",/prostat|pelvi/],
+ ["Equipos","Siemens",/siemens/],["Equipos","GE",/\bge\b|general electric/],["Equipos","Philips",/philips/],["Equipos","Canon / Toshiba",/canon|toshiba/],
+ ["Equipos","United Imaging",/united imaging/],["Equipos","3 T",/\b3\s?t\b|3\.0\s?t|3 tesla/],["Equipos","1,5 T",/1[.,]5\s?t\b|1[.,]5 tesla/],
+ ["Requisitos","Experiencia en años",/\d+\s*(?:a\s*\d+\s*)?anos? de experiencia|experiencia (?:minima|comprobable|de al menos)/],
+ ["Requisitos","Mención en imagenología",/mencion (?:en )?imagenolog|imagenologia y fisica|imagenologia y radioterapia/],
+ ["Requisitos","Registro de prestadores (SIS)",/superintendencia|registro (?:nacional )?de prestadores|\brnpi\b/],
+ ["Requisitos","Protección radiológica / autorización",/proteccion radiologica|radioproteccion|autorizacion de desempeno|licencia de operacion|seremi/],
+ ["Requisitos","RCP / soporte vital",/\brcp\b|\bbls\b|soporte vital|reanimacion/],["Requisitos","IAAS",/\biaas\b|infecciones asociadas/],
+ ["Requisitos","Medio de contraste / inyector",/medio de contraste|contraste|inyector|canaliz|venopuncion/],["Requisitos","RIS / PACS",/\bris\b|\bpacs\b/],
+ ["Requisitos","Diplomado / magíster",/diplomado|magister|postitulo|especializacion/],["Requisitos","Inglés",/ingles/],
+ ["Requisitos","Turnos / noche",/turno|nocturn|4x3|7x7|cuarto turno/],["Requisitos","Licencia de conducir",/licencia de conducir/]];
+function vistaMercado(w){
+  const emp=Object.values(empresasReg.empresas||{});const hoy=new Date();const hace=d=>Math.floor((hoy-new Date(d+"T12:00:00"))/864e5);
+  w.append(el("p",null,`Quién publica más avisos de tu perfil y qué piden las descripciones. Empresas registradas desde el ${empresasReg.desde?fecha(empresasReg.desde):"primer chequeo"}.`));
+  w.append(el("h3",null,"Quién contrata más"));
+  const filas=emp.map(e=>{const av=Object.values(e.avisos||{});return{...e,total:av.length,rec:av.filter(f=>hace(f)<=60).length,dir:centroDe(e.nombre)}})
+    .filter(e=>e.total>0).sort((x,y)=>y.rec-x.rec||y.total-x.total).slice(0,40);
+  if(!filas.length)w.append(el("p",null,"Aún no hay empresas registradas: se llenará en los próximos chequeos."));
+  else{const tb=el("table","tbl");tb.innerHTML="<thead><tr><th>Empresa</th><th>Últimos 60 días</th><th>Total</th><th>Primer aviso</th></tr></thead>";const b=el("tbody");
+    filas.forEach(e=>{const tr=el("tr","clic");const td=el("td");td.append(el("span",null,e.nombre));
+      const sub=[e.dir?TIPO_C[e.dir.tipo]+" · directorio":"",(e.sitios||[]).map(s=>NOM[s]||s).join(", ")].filter(Boolean).join(" · ");if(sub)td.append(el("span","sub",sub));
+      if(!e.base&&hace(e.primero)<=14){const tg=el("span","tags");tg.append(el("i","nueva","Empresa nueva"));td.append(tg)}
+      tr.append(td,el("td","num",e.rec),el("td","num",e.total),el("td","num",fecha(e.primero)));
+      tr.title="Ver sus avisos";tr.onclick=()=>{q=norm(e.nombre);$("q").value=e.nombre;vista="activos";$("lista").scrollTop=0;render()};b.append(tr)});tb.append(b);w.append(tb)}
+  const conDesc=avisos.filter(a=>!a.duplicado_de&&!a.grupo&&a.descripcion);
+  w.append(el("h3",null,"Lo que más piden"));
+  w.append(el("p",null,`Calculado sobre las descripciones de ${conDesc.length} avisos de tu cola principal. Úsalo para decidir qué destacar en tu CV.`));
+  if(!conDesc.length)return;
+  const txts=conDesc.map(a=>norm(a.titulo+" "+a.descripcion));
+  let cat="";let tb=null,b=null;
+  REQUISITOS.map(([c,l,re])=>({c,l,n:txts.filter(x=>re.test(x)).length})).forEach(r=>{
+    if(r.c!==cat){cat=r.c;w.append(el("h3",null,cat));tb=el("table","tbl");b=el("tbody");tb.append(b);w.append(tb)}
+    const tr=el("tr");const pct=Math.round(r.n/conDesc.length*100);const br=el("div","barra-c");const sp=el("span");sp.style.width=pct+"%";br.append(sp);const tdb=el("td");tdb.style.width="40%";tdb.append(br);
+    tr.append(el("td",null,r.l),el("td","num",`${r.n} (${pct} %)`),tdb);b.append(tr)});
+}
+
+// ---------------- Mi configuración (solo lectura)
+function vistaConfig(w){const c=ultimoEstado.configuracion;
+  if(!c){w.append(el("p",null,"La configuración aparecerá después del próximo chequeo."));return}
+  const lnk=el("p");lnk.append("Esto es lo que usa el buscador hoy (config.yml). Para cambiarlo, pídemelo o ");const a=el("a",null,"edita config.yml en GitHub");
+  a.href="https://github.com/cgolivaresv/buscador_trabajo_tm/edit/main/config.yml";a.target="_blank";a.rel="noopener";lnk.append(a,".");w.append(lnk);
+  const lista=(tit,arr,vacio)=>{w.append(el("h3",null,tit));const d=el("div","cfg-lista");(arr&&arr.length?arr:[]).forEach(x=>d.append(el("code",null,String(x))));if(!(arr&&arr.length))d.append(el("span","sub2",vacio||"—"));w.append(d)};
+  lista("Palabras clave",c.palabras_clave);
+  lista("Se buscan también sin tildes en",(c.sin_tildes_en||[]).map(s=>NOM[s]||s));
+  const sit=Object.entries(c.sitios||{});lista("Sitios activos",sit.filter(([,v])=>v).map(([k])=>NOM[k]||k));lista("Sitios desactivados",sit.filter(([,v])=>!v).map(([k])=>NOM[k]||k));
+  const pf=c.perfil||{};Object.entries(pf).forEach(([k,v])=>{if(Array.isArray(v))lista("Perfil · "+k.replace(/_/g," "),v)});
+  lista("Se excluyen los cargos con",c.excluir);
+  lista(`Zona: ${c.zona_nombre||""} · ubicaciones aceptadas`,c.ubicaciones);lista("Ubicaciones excluidas",c.ubicaciones_excluir);
+  w.append(el("h3",null,"Otros ajustes"));const tb=el("table","tbl");const b=el("tbody");
+  [["Solo avisos afines al perfil",c.solo_afines?"Sí":"No"],["Antigüedad máxima de un aviso nuevo",`${c.antiguedad_maxima_horas} horas`],["Se guardan los avisos por",`${c.dias_retencion} días`],
+   ["Leer la descripción completa",c.leer_descripcion?"Sí":"No"],["Barrido RSS de Chiletrabajos",`cada ${c.rss_chiletrabajos_cada_horas} horas`],["Páginas vigiladas en config.yml",c.vigilar]].forEach(([k,v])=>{const tr=el("tr");tr.append(el("td",null,k),el("td","num",String(v)));b.append(tr)});tb.append(b);w.append(tb);
+  if((c.busquedas_extra||[]).length){w.append(el("h3",null,"Búsquedas extra"));const t2=el("table","tbl");t2.innerHTML="<thead><tr><th>Pestaña</th><th>Palabras</th><th>Zona</th><th>Cada</th></tr></thead>";const b2=el("tbody");
+    c.busquedas_extra.forEach(g=>{const tr=el("tr");tr.append(el("td",null,g.nombre),el("td",null,g.palabras.join(", ")),el("td",null,g.zona===false?"Cualquiera":g.zona==="lista"?"Solo sus ubicaciones":"Zona principal"),el("td","num",g.cada_horas+" h"));b2.append(tr)});t2.append(b2);w.append(t2)}
+}
+
 function vistaRentas(w){
   const todas=Object.values(rentas.avisos||{}).map(r=>({...r,m:(r.monto[0]+(r.monto[1]||r.monto[0]))/2}));
   const desde=todas.map(r=>r.fecha).filter(Boolean).sort()[0];
@@ -731,7 +833,9 @@ function renderEstado(e){ultimoEstado=e;
     a.title=x.error||(x.cambiado?"Último cambio: "+fmt(x.cambiado):"Sin cambios desde que se vigila");vg.append(a)});
 }
 
-function renderJornadas(){const box=$("jornadas");box.replaceChildren();
+function renderAuto(){const on=ls.get(KAUTO)!=="no";const b=$("autoVisto").querySelector("b");b.textContent=on?"Sí":"No";b.className=on?"resaltar":"";
+  $("autoVisto").title="Marca como visto el aviso nuevo que dejas abierto 4 segundos"}
+function renderJornadas(){renderAuto();const box=$("jornadas");box.replaceChildren();
   const cuenta={};avisos.filter(a=>!a.duplicado_de&&!cerrado(a)).forEach(a=>(a.jornada_tipo||[]).forEach(x=>cuenta[x]=(cuenta[x]||0)+1));
   Object.entries(JOR).forEach(([k,l])=>{const est=jorPref[k]||"";const b=el("button","jor");b.type="button";
     b.append(el("span",null,`${l} (${cuenta[k]||0})`),el("b",est,est==="ocultar"?"Oculto":est==="resaltar"?"Resaltado":"Mostrar"));
@@ -749,6 +853,7 @@ function syncUI(estadoSync,txt){$("syncLed").className="led "+({ok:"ok",subiendo
 async function leerRemoto(tk){
   const r=await fetch(API+"?ref=main&t="+Date.now(),{headers:{Accept:"application/vnd.github+json",Authorization:"Bearer "+tk},cache:"no-store"});
   if(r.status===404)return{datos:{avisos:{},empresas_descartadas:[]},sha:null};
+  const vence=r.headers.get("github-authentication-token-expiration");if(vence&&r.ok)ls.set(KTOKENEXP,vence.slice(0,10));
   if(!r.ok)throw new Error(r.status===401?"El token no es válido o expiró.":r.status===403?"El token no tiene permiso sobre este repositorio.":"GitHub respondió "+r.status+".");
   const j=await r.json();const d=JSON.parse(b64d(j.content)||"{}");d.avisos=d.avisos||{};d.empresas_descartadas=d.empresas_descartadas||[];return{datos:d,sha:j.sha}}
 // Mezcla: por aviso gana el cambio más reciente; las empresas aplican las altas y bajas pendientes.
@@ -785,12 +890,17 @@ async function bajar(){ // al abrir: trae las marcas comunes y suma las que esta
   catch(e){syncUI("error","Sin sincronizar");$("syncBtn").title=String(e.message||e)}}
 // Diálogo del token
 const dlg=$("dlgSync");
-$("syncBtn").onclick=()=>{$("dlgMsg").textContent=token?"Este dispositivo está conectado.":"";$("dlgMsg").className="msg"+(token?" ok":"");$("tokenIn").value="";dlg.showModal()};
+function diasToken(){const v=ls.get(KTOKENEXP);if(!token||!v)return null;return Math.ceil((new Date(v+"T23:59:59")-new Date())/864e5)}
+function avisarToken(){const d=diasToken();if(d==null)return;$("syncBtn").title=`El token vence el ${fecha(ls.get(KTOKENEXP))}`;
+  if(d<=10)avisoFlotante(d<0?"El token de sincronización ya venció: genera uno nuevo en GitHub":`El token de sincronización vence en ${d} día${d===1?"":"s"}: genera uno nuevo en GitHub`)}
+$("syncBtn").onclick=()=>{const dt=diasToken();$("dlgMsg").textContent=token?"Este dispositivo está conectado."+(dt!=null?` El token vence el ${fecha(ls.get(KTOKENEXP))}.`:""):"";$("tokenExp").value=ls.get(KTOKENEXP)||"";$("dlgMsg").className="msg"+(token?" ok":"");$("tokenIn").value="";dlg.showModal()};
 $("dlgCerrar").onclick=()=>dlg.close();
+$("autoVisto").onclick=()=>{ls.set(KAUTO,ls.get(KAUTO)==="no"?"si":"no");renderAuto()};
 $("tokenOff").onclick=()=>{token=null;ls.set(KTOKEN,null);syncUI("","Solo este navegador");$("dlgMsg").textContent="Desconectado. Tus marcas siguen guardadas en el repositorio.";$("dlgMsg").className="msg"};
 $("tokenOk").onclick=async()=>{const tk=$("tokenIn").value.trim();const msg=$("dlgMsg");
   if(!tk){msg.textContent="Pega el token antes de conectar.";msg.className="msg bad";return}
   msg.textContent="Probando conexión…";msg.className="msg";
+  if($("tokenExp").value)ls.set(KTOKENEXP,$("tokenExp").value);
   try{await leerRemoto(tk);token=tk;ls.set(KTOKEN,tk);msg.textContent="Conectado. Las marcas de este dispositivo ya se sincronizan.";msg.className="msg ok";await bajar()}
   catch(e){msg.textContent=e.message||"No se pudo conectar.";msg.className="msg bad"}};
 window.addEventListener("online",()=>{if(token&&(pendIds.size||pendEmp.length))subir()});
@@ -798,8 +908,8 @@ window.addEventListener("online",()=>{if(token&&(pendIds.size||pendEmp.length))s
 const sinCache=u=>u+"?t="+Date.now();
 const leer=(u,def)=>fetch(sinCache(u)).then(r=>r.ok?r.json():def).catch(()=>def);
 Promise.all([leer("data/avisos.json",{avisos:[]}),leer("data/estado.json",{}),leer("data/directorio.json",{centros:[],industria:[],eventos:[]}),
-             leer("data/oportunidades.json",{}),leer("data/rentas.json",{avisos:{}})])
-  .then(([a,e,d,o,r])=>{avisos=a.avisos||[];directorio={centros:d.centros||[],industria:d.industria||[],eventos:d.eventos||[]};_claves=null;oport=o||{};rentas=r&&r.avisos?r:{avisos:{}};renderEstado(e);
+             leer("data/oportunidades.json",{}),leer("data/rentas.json",{avisos:{}}),leer("data/empresas.json",{empresas:{}})])
+  .then(([a,e,d,o,r,em])=>{empresasReg=em&&em.empresas?em:{empresas:{}};setTimeout(avisarToken,1500);avisos=a.avisos||[];directorio={centros:d.centros||[],industria:d.industria||[],eventos:d.eventos||[]};_claves=null;oport=o||{};rentas=r&&r.avisos?r:{avisos:{}};renderEstado(e);
     if(!sel||!avisos.some(x=>x.id===sel&&!x.duplicado_de)){const prim=avisos.find(x=>!x.duplicado_de&&x.afinidad===3)||avisos.find(x=>!x.duplicado_de);sel=prim?prim.id:null}
     render();bajar()});
 </script>

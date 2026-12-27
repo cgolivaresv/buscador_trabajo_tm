@@ -846,8 +846,8 @@
      "titulo": "Quién contrata más",
      "detalle": "Ranking de centros y empresas que más publican avisos de imagenología, con el historial que ya se guarda",
      "grupo": "Datos que ya existen y no se aprovechan",
-     "estado": "elegida",
-     "version": null,
+     "estado": "implementada",
+     "version": "v1.24.0",
      "puntaje": null
     },
     {
@@ -873,8 +873,8 @@
      "titulo": "Renta estimada",
      "detalle": "Si el aviso no publica renta, un rango estimado con avisos parecidos, marcado como estimado",
      "grupo": "Datos que ya existen y no se aprovechan",
-     "estado": "elegida",
-     "version": null,
+     "estado": "implementada",
+     "version": "v1.24.0",
      "puntaje": null
     },
     {
@@ -882,8 +882,8 @@
      "titulo": "Empresa nueva en tu radar",
      "detalle": "Etiqueta cuando una empresa publica por primera vez un aviso de tu perfil",
      "grupo": "Datos que ya existen y no se aprovechan",
-     "estado": "elegida",
-     "version": null,
+     "estado": "implementada",
+     "version": "v1.24.0",
      "puntaje": null
     },
     {
@@ -891,8 +891,8 @@
      "titulo": "Lo que más piden",
      "detalle": "Requisitos más repetidos en las descripciones (cursos, equipos, especialidades), para destacarlos en tu CV",
      "grupo": "Datos que ya existen y no se aprovechan",
-     "estado": "elegida",
-     "version": null,
+     "estado": "implementada",
+     "version": "v1.24.0",
      "puntaje": null
     },
     {
@@ -909,8 +909,8 @@
      "titulo": "Buscador con sinónimos",
      "detalle": "Que la barra de búsqueda entienda RM = resonancia, TC = scanner, TM = tecnólogo médico",
      "grupo": "Lo que molesta hoy",
-     "estado": "elegida",
-     "version": null,
+     "estado": "implementada",
+     "version": "v1.24.0",
      "puntaje": null
     },
     {
@@ -945,8 +945,8 @@
      "titulo": "Visto automático",
      "detalle": "Marcar como visto el aviso que tuviste abierto unos segundos",
      "grupo": "Lo que molesta hoy",
-     "estado": "elegida",
-     "version": null,
+     "estado": "implementada",
+     "version": "v1.24.0",
      "puntaje": null
     },
     {
@@ -1008,8 +1008,8 @@
      "titulo": "Compartir aviso",
      "detalle": "Botón para mandar el aviso por WhatsApp u otra app del teléfono",
      "grupo": "En el teléfono",
-     "estado": "elegida",
-     "version": null,
+     "estado": "implementada",
+     "version": "v1.24.0",
      "puntaje": null
     },
     {
@@ -1098,8 +1098,8 @@
      "titulo": "Ver mi configuración",
      "detalle": "Página de solo lectura con tus palabras clave, zona y exclusiones actuales",
      "grupo": "Lo que se puede quitar o simplificar",
-     "estado": "elegida",
-     "version": null,
+     "estado": "implementada",
+     "version": "v1.24.0",
      "puntaje": null
     },
     {
@@ -1284,8 +1284,8 @@
      "titulo": "Token por vencer",
      "detalle": "Avisar antes de que venza el token de sincronización",
      "grupo": "Seguridad y privacidad",
-     "estado": "elegida",
-     "version": null,
+     "estado": "implementada",
+     "version": "v1.24.0",
      "puntaje": null
     },
     {
@@ -1320,8 +1320,8 @@
      "titulo": "Robots vigilados",
      "detalle": "Avisar si un sitio cambia su robots.txt y deja de permitir la lectura",
      "grupo": "Seguridad y privacidad",
-     "estado": "elegida",
-     "version": null,
+     "estado": "implementada",
+     "version": "v1.24.0",
      "puntaje": null
     },
     {

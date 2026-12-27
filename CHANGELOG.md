@@ -6,6 +6,22 @@ La versión aparece al pie de la página: **Página** es la versión de `docs/in
 - Antigüedad máxima de 48 horas al encontrar un aviso (`antiguedad_maxima_horas`). LinkedIn y Trabajando filtran a 48 h al buscar; Indeed y Google, a su opción más cercana; en todas las fuentes se revisa además la fecha de publicación ("Hace 3 días", "13 de octubre", "2026-10-28"…). Los avisos sin fecha reconocible se admiten.
 - Un aviso admitido no desaparece al cumplir 48 horas: sigue visible mientras esté abierto.
 
+## 1.24.0 · 2026-12-26
+10 ideas de los clasificatorios (tandas 4 y 5).
+
+- **Mercado** (vista nueva):
+  - *Quién contrata más* (91): ranking de las empresas que más avisos publican de tu perfil, últimos 60 días y total, con su fuente y si está en el directorio. Tocar una muestra sus avisos. Se guarda en `empresas.json`, aunque los avisos se borren.
+  - *Lo que más piden* (96): cuántas descripciones mencionan cada área, especialidad de RM, equipo (marca y teslas) y requisito (experiencia, mención, registro de prestadores, protección radiológica, RCP, IAAS, contraste, RIS/PACS, diplomado, inglés, turnos…).
+- **Empresa nueva en tu radar** (95): etiqueta verde en los avisos de empresas que publican por primera vez (por 14 días).
+- **Renta estimada** (94): si el aviso no publica renta, se muestra una estimación con la mediana de avisos del mismo tipo de cargo y región (o de todas las regiones si hay pocos), marcada como estimada y con el rango y la cantidad de avisos usados.
+- **Buscador con sinónimos** (98): la barra entiende RM = resonancia, TC = scanner, TM = tecnólogo médico, RX, eco, mamo, stgo, conce, jefe = jefatura o coordinador, reemplazo = suplencia…; cada palabra puede estar en cualquier orden.
+- **Visto automático** (102): el aviso nuevo que dejas abierto 4 segundos pasa a «Visto». Se apaga en el panel Programa → Jornada → «Visto automático».
+- **Compartir aviso** (109): botón en la tarjeta que abre el menú de compartir del teléfono (WhatsApp, correo…) o copia el enlace en el computador.
+- **Mi configuración** (119, vista nueva): palabras clave, sitios, perfil, exclusiones, zona, ajustes y búsquedas extra que usa hoy el buscador, en solo lectura, con enlace para editar `config.yml`.
+- **Token por vencer** (139): al conectar la sincronización puedes indicar cuándo vence el token (si GitHub lo informa, se toma solo); 10 días antes la página avisa.
+- **Robots vigilados** (143): una vez al día se revisa el robots.txt de cada sitio que se consulta; si deja de permitir alguna de las páginas que usa el buscador, se abre un issue (y se cierra si vuelve a permitirlo).
+- Los nombres de empresa con «&amp;» se corrigen, y las empresas genéricas («Importante empresa de…») no entran al ranking.
+
 ## 1.23.2 · 2026-12-26
 - Descripciones de Laborum y BNE: sus fichas se arman con JavaScript, así que el lector guardaba «You need to enable JavaScript to run this app» o el menú del sitio («Iniciar sesión / Crear cuenta»). Ahora la descripción se toma directo de la búsqueda de cada sitio, que ya trae el texto completo.
 - El lector de fichas descarta textos basura (mensajes de JavaScript o cookies, solo el menú, casi sin palabras) y en cada chequeo limpia los que ya estaban guardados.

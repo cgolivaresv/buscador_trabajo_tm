@@ -17,7 +17,7 @@ from . import __version__
 from .comun import fecha_publicacion, normalizar, sesion
 from . import sitios as _sitios
 from .sitios import LECTORES, LECTORES_EXTRA
-from . import descripcion, extras, marcas, oportunidades, salud, vigilancia
+from . import descripcion, extras, marcas, oportunidades, robots_vigilados, salud, vigilancia
 
 RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / "docs" / "data"
@@ -32,6 +32,8 @@ RENTAS = DATOS / "rentas.json"
 CLAVES = DATOS / "claves.json"
 OPORTUNIDADES = DATOS / "oportunidades.json"
 DIRECTORIO_JSON = DATOS / "directorio.json"
+EMPRESAS = DATOS / "empresas.json"
+ROBOTS = DATOS / "robots.json"
 NOMBRES = {
     "linkedin": "LinkedIn",
     "computrabajo": "Computrabajo",
@@ -84,6 +86,22 @@ def cargar_directorio() -> dict:
     for k in ("centros", "industria", "eventos"):
         d[k] = d.get(k) or []
     return d
+
+
+CLAVES_PUBLICAS = ("palabras_clave", "sin_tildes_en", "sitios", "perfil", "solo_afines", "excluir", "zona_nombre",
+                   "ubicaciones", "ubicaciones_excluir",
+                   "antiguedad_maxima_horas", "dias_retencion", "leer_descripcion", "rss_chiletrabajos_cada_horas")
+
+
+def configuracion_publica(cfg: dict) -> dict:
+    """Lo que la página muestra en «Mi configuración» (solo lectura): lo mismo que dice
+    config.yml, sin las versiones compiladas internas."""
+    out = {k: cfg[k] for k in CLAVES_PUBLICAS if k in cfg}
+    out["vigilar"] = len(cfg.get("vigilar") or [])
+    out["busquedas_extra"] = [{"nombre": g.get("nombre", g.get("id")), "palabras": g.get("palabras", []),
+                               "zona": g.get("zona", True), "sitios": g.get("sitios", []), "cada_horas": g.get("cada_horas", 6)}
+                              for g in (cfg.get("busquedas_extra") or []) if g.get("activo") is not False]
+    return out
 
 
 def paginas_a_vigilar(cfg: dict, directorio: dict, mk: dict) -> list[dict]:
@@ -473,6 +491,13 @@ def main() -> int:
     paginas, acc_vig = vigilancia.revisar(s, paginas_a_vigilar(cfg, directorio, mk), VIGILANCIA, t)
     acciones += acc_vig
     acciones += marcas.seguimiento(mk, RECORDATORIOS, t)
+    usados = {k for k, v in (cfg.get("sitios") or {}).items() if v}
+    for g in grupos:
+        usados.update(g["sitios"])
+    try:
+        acciones += robots_vigilados.revisar(s, sorted(usados), ROBOTS, t)
+    except Exception as e:
+        print(f"Robots vigilados: {type(e).__name__}: {e}")
     if args.acciones:
         Path(args.acciones).write_text(json.dumps(acciones, ensure_ascii=False), encoding="utf-8")
     for a in acciones:
@@ -510,6 +535,7 @@ def main() -> int:
     for d in historial.values():
         extras.etiquetar(d)  # de nuevo, por si la descripción trajo renta o jornada
     extras.acumular_rentas(historial, RENTAS, t)
+    extras.acumular_empresas(historial, EMPRESAS, t)
     try:
         oportunidades.revisar(s, cfg, OPORTUNIDADES, t)
     except Exception as e:
@@ -539,6 +565,7 @@ def main() -> int:
                 "descripciones": res_desc,
                 "rss_chiletrabajos": t if _sitios._RSS_CT.get("avisos") else ultimo_rss,
                 "grupos": estado_grupos,
+                "configuracion": configuracion_publica(cfg),
                 "busquedas_extra": [{"id": g["id"], "nombre": g["nombre"], "descripcion": g.get("descripcion", ""),
                                      "palabras": g["palabras"], "cada_horas": g["cada_horas"]} for g in grupos],
             },

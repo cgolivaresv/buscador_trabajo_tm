@@ -1,2 +1,2 @@
 """Buscador de avisos para Tecnólogo Médico."""
-__version__ = "1.23.2"
+__version__ = "1.24.0"

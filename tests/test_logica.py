@@ -568,3 +568,46 @@ def test_limpiar_basura():
 def test_texto_de_html():
     from buscador.comun import texto_de_html
     assert texto_de_html("<p>Hola&nbsp;mundo</p><ul><li>Uno</li><li>Dos</li></ul>") == "Hola mundo\nUno\nDos"
+
+
+# ------------------------------------------------------------------ v1.24.0
+def test_empresas_nuevas(tmp_path):
+    ruta = tmp_path / "empresas.json"
+    a = {"id": "a", "empresa": "Clínica Uno S.A.", "sitio": "laborum", "encontrado": "2026-12-01T10:00:00+00:00"}
+    extras.acumular_empresas({"a": a}, ruta, "2026-12-01T10:00:00+00:00")
+    assert "empresa_nueva" not in a  # primera corrida: base
+    b = {"id": "b", "empresa": "Centro Dos", "sitio": "bne", "encontrado": "2026-12-05T10:00:00+00:00"}
+    c = {"id": "c", "empresa": "CLINICA UNO", "sitio": "bne", "encontrado": "2026-12-05T10:00:00+00:00"}
+    d = extras.acumular_empresas({"a": a, "b": b, "c": c}, ruta, "2026-12-05T10:00:00+00:00")
+    assert b["empresa_nueva"] == "2026-12-05" and "empresa_nueva" not in c
+    assert sorted(d["empresas"]["clinica uno"]["avisos"]) == ["a", "c"]
+    extras.acumular_empresas({"b": b}, ruta, "2026-12-30T10:00:00+00:00")
+    assert "empresa_nueva" not in b  # pasaron más de 14 días
+    assert extras.clave_empresa("Empresa confidencial") == ""
+    assert extras.clave_empresa("Importante empresa de la salud") == ""
+    d = {"titulo": "TM", "empresa": "Rotter &amp; krauss"}
+    extras.etiquetar(d)
+    assert d["empresa"] == "Rotter & krauss"
+
+
+def test_robots_vigilados(tmp_path, monkeypatch):
+    from buscador import robots_vigilados as rv
+    ruta = tmp_path / "robots.json"
+    txt = {"v": "User-agent: *\nAllow: /\n"}
+    class S:
+        def get(self, u, timeout=0):
+            return R(text=txt["v"])
+    assert rv.revisar(S(), ["computrabajo", "desconocido"], ruta, "2026-12-01T10:00:00+00:00") == []
+    txt["v"] = "User-agent: *\nDisallow: /ofertas-de-trabajo/\n"
+    assert rv.revisar(S(), ["computrabajo"], ruta, "2026-12-01T12:00:00+00:00") == []  # aún no pasan 24 h
+    acc = rv.revisar(S(), ["computrabajo"], ruta, "2026-12-02T12:00:00+00:00")
+    assert acc[0]["accion"] == "abrir" and "Computrabajo" in acc[0]["titulo"]
+    txt["v"] = "User-agent: *\nAllow: /\n"
+    acc = rv.revisar(S(), ["computrabajo"], ruta, "2026-12-03T12:00:00+00:00")
+    assert acc[0]["accion"] == "cerrar"
+
+
+def test_configuracion_publica(cfg):
+    c = m.configuracion_publica(cfg)
+    assert c["palabras_clave"] and "ubicaciones" in c and not any(k.startswith("_") for k in c)
+    assert {g["nombre"] for g in c["busquedas_extra"]} >= {"Otros caminos", "Extranjero"}
