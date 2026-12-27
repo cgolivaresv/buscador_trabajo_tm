@@ -45,6 +45,10 @@ jobs:
 
       - uses: actions/checkout@v4
         if: steps.horario.outputs.correr == '1'
+        with:
+          # La versión más reciente de main (no la del momento en que se lanzó el chequeo):
+          # si otro chequeo guardó datos mientras este esperaba su turno, parte de ellos.
+          ref: main
 
       - uses: actions/setup-python@v5
         if: steps.horario.outputs.correr == '1'
@@ -75,7 +79,8 @@ jobs:
             echo "Sin cambios"
           else
             git commit -m "Avisos: chequeo $(date -u +'%Y-%m-%d %H:%M') UTC"
-            git pull --rebase --autostash
+            # Si otro chequeo guardó datos entretanto, mandan los de este (más recientes).
+            git pull --rebase --autostash -X theirs || { git rebase --abort; git pull --no-rebase -X ours --no-edit; }
             git push
           fi
 

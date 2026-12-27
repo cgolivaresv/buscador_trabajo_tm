@@ -9,6 +9,7 @@ La versión aparece al pie de la página: **Página** es la versión de `docs/in
 ## 1.23.2 · 2026-12-26
 - Descripciones de Laborum y BNE: sus fichas se arman con JavaScript, así que el lector guardaba «You need to enable JavaScript to run this app» o el menú del sitio («Iniciar sesión / Crear cuenta»). Ahora la descripción se toma directo de la búsqueda de cada sitio, que ya trae el texto completo.
 - El lector de fichas descarta textos basura (mensajes de JavaScript o cookies, solo el menú, casi sin palabras) y en cada chequeo limpia los que ya estaban guardados.
+- Chequeos que se cruzan: cada chequeo parte de la versión más reciente del repositorio y, si otro guardó datos entretanto, guarda los suyos sin fallar (antes el segundo fallaba al guardar).
 
 ## 1.23.1 · 2026-12-22
 - Radar de resonadores: ahora usa la API pública de GDELT (noticias de medios chilenos de los últimos 45 días). Google Noticias no permite leer su RSS de forma automática (robots.txt), así que en el primer chequeo de la 1.23.0 el radar quedó vacío. Se registra cuántos titulares revisó (`radar_revisados`) y el filtro acepta más formas de anunciar un equipo nuevo (habilita, pone en marcha, moderniza…). GDELT limita las consultas desde los servidores de GitHub: se hace una sola por ciclo y, si la rechaza, se reintenta en el chequeo siguiente.
