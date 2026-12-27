@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T01:32:20+00:00",
+ "actualizado": "2026-12-27T01:39:20+00:00",
  "avisos": [
   {
    "id": "4a02bc62df376a",
@@ -47,7 +47,7 @@
    "contrato": "Indefinido",
    "cierre": "2027-02-22",
    "encontrado": "2026-12-24T12:17:22+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "region": "Biobío",
@@ -165,13 +165,13 @@
     "tecnólogo médico radiología",
     "tecnologo medico radiologia"
    ],
-   "afinidad": 2,
+   "afinidad": 3,
    "renta": "",
    "jornada": "Jornada completa",
    "contrato": "",
    "cierre": "",
    "encontrado": "2026-12-23T16:17:29+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "region": "Metropolitana",
@@ -180,7 +180,8 @@
    ],
    "categoria": "radiologia",
    "descripcion_intento": "2026-12-23T16:17:29+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n."
+   "descripcion": "Principales responsabilidades: Realizar exámenes de diagnóstico por imágenes, de acuerdo con los protocolos establecidos. Verificar el correcto funcionamiento y las condiciones operativas de los equipos radiológicos. Asegurar la calidad técnica de las imágenes y su adecuado almacenamiento en los sistemas correspondientes (PACS/RIS). Gestionar el flujo de atención de pacientes y el uso adecuado de insumos y medios de contraste. Cumplir con las normas de bioseguridad, protección radiológica y seguridad del paciente. Coordinar la atención con equipos multidisciplinarios y médicos especialistas, según los requerimientos diagnósticos.Requisitos del cargo: Título profesional de Tecnólogo/a Médico con mención en Radiología y Física Médica. Experiencia mínima de 2 a 3 años en servicios de imágenes de mediana o alta complejidad. Experiencia en manejo de equipamiento y tecnología de diagnóstico por imágenes. Inscripción vigente en el Registro Nacional de Prestadores Individuales de Salud. Licencia de Operación de Equipos Generadores de Radiaciones Ionizantes vigente (SEREMI de Salud). Deseable formación o experiencia en Tomografía Computada, Resonancia Magnética o técnicas avanzadas de imagenología. Manejo de sistemas RIS, PACS y ficha clínica electrónica",
+   "prioridad_por_descripcion": true
   },
   {
    "id": "14e305a598f213",
@@ -200,7 +201,7 @@
    "contrato": "",
    "cierre": "",
    "encontrado": "2026-12-23T12:17:36+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "region": "Metropolitana",
@@ -210,7 +211,7 @@
    ],
    "categoria": "radiologia",
    "descripcion_intento": "2026-12-23T12:17:36+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n."
+   "descripcion": "Realizar exámenes imagenológicos en la Unidad de rayos, de acuerdo a las procedimientos técnicos y los protocolos establecidos, a fin de entregar una atención oportuna, segura y de calidad a los pacientes del HMS.REQUISITOS: Titulo profesional de Tecnólogo Médico. Especialidad en Imagenología y Física Médica. 1 año de experiencia relacionada al cargo. Conocimientos técnicos asociados a la especialidad."
   },
   {
    "id": "6529bb1ec2d1fd",
@@ -293,7 +294,7 @@
    "contrato": "",
    "cierre": "2027-02-20",
    "encontrado": "2026-12-22T20:17:36+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-22T20:17:36+00:00",
@@ -325,7 +326,7 @@
    "contrato": "",
    "cierre": "2027-03-07",
    "encontrado": "2026-12-22T16:17:22+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-22T16:17:22+00:00",
@@ -356,7 +357,7 @@
    "contrato": "",
    "cierre": "2027-02-20",
    "encontrado": "2026-12-22T14:17:30+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-22T14:17:30+00:00",
@@ -412,7 +413,7 @@
    "contrato": "",
    "cierre": "2027-03-06",
    "encontrado": "2026-12-22T00:17:30+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-22T00:17:30+00:00",
@@ -441,11 +442,11 @@
    "contrato": "Reemplazo",
    "cierre": "",
    "encontrado": "2026-12-21T22:17:33+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-21T22:17:33+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "TM Para imagenología.🎯 ¿Cuál será tu propósito?Contribuir a una atención técnica en el Servicio de imagenología, apoyando al equipo clínico y el bienestar de los pacientes.🔎 ¿Qué buscamos? Título de Tecnologo médico Al menos 1 año de experiencia. Curso de RCP básico, IAAS de 80 horas y certificado de vacunación contra Hepatitis B con 3 dosis. Manejo computacional a nivel usuario y conocimientos de cuidados de urgencia, registros clínicos y bioseguridad. Trabajo en equipo, vocación de servicio y capacidad para mantener la calma en situaciones de alta demanda.🕐 Jornada y lugar de trabajoTens para reemplazos.Buscamos personas comprometidas con el bienestar del paciente, la colaboración y la calidad de la atención.",
    "region": "Los Lagos",
    "jornada_tipo": [
     "reemplazo",
@@ -471,7 +472,7 @@
    "contrato": "Indefinido",
    "cierre": "2027-02-19",
    "encontrado": "2026-12-21T14:17:22+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-21T14:17:22+00:00",
@@ -502,11 +503,11 @@
    "contrato": "",
    "cierre": "",
    "encontrado": "2026-12-21T12:17:28+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-21T12:17:28+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "Tecnólogo Médico EcografistaResumen del PuestoBuscamos un Tecnólogo Médico Ecografista con experiencia en la realización de prestaciones generales y musculoesqueléticas. El profesional se integrará a un equipo dinámico y colaborativo, contribuyendo en el diagnóstico por imágenes.Responsabilidades Realizar ecografías generales y musculoesqueléticas con precisión y profesionalismo. Interpretar y documentar los hallazgos de los estudios ecográficos. Colaborar con otros profesionales de la salud para optimizar la atención al paciente. Asegurar el correcto funcionamiento y mantenimiento del equipamiento ecográfico.Requisitos Título de Tecnólogo Médico con especialidad en Imagenología. Experiencia comprobable en ecografía general y musculoesquelética. Habilidades interpersonales y de comunicación para interactuar con pacientes y colegas. Capacidad para trabajar de forma autónoma y en equipo. Orientación al detalle y rigurosidad en la ejecución de procedimientos.",
    "region": "Metropolitana",
    "jornada_tipo": [
     "completa"
@@ -566,7 +567,7 @@
    "contrato": "Reemplazo",
    "cierre": "2027-03-03",
    "encontrado": "2026-12-18T20:17:42+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-18T20:17:42+00:00",
@@ -591,23 +592,24 @@
     "tecnólogo médico",
     "tecnologo medico"
    ],
-   "afinidad": 2,
+   "afinidad": 3,
    "renta": "",
    "jornada": "Jornada completa",
    "contrato": "Reemplazo",
    "cierre": "",
    "encontrado": "2026-12-18T20:17:42+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-18T20:17:42+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "Nos encontramos en búsqueda de un/a Tecnólogo Médico con mención en Imagenología y Física Médica (o Radiología y Física Médica) para integrarse a nuestro equipo y ejecutar exámenes diagnósticos con altos estándares de calidad técnica, protección radiológica y trato humanizado hacia los pacientes.Principales funciones Realizar exámenes imagenológicos según indicación médica y protocolos del servicio (Rayos X, Escáner/TAC, Resonancia Magnética, Mamografía, Densitometría, según corresponda). Evaluar la calidad diagnóstica de las imágenes obtenidas y gestionar su correcto envío a sistema para informe médico. Aplicar estrictamente las normas de protección radiológica y seguridad del paciente (incluyendo evaluación de contraindicaciones en RM y uso seguro de medios de contraste). Verificar el correcto funcionamiento diario de los equipos, realizando controles de calidad básicos y reportando fallas oportunamente. Coordinar el flujo de atención junto al equipo de TENS, recepción y médicos radiólogos. Registrar oportunamente las prestaciones e insumos utilizados en el sistema clínico.Requisitos Título de Tecnólogo Médico con mención en Imagenología y Física Médica (o equivalente) de institución reconocida por el Estado. Registro vigente en la Superintendencia de Salud (SIS). Licencia de operación de equipos de rayos X / radiaciones ionizantes vigente (o en trámite, según requerimiento del centro). Deseable experiencia previa de al menos 1 año. Disponibilidad para trabajar en jornada cuarto turno.¡Te esperamos!",
    "region": "Metropolitana",
    "jornada_tipo": [
     "reemplazo",
     "completa"
    ],
-   "categoria": "otros"
+   "categoria": "otros",
+   "prioridad_por_descripcion": true
   },
   {
    "id": "6ef735f2aa4938",
@@ -686,11 +688,11 @@
    "contrato": "",
    "cierre": "",
    "encontrado": "2026-12-18T00:17:30+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-18T00:17:30+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "¡BUSCAMOS TECNÓLOGO/A MÉDICO!Mención en Oftalmología en RancaguaEstamos en búsqueda de un/a Tecnólogo/a Médico con mención en Oftalmología para integrarse a nuestro equipo de profesionales en San Fernando.Buscamos personas comprometidas con la salud visual, orientadas a entregar una atención de calidad y con vocación de servicio hacia nuestros pacientes.¿Cuál será tu principal desafío?Realizar evaluaciones y exámenes visuales, entregar orientación y asesoría profesional a los pacientes, contribuyendo al cuidado de su salud visual y al cumplimiento de los estándares de calidad de la compañía.Principales funciones: Realizar evaluaciones y exámenes visuales de acuerdo con las necesidades de los pacientes. Efectuar procedimientos de evaluación y diagnóstico dentro de su ámbito de competencia profesional. Orientar y entregar recomendaciones relacionadas con la salud visual. Derivar a otros profesionales cuando corresponda. Mantener registros clínicos y documentación de las atenciones realizadas. Velar por el cumplimiento de los protocolos y estándares de atención. Brindar una atención cercana, oportuna y de calidad a los pacientes.¿Qué buscamos? Título profesional de Tecnólogo/a Médico con mención en Oftalmología. Registro vigente en la Superintendencia de Salud. Experiencia en atención de pacientes (deseable). Orientación al servicio y buenas habilidades comunicacionales. Responsabilidad, compromiso y capacidad de trabajo en equipo.¿Qué ofrecemos? Integrarte a una empresa con trayectoria en el rubro óptico. Estabilidad laboral. Desarrollo profesional. Ser parte de un equipo comprometido con la salud visual y la atención de calidad.¡Si tienes vocación por la salud visual y quieres ser parte de nuestro equipo, te invitamos a postular!Lugar de trabajo: RancaguaPerfil deseadoRe",
    "region": "O'Higgins",
    "jornada_tipo": [
     "completa"
@@ -721,12 +723,12 @@
    "vigencia": "sin_ver",
    "dias_sin_ver": 9,
    "descripcion_intento": "2026-12-15T22:17:24+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
    "region": "Ñuble",
    "jornada_tipo": [
     "completa"
    ],
-   "categoria": "imagenologia"
+   "categoria": "imagenologia",
+   "descripcion_error": "la ficha se arma con JavaScript y no trae texto legible"
   },
   {
    "id": "64cc7a12b7477d",
@@ -746,7 +748,7 @@
    "contrato": "",
    "cierre": "2027-02-28",
    "encontrado": "2026-12-15T16:17:33+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-15T16:17:33+00:00",
@@ -773,7 +775,7 @@
    "contrato": "",
    "cierre": "2027-02-27",
    "encontrado": "2026-12-14T16:17:23+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-14T16:17:23+00:00",
@@ -800,14 +802,16 @@
    "contrato": "",
    "cierre": "",
    "encontrado": "2026-12-14T12:17:20+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-14T12:17:20+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "Clínica INDISA Providencia se encuentra en búsqueda de Tecnólogo Médico en Hemodinamia.¿Que necesitas para postular?: Poseer título Tecnólogo Médico reconocido y otorgado por Universidades Chilenas y en caso de título otorgado en otro país, reconocido por el Ministerio de Relaciones exteriores, para el ejercicio libre de su profesión en Chile. (En ambos casos debe contar con su registro SIS) Al menos 2 años de experiencia en servicios de Hemodinamia y Pabellón Central. Contar con carnet de vacunación contra hepatitis B (3 dosis)Condiciones laborales: 40 horas semanales. Turno rotativo.Beneficios: Alimentación UniformeRecuerde responder las preguntas que vienen a continuación y mantener su CV actualizado. ¡Gracias por postular a Clínica Indisa!",
    "region": "Metropolitana",
    "jornada_tipo": [
-    "completa"
+    "completa",
+    "turnos",
+    "part_time"
    ],
    "categoria": "otros"
   },
@@ -831,7 +835,7 @@
    "contrato": "Reemplazo",
    "cierre": "2027-02-10",
    "encontrado": "2026-12-12T20:17:28+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-12T20:17:28+00:00",
@@ -892,7 +896,7 @@
    "contrato": "Reemplazo",
    "cierre": "2027-02-24",
    "encontrado": "2026-12-12T12:17:20+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-12T12:17:20+00:00",
@@ -1009,11 +1013,11 @@
    "contrato": "",
    "cierre": "",
    "encontrado": "2026-12-11T15:28:02+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-11T15:28:02+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "Practicante Técnico-Comercial en Terreno - DiagnósticoResumen del PuestoEstamos en la búsqueda de un/a Practicante Técnico-Comercial en Terreno para integrarse a nuestro equipo en el área de Diagnóstico, abarcando Salud Humana y Veterinaria. Esta es una excelente oportunidad para estudiantes en práctica o recién egresados/as de carreras afines a Tecnología Médica, que busquen desarrollar sus habilidades en un entorno dinámico y con proyección.Responsabilidades Principales Gestión Comercial y de Terreno: Visitar centros de salud y veterinarias para la promoción y venta de equipos, reactivos y kits de diagnóstico. Demostraciones y Capacitación: Realizar pruebas operativas de analizadores, asistir en la puesta en marcha, calibración básica y control de calidad, brindando soporte inicial. Administración y Postventa: Elaborar cotizaciones, procesar pedidos y trabajar en la fidelización de clientes para asegurar la continuidad del negocio.Requisitos del Puesto Ser estudiante en práctica o recién egresado/a de Tecnología Médica o carreras afines. Contar con movilización propia y licencia de conducir vigente (requisito excluyente). Demostrar un perfil comercial, ser proactivo/a y poseer habilidades pedagógicas. Manejo de herramientas de Office y conocimientos básicos en equipos/reactivos de diagnóstico (Hematología, Química Clínica, POC, Coagulación).Ofrecemos Asignación económica por concepto de práctica. Capacitación continua en productos y técnicas. Oportunidad de desarrollo profesional y posible incorporación según desempeño.",
    "region": "Metropolitana",
    "jornada_tipo": [
     "completa"
@@ -1038,11 +1042,11 @@
    "contrato": "",
    "cierre": "",
    "encontrado": "2026-12-11T15:28:02+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-11T15:28:02+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "Importante Laboratorio Clínico, nos encontramos en búsqueda de Tecnólogo Médico con conocimientos en control de calidad analiítca, para incorporarse a nuestro equipo de trabajo.Buscamos un profesional responsable, proactivo, organizado y comprometido con el cumplimiento de los protocolos y estándares de calidad del laboratorio.Principales funciones: Conocimientos en calidad analítica, control interno. Ejecutar procedimientos y técnicas, de acuerdo con los protocolos establecidos. Preparar reactivos, materiales y muestras necesarios para los procedimientos analíticos. Operar y mantener adecuadamente los equipos e instrumentos del área. Registrar y documentar correctamente los resultados y procedimientos realizados. Cumplir con las normas de bioseguridad, protocolos internos y procedimientos del Sistema de Gestión de la Calidad. Realizar controles de calidad y comunicar oportunamente cualquier resultado, desviación o problema detectado a su jefatura. Mantener el orden, limpieza y correcta disposición de materiales y residuos del área. Colaborar con otras funciones relacionadas con el área que sean asignadas por su jefatura.Requisitos Título profesional de Tecnólogo/a Médico/a. Conocimientos en calidad analítica Inscripción vigente en la Superintendencia de Salud (SIS). Vacuna contra Hepatitis B al día. Disponibilidad para trabajar en equipo y cumplir protocolos establecidos.",
    "region": "Metropolitana",
    "jornada_tipo": [
     "completa"
@@ -1069,11 +1073,11 @@
    "contrato": "",
    "cierre": "",
    "encontrado": "2026-12-07T23:50:01+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-07T23:50:01+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "Oferta Laboral | Tecnólogo/a Médico/a de ImagenologíaInstitución privada del sector salud requiere incorporar a su equipo un/a Tecnólogo/a Médico/a con mención en Radiología y Física Médica, para desempeñarse en el Servicio de Imagenología.La búsqueda está orientada a profesionales con conocimientos técnicos sólidos, compromiso con la seguridad del paciente y experiencia en la ejecución de procedimientos imagenológicos, asegurando estándares de calidad diagnóstica y protección radiológica.Principales responsabilidades: Ejecutar exámenes y procedimientos imagenológicos conforme a indicaciones médicas, protocolos clínicos y estándares de calidad establecidos. Preparar, evaluar y posicionar adecuadamente a los pacientes, verificando las condiciones necesarias para realizar los procedimientos de manera segura. Operar equipos de imagenología, aplicando técnicas de adquisición, parámetros radiológicos y controles de calidad para obtener imágenes diagnósticas adecuadas. Aplicar protocolos de protección radiológica, control de dosis y bioseguridad, resguardando la seguridad de pacientes y personal de salud. Colaborar con Médicos Radiólogos, TENS y otros profesionales en la ejecución y coordinación de procedimientos diagnósticos. Orientar y apoyar técnicamente al personal paramédico, promoviendo el cumplimiento de buenas prácticas y procedimientos del servicio. Participar en la organización de exámenes, control de insumos, registros clínicos y actividades de mejora continua.Requisitos: Título profesional de Tecnólogo/a Médico/a con mención en Radiología y Física Médica. Experiencia de 1 a 3 años en servicios de Imagenología. Conocimientos sólidos en radiología convencional, técnicas de adquisición de imágenes y control de calidad. Deseable experiencia en tomografía computarizada",
    "region": "Los Lagos",
    "jornada_tipo": [
     "completa"
@@ -1190,7 +1194,7 @@
    "contrato": "Reemplazo",
    "cierre": "2027-01-30",
    "encontrado": "2026-12-01T19:15:26+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-01T19:15:26+00:00",
@@ -1224,7 +1228,7 @@
    "contrato": "",
    "cierre": "2027-01-30",
    "encontrado": "2026-12-01T19:15:26+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-01T19:15:26+00:00",
@@ -1254,7 +1258,7 @@
    "contrato": "",
    "cierre": "2027-01-29",
    "encontrado": "2026-12-01T19:15:26+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-12-01T19:15:26+00:00",
@@ -1286,7 +1290,7 @@
    "contrato": "Reemplazo",
    "cierre": "2027-01-26",
    "encontrado": "2026-11-28T18:15:24+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-28T18:15:24+00:00",
@@ -1320,7 +1324,7 @@
    "contrato": "",
    "cierre": "2027-01-26",
    "encontrado": "2026-11-27T19:28:12+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-27T19:28:12+00:00",
@@ -1347,11 +1351,11 @@
    "contrato": "",
    "cierre": "",
    "encontrado": "2026-11-27T19:28:12+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-27T19:28:12+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "Empresa del rubro salud busca incorporar a su equipo un/a Coordinador/a Transversal de Preanalítica, quien será responsable de liderar y estandarizar los procesos preanalíticos de una red de laboratorios, velando por la calidad, cumplimiento normativo y continuidad operacional.Principales funciones: Coordinar y supervisar procesos preanalíticos a nivel transversal. Realizar auditorías, análisis de indicadores y seguimiento de planes de mejora. Actuar como referente técnico en materias de preanalítica. Gestionar la implementación de nuevos servicios, convenios y puntos de atención. Asegurar el cumplimiento de estándares de calidad, bioseguridad y seguridad del paciente.Requisitos: Título de Tecnólogo/a Médico/a mención Laboratorio Clínico, Hematología y Banco de Sangre. Mínimo 3 años de experiencia clínica. Al menos 1 año de experiencia en supervisión y/o auditorías. Disponibilidad para desplazarse entre sedes en Santiago y regiones.Buscamos personas con liderazgo, orientación a la calidad, capacidad de análisis y trabajo colaborativo.",
    "region": "Metropolitana",
    "jornada_tipo": [
     "completa"
@@ -1370,23 +1374,24 @@
     "tecnólogo médico",
     "tecnologo medico"
    ],
-   "afinidad": 2,
+   "afinidad": 3,
    "renta": "",
    "jornada": "Jornada completa",
    "contrato": "Reemplazo",
    "cierre": "",
    "encontrado": "2026-11-26T19:37:07+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-26T19:37:07+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "Tecnólogo Médico - ImagenologíaResumen del PuestoBuscamos un Tecnólogo Médico con especialización en Imagenología para unirse a un equipo enfocado en la excelencia diagnóstica y la atención de calidad. El candidato ideal será un profesional comprometido con los más altos estándares y con una sólida vocación de servicio.Responsabilidades Principales Realizar exámenes diagnósticos siguiendo protocolos establecidos. Preparar y orientar a los pacientes antes de los procedimientos. Asegurar la calidad técnica de las imágenes obtenidas. Supervisar el correcto funcionamiento y mantenimiento de los equipos de diagnóstico. Cumplir con las normativas de seguridad, calidad y protección radiológica vigentes. Gestionar y mantener registros clínicos y administrativos relacionados con la atención al paciente.Requisitos del Puesto Título profesional de Tecnólogo Médico con mención en Imagenología y Física Médica. Registro profesional vigente. Experiencia mínima de 1 año en operación de equipos de Resonancia Magnética (deseable). Conocimiento de protocolos de imagenología y normativas de seguridad en resonancia. Sólida orientación al paciente. Capacidad demostrada para el trabajo en equipo y alta responsabilidad.",
    "region": "Valparaíso",
    "jornada_tipo": [
     "reemplazo",
     "completa"
    ],
-   "categoria": "otros"
+   "categoria": "otros",
+   "prioridad_por_descripcion": true
   },
   {
    "id": "0101a3df303b01",
@@ -1408,7 +1413,7 @@
    "contrato": "Reemplazo",
    "cierre": "2027-01-24",
    "encontrado": "2026-11-25T19:56:36+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-25T19:56:36+00:00",
@@ -1530,23 +1535,24 @@
     "tecnólogo médico radiología",
     "tecnologo medico radiologia"
    ],
-   "afinidad": 2,
+   "afinidad": 3,
    "renta": "",
    "jornada": "Part time",
    "contrato": "Honorarios",
    "cierre": "",
    "encontrado": "2026-11-24T20:39:29+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-24T20:39:29+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "Importante empresa en el rubro de la salud busca a Tecnólogo Médico en Imagenología / Radiología a honorarios con experiencia mínima de 1 año.Las principales responsabilidades: Responsable de proporcionar atención de óptima calidad y seguridad a los pacientes que se realizan exámenes de radiología general, resonancia magnética, scanner, densitometría y mamografía con fines diagnósticos, preventivos y de control, en conformidad a los protocolos vigentes de la empresa.Nuestra empresa se caracteriza por brindar un grato ambiente laboral, constante capacitación y múltiples beneficios, los cuales serán informados en la entrevista.Requisitos: Debe estar Inscrito(a) en la Superintendencia como Tecnólogo Médico en Imagenología/Radiología. Experiencia comprobable de 1 año en resonancia magnetica Contar con Licencia de Operador vigente. Carnet de Vacunas contra la Hepatitis B.Si estás interesado/a en participar, responde las siguientes preguntas.",
    "region": "Metropolitana",
    "jornada_tipo": [
     "part_time",
     "honorarios"
    ],
-   "categoria": "radiologia"
+   "categoria": "radiologia",
+   "prioridad_por_descripcion": true
   },
   {
    "id": "88ec4ce3aac552",
@@ -1568,11 +1574,11 @@
    "contrato": "Reemplazo",
    "cierre": "",
    "encontrado": "2026-11-24T20:39:29+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-24T20:39:29+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "Importante institución privada de salud en Santiago se encuentra en búsqueda de Tecnólogo Médico en Imagenología para desempeñarse en el área de Resonancia Magnética, por reemplazo de vacaciones durante el Programa de Verano.Requisitos: Título profesional de Tecnólogo Médico con mención en Imagenología y Física Médica. Registro vigente en la Superintendencia de Salud. Experiencia comprobable en Resonancia Magnética. Experiencia en atención y realización de exámenes a pacientes hospitalizados. Manejo de pacientes de distinta complejidad y coordinación con unidades clínicas. Carnet de vacunación contra Hepatitis B al día. Disponibilidad para trabajar durante el Programa de Verano.Se ofrece: Contrato directo con la institución. Casino de alimentación. Bus de acercamiento. Uniforme. Integrarse a un equipo profesional y de alta exigencia.Si buscas integrarte a una institución de salud reconocida y desarrollarte en un ambiente orientado a la excelencia y calidad en la atención de pacientes, te invitamos a postular.",
    "region": "Metropolitana",
    "jornada_tipo": [
     "reemplazo",
@@ -1823,7 +1829,7 @@
    "contrato": "",
    "cierre": "2027-01-17",
    "encontrado": "2026-11-19T20:14:28+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-19T20:14:28+00:00",
@@ -1858,7 +1864,7 @@
    "contrato": "",
    "cierre": "2027-01-18",
    "encontrado": "2026-11-19T15:06:47+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-19T15:06:47+00:00",
@@ -1891,11 +1897,11 @@
    "contrato": "",
    "cierre": "",
    "encontrado": "2026-11-19T15:06:47+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-19T15:06:47+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "Tecnólogo/a Médico/a Senior – Resonancia MagnéticaImportante institución del sector salud se encuentra en búsqueda de un/a Tecnólogo/a Médico/a con mención en Radiología y Física Médica, con experiencia en Resonancia Magnética, para integrarse a su equipo de Imágenes. Será responsable de ejecutar procedimientos de Resonancia Magnética y gestionar de manera autónoma la operación de dos resonadores y sus respectivas agendas, asegurando el cumplimiento de los estándares técnicos, protocolos de seguridad y calidad de atención al paciente.Principales funciones: Ejecutar exámenes de Resonancia Magnética, de acuerdo con las indicaciones médicas y protocolos establecidos. Gestionar y coordinar las agendas de ambos resonadores, optimizando los tiempos y flujos de atención. Manejar de forma autónoma los equipos, seleccionando y ajustando los protocolos y parámetros técnicos según cada examen. Verificar antecedentes del paciente, órdenes médicas, encuestas de seguridad y consentimientos informados. Evaluar contraindicaciones para la realización de exámenes, identificando riesgos asociados a implantes, dispositivos médicos y objetos metálicos. Realizar posicionamiento del paciente, selección de bobinas y administración de medios de contraste cuando corresponda. Asegurar la calidad técnica de las imágenes mediante su adquisición y postprocesamiento. Identificar y gestionar hallazgos críticos y posibles reacciones adversas, según protocolos institucionales. Mantener coordinación con médicos radiólogos y el equipo de salud, velando por la continuidad del proceso de atención. Cumplir con los protocolos institucionales, normativa vigente y Ley 20.584 sobre Derechos y Deberes de los Pacientes.Requisitos excluyentes: Título profesional universitario de Tecnólogo/a Médico/a con mención en ",
    "region": "Metropolitana",
    "jornada_tipo": [
     "completa"
@@ -1924,7 +1930,7 @@
    "contrato": "",
    "cierre": "2027-02-02",
    "encontrado": "2026-11-19T13:28:07+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-19T13:28:07+00:00",
@@ -1984,7 +1990,7 @@
    "contrato": "Reemplazo",
    "cierre": "2027-01-17",
    "encontrado": "2026-11-19T01:24:39+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-19T01:24:39+00:00",
@@ -2277,7 +2283,7 @@
    "contrato": "",
    "cierre": "2027-01-30",
    "encontrado": "2026-11-17T21:04:28+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-17T21:04:28+00:00",
@@ -2308,7 +2314,7 @@
    "contrato": "",
    "cierre": "2027-01-31",
    "encontrado": "2026-11-17T16:05:01+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-17T16:05:01+00:00",
@@ -2337,11 +2343,11 @@
    "contrato": "",
    "cierre": "",
    "encontrado": "2026-11-17T16:05:01+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-17T16:05:01+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "Empresa del área de saludIntersalud ubicado en Rancagua, requiere incorporar a un/a Tecnólogo/a Médica para cobertura de vacaciones.El objetivo del cargo consiste realizar exámenes del servicio de imagenologia de la institución contribuyendo con el diagnóstico clínico oportuno del paciente.Algunas tareas del rol son:Realizar la calibración diaria de los equipos del servicio.Realizar mamografías, densitometrías óseas y radiografías de los pacientes citados.Analizar si el paciente presenta patologías críticas para determinar los procesos por los cuales debe ser sometido.Realizar el envió de los exámenes radiológicos a la plataforma de informes médicos.Entre otros.En el marco de la Ley 21.015 sobre inclusión laboral, todos los procesos de selección de nuestra institución están abiertos a la postulación de personas en situación de discapacidad. Esta oferta es flexible a realizar ajustes en el puesto de trabajo. Requisitos:Título Profesional Tecnólogo médico con mención Imagenologia y física médica.Curso aprobado de protección radiológica.Licencia de operaciones de radiaciones ionizantes vigente.1 año de experiencia en la realización de exámenes imagenologicos (mamografía, radiografías, densitometría ósea.Carnet de vacunas HB.",
    "region": "O'Higgins",
    "jornada_tipo": [
     "completa"
@@ -2368,7 +2374,7 @@
    "contrato": "Reemplazo",
    "cierre": "2027-01-16",
    "encontrado": "2026-11-17T13:20:35+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-17T13:20:35+00:00",
@@ -2437,7 +2443,6 @@
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-14T16:50:48+00:00",
-   "descripcion": "Iniciar sesión\nCrear cuenta\nInicio\n/\nOfertas",
    "region": "Maule",
    "jornada_tipo": [
     "part_time"
@@ -2446,7 +2451,8 @@
    "renta_monto": [
     610001,
     760000
-   ]
+   ],
+   "descripcion_error": "la ficha se arma con JavaScript y no trae texto legible"
   },
   {
    "id": "83b30fdbdffdd2",
@@ -2470,7 +2476,6 @@
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-14T16:50:48+00:00",
-   "descripcion": "Iniciar sesión\nCrear cuenta\nInicio\n/\nOfertas",
    "region": "Maule",
    "jornada_tipo": [
     "part_time"
@@ -2479,7 +2484,8 @@
    "renta_monto": [
     610001,
     760000
-   ]
+   ],
+   "descripcion_error": "la ficha se arma con JavaScript y no trae texto legible"
   },
   {
    "id": "27eb0594614a9e",
@@ -2503,7 +2509,7 @@
    "contrato": "",
    "cierre": "2027-01-27",
    "encontrado": "2026-11-13T17:02:34+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-13T17:02:34+00:00",
@@ -2596,7 +2602,7 @@
    "contrato": "",
    "cierre": "2027-01-12",
    "encontrado": "2026-11-13T14:58:31+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-13T14:58:31+00:00",
@@ -2684,12 +2690,12 @@
    "vigencia": "sin_ver",
    "dias_sin_ver": 12,
    "descripcion_intento": "2026-11-13T11:09:25+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
    "region": "Metropolitana",
    "jornada_tipo": [
     "completa"
    ],
-   "categoria": "otros"
+   "categoria": "otros",
+   "descripcion_error": "la ficha se arma con JavaScript y no trae texto legible"
   },
   {
    "id": "5f278651448a53",
@@ -2711,7 +2717,7 @@
    "contrato": "",
    "cierre": "2027-01-26",
    "encontrado": "2026-11-12T20:02:07+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-12T20:02:07+00:00",
@@ -2743,7 +2749,7 @@
    "contrato": "",
    "cierre": "2027-01-11",
    "encontrado": "2026-11-12T20:02:07+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-12T20:02:07+00:00",
@@ -2777,7 +2783,6 @@
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-11T01:15:18+00:00",
-   "descripcion": "Iniciar sesión\nCrear cuenta\nInicio\n/\nOfertas",
    "region": "Metropolitana",
    "jornada_tipo": [
     "completa"
@@ -2786,7 +2791,8 @@
    "renta_monto": [
     1060001,
     1210000
-   ]
+   ],
+   "descripcion_error": "la ficha se arma con JavaScript y no trae texto legible"
   },
   {
    "id": "bf8744dabb905d",
@@ -2929,7 +2935,7 @@
    "contrato": "Indefinido",
    "cierre": "2027-01-23",
    "encontrado": "2026-11-09T20:02:02+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-09T20:02:02+00:00",
@@ -3116,7 +3122,6 @@
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-03T11:01:52+00:00",
-   "descripcion": "Iniciar sesión\nCrear cuenta\nInicio\n/\nOfertas",
    "region": "Metropolitana",
    "jornada_tipo": [
     "honorarios"
@@ -3125,7 +3130,8 @@
    "renta_monto": [
     760001,
     910000
-   ]
+   ],
+   "descripcion_error": "la ficha se arma con JavaScript y no trae texto legible"
   },
   {
    "id": "599f7f66961a5f",
@@ -3180,13 +3186,13 @@
    "vigencia": "sin_ver",
    "dias_sin_ver": 33,
    "descripcion_intento": "2026-11-02T13:18:20+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
    "region": "Metropolitana",
    "jornada_tipo": [
     "reemplazo",
     "completa"
    ],
-   "categoria": "resonancia"
+   "categoria": "resonancia",
+   "descripcion_error": "la ficha se arma con JavaScript y no trae texto legible"
   },
   {
    "id": "d4fc786e91bd6d",
@@ -3270,7 +3276,7 @@
    "contrato": "",
    "cierre": "2027-01-11",
    "encontrado": "2026-10-31T01:07:55+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-01T10:48:25+00:00",
@@ -3297,11 +3303,11 @@
    "contrato": "Reemplazo",
    "cierre": "",
    "encontrado": "2026-10-31T01:07:55+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-01T10:48:25+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "Importante institución privada de salud en Santiago se encuentra en búsqueda de un/a Tecnólogo/a Médico por reemplazo de vacaciones para integrarse al equipo de Cineangiografía, contribuyendo al desarrollo de procedimientos diagnósticos y terapéuticos de alta complejidad, resguardando la calidad de la atención y la seguridad de los pacientes hospitalizados.Funciones principales: Participar en las actividades clínicas y operativas propias de la unidad, colaborando con el equipo de salud en la atención de pacientes. Apoyar la ejecución de procedimientos de acuerdo con los protocolos y estándares establecidos por la institución. Operar y supervisar el correcto funcionamiento de los equipos e insumos utilizados en la unidad. Preparar y asistir a pacientes durante las distintas etapas del proceso asistencial. Mantener registros, documentación y controles asociados a los procedimientos realizados. Velar por el adecuado uso y cuidado del equipamiento clínico, contribuyendo a la continuidad operativa de la unidad. Colaborar con el equipo multidisciplinario para garantizar una atención segura, eficiente y oportuna. Cumplir con las normativas institucionales de calidad, seguridad del paciente, bioseguridad y prevención y control de infecciones.Requisitos: Título profesional de Tecnólogo/a Médico. Registro vigente en la Superintendencia de Salud. Experiencia en unidades de Hemodinamia, Cineangiografía o Cardiología Intervencional. Experiencia en apoyo de procedimientos cardiovasculares invasivos y/o intervencionales. Conocimientos en protocolos de calidad y seguridad del paciente. Capacidad de trabajo en equipo y orientación al servicio. Carnet de vacunación contra Hepatitis B al día.Beneficios: Contrato directo con la institución. Casino de alimentación. Buses de acercamiento. Un",
    "region": "Metropolitana",
    "jornada_tipo": [
     "reemplazo",
@@ -3327,11 +3333,11 @@
    "contrato": "Reemplazo",
    "cierre": "",
    "encontrado": "2026-10-31T01:07:55+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-01T10:48:25+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "Importante institución privada de salud en Santiago se encuentra en búsqueda de un/a Tecnólogo/a Médico para integrarse a la unidad de Exámenes Respiratorios Ambulatorios, por reemplazo durante su Programa de Verano. Buscamos profesionales comprometidos con la excelencia clínica y la calidad en la atención de pacientes, contribuyendo al diagnóstico y seguimiento de patologías respiratorias mediante la realización de procedimientos especializados.Funciones principales: Realizar exámenes de función pulmonar, incluyendo espirometría basal y con broncodilatador. Ejecutar test de caminata de 6 minutos y pruebas de capacidad de difusión de monóxido de carbono (DLCO). Realizar pruebas de volúmenes pulmonares, según los procedimientos y protocolos de la unidad. Preparar y orientar a los pacientes antes de los exámenes, entregando indicaciones para su correcta realización. Verificar el funcionamiento y las condiciones de los equipos utilizados en los procedimientos. Registrar los resultados y mantener la documentación correspondiente actualizada. Cumplir con los protocolos de calidad, bioseguridad y seguridad del paciente.Requisitos: Título profesional de Tecnólogo/a Médico. Registro vigente en la Superintendencia de Salud. Experiencia en laboratorio broncopulmonar, exámenes respiratorios o funciones afines. Deseable experiencia en realización e interpretación básica de exámenes de función pulmonar. Conocimientos en protocolos de calidad, bioseguridad y seguridad del paciente. Carnet de vacunación contra Hepatitis B al día. Disponibilidad para desempeñarse en jornada diurna.Beneficios: Contrato directo con la institución. Jornada diurna. Buses de acercamiento. Uniforme institucional. Casino de alimentación.Si te interesa formar parte de una institución reconocida por su excelenc",
    "region": "Metropolitana",
    "jornada_tipo": [
     "reemplazo",
@@ -3395,7 +3401,7 @@
    "contrato": "",
    "cierre": "2026-12-25",
    "encontrado": "2026-10-29T19:56:48+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "cerrado",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-01T10:48:25+00:00",
@@ -3528,11 +3534,11 @@
    "contrato": "",
    "cierre": "",
    "encontrado": "2026-10-29T19:56:48+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-01T10:48:25+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "Centro medico en Santiago centro esta buscando tecnologo medico con mención en imagenología y experiencia comprobada en equipos de Resonancia Magnetica, para sumarse a nuestro equipo clinico. Resonancia Magnética ScannerInformacion general y requisitos Titulo universitario de Tecnólogo Médico Jornada Laboral de 42 horas Centro medico funciona del Lunes a Viernes de 8:00 a 18:00 y Sabado de 8:00 a 13:00 Registro en la Superintendencia de Salud Experiencia minima de 2 años realizando exámenes de Resonancia Magnetica. Vocación de servicio, empatia y excelentes habilidades de comunicación interpersonal.",
    "region": "Metropolitana",
    "jornada_tipo": [
     "completa"
@@ -3559,11 +3565,11 @@
    "contrato": "",
    "cierre": "",
    "encontrado": "2026-10-29T19:56:48+00:00",
-   "visto_ultima_vez": "2026-12-27T01:32:20+00:00",
+   "visto_ultima_vez": "2026-12-27T01:39:20+00:00",
    "vigencia": "vigente",
    "dias_sin_ver": 0,
    "descripcion_intento": "2026-11-01T10:48:25+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
+   "descripcion": "Tecnólogo/a Médico/a en Imagenología – Los Ángeles, Región del BiobíoImportante empresa del rubro de la salud se encuentra en búsqueda de Tecnólogos/as Médicos/as con mención en Imagenología y Física Médica o Radiología y Física Médica, para conformar equipo de trabajo en el marco de una licitación pública en un establecimiento de salud ubicado en la comuna de Los Ángeles, Región del Biobío.Funciones principales Realizar exámenes de Tomografía Axial Computarizada (TAC). Operar equipos de tomografía computarizada, asegurando su correcto funcionamiento y utilización. Ejecutar procedimientos de imagenología conforme a los protocolos establecidos. Verificar la identificación y preparación de los pacientes antes de cada procedimiento. Registrar correctamente las prestaciones realizadas en los sistemas institucionales. Cumplir con los protocolos de calidad, seguridad y atención al paciente. Mantener el cuidado y buen uso de los equipos e instalaciones.Requisitos excluyentes Título profesional de Tecnólogo/a Médico/a con mención en Imagenología y Física Médica o Radiología y Física Médica. Inscripción vigente en la Superintendencia de Salud. Experiencia laboral acreditable de al menos 6 meses en toma de TAC. Experiencia en manejo de equipos Revolution Maxima de General Electric, Aquilion Prime SP de Canon o similares. Disponibilidad para trabajar en la comuna de Los Ángeles.Jornada y disponibilidad Lunes a viernes: entre las 17:00 y las 22:00 horas. Sábados, domingos y festivos: entre las 08:00 y las 22:00 horas. Disponibilidad para atender requerimientos del servicio en menos de una hora.Modalidad: Prestación de servicios según requerimientos del establecimiento.",
    "region": "Biobío",
    "jornada_tipo": [
     "completa"
@@ -3594,12 +3600,12 @@
    "vigencia": "sin_ver",
    "dias_sin_ver": 33,
    "descripcion_intento": "2026-11-01T10:48:25+00:00",
-   "descripcion": "You need to enable JavaScript to run this app.\n.\n.\n.\n.\n.",
    "region": "Metropolitana",
    "jornada_tipo": [
     "completa"
    ],
-   "categoria": "imagenologia"
+   "categoria": "imagenologia",
+   "descripcion_error": "la ficha se arma con JavaScript y no trae texto legible"
   },
   {
    "id": "5f89e307611f90",
