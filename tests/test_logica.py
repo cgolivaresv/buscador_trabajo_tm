@@ -543,3 +543,28 @@ def test_radar_429(monkeypatch, cfg):
             return R(status=429)
     rad, err = oportunidades.radar(S(), [], cfg["_zona_si"])
     assert rad == [] and err.startswith("GDELT")
+
+
+# ------------------------------------------------------------------ descripciones basura (v1.23.2)
+@pytest.mark.parametrize("texto,basura", [
+    ("You need to enable JavaScript to run this app.\n.\n.\n.", True),
+    ("Iniciar sesión\nCrear cuenta\nInicio\n/\nOfertas", True),
+    ("", True),
+    ("Clínica busca Tecnólogo Médico con mención en imagenología para el servicio de resonancia magnética, "
+     "jornada completa, turnos rotativos, experiencia mínima de dos años en equipos de 1.5T.", False),
+])
+def test_es_basura(texto, basura):
+    from buscador import descripcion
+    assert descripcion.es_basura(texto) is basura
+
+
+def test_limpiar_basura():
+    from buscador import descripcion
+    h = {"a": {"descripcion": "You need to enable JavaScript to run this app."}, "b": {"descripcion": "x " * 5 + "Tecnólogo médico para resonancia magnética con experiencia en equipos Siemens y Philips, turnos y jornada completa en Talca"}}
+    assert descripcion.limpiar_basura(h) == 1
+    assert "descripcion" not in h["a"] and "JavaScript" in h["a"]["descripcion_error"] and h["b"]["descripcion"]
+
+
+def test_texto_de_html():
+    from buscador.comun import texto_de_html
+    assert texto_de_html("<p>Hola&nbsp;mundo</p><ul><li>Uno</li><li>Dos</li></ul>") == "Hola mundo\nUno\nDos"

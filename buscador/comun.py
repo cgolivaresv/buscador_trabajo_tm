@@ -82,6 +82,9 @@ class Aviso:
     jornada: str = ""
     contrato: str = ""
     cierre: str = ""  # fecha límite de postulación (AAAA-MM-DD)
+    # Descripción completa, cuando la búsqueda del sitio ya la trae (Laborum, BNE):
+    # así no hace falta abrir la ficha, que en esos sitios se arma con JavaScript.
+    descripcion: str = ""
 
     def completar_desde_texto(self, texto: str) -> "Aviso":
         """Rellena renta, jornada y contrato a partir de texto libre (título, tarjeta)."""
@@ -94,6 +97,16 @@ class Aviso:
     @property
     def id(self) -> str:
         return hashlib.sha1(url_canonica(self.url).encode()).hexdigest()[:14]
+
+
+def texto_de_html(html: str) -> str:
+    """HTML o texto con etiquetas → texto plano con saltos de línea razonables."""
+    t = re.sub(r"(?i)<br\s*/?>|</p>|</li>|</div>|</h\d>", "\n", html or "")
+    t = re.sub(r"<[^>]+>", " ", t)
+    t = __import__("html").unescape(t)
+    t = re.sub(r"[ \t\xa0]+", " ", t)
+    t = re.sub(r" *\n *", "\n", t)
+    return re.sub(r"\n\s*\n+", "\n", t).strip()
 
 
 _JORNADAS = [

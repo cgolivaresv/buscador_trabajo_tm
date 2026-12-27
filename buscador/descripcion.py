@@ -37,6 +37,41 @@ def _permitido(s, url: str) -> bool:
     return _robots[base].can_fetch(USER_AGENT, url)
 
 
+# Textos que no son la descripción del aviso: páginas que se arman con JavaScript
+# (Laborum, BNE) o que solo muestran el menú o un aviso de cookies.
+_BASURA = re.compile(
+    r"enable javascript|javascript (?:is )?(?:required|disabled)|habilit\w* (?:el )?javascript|activ\w* (?:el )?javascript|"
+    r"necesitas javascript|requiere javascript|^iniciar sesi[oó]n\s+crear cuenta|please enable cookies|checking your browser",
+    re.I,
+)
+
+
+def es_basura(texto: str) -> bool:
+    """True si el texto no sirve como descripción: mensaje de «activa JavaScript», solo el
+    menú del sitio, o casi sin palabras."""
+    t = (texto or "").strip()
+    if not t:
+        return True
+    if _BASURA.search(t[:400]):
+        return True
+    palabras = re.findall(r"[A-Za-zÁÉÍÓÚÑáéíóúñü]{3,}", t)
+    return len(palabras) < 12
+
+
+def limpiar_basura(historial: dict[str, dict]) -> int:
+    """Quita las descripciones basura ya guardadas. Las de Laborum y BNE se reponen con
+    la que trae la búsqueda la próxima vez que aparezca el aviso; las demás quedan
+    marcadas como «sin texto legible»."""
+    n = 0
+    for a in historial.values():
+        if a.get("descripcion") and es_basura(a["descripcion"]):
+            a.pop("descripcion")
+            a.pop("prioridad_por_descripcion", None)
+            a["descripcion_error"] = "la ficha se arma con JavaScript y no trae texto legible"
+            n += 1
+    return n
+
+
 def extraer(html: str) -> tuple[str, dict]:
     """Texto principal de la ficha y datos estructurados (si la página trae JSON-LD)."""
     extra: dict = {}
@@ -90,8 +125,9 @@ def enriquecer(s, historial: dict[str, dict], prioridad: list[str], patrones_pri
             res["errores"] += 1
             continue
         res["leidas"] += 1
-        if not texto:
-            a["descripcion_error"] = "la ficha no tiene texto legible"
+        if not texto or es_basura(texto):
+            a["descripcion_error"] = ("la ficha se arma con JavaScript y no trae texto legible" if texto
+                                      else "la ficha no tiene texto legible")
             continue
         a["descripcion"] = texto[:LARGO_GUARDADO]
         for campo, valor in {**detalle_desde_texto(texto[:4000]), **extra}.items():

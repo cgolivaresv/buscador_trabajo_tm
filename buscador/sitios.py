@@ -14,7 +14,7 @@ from urllib.parse import quote, quote_plus, urljoin
 
 from bs4 import BeautifulSoup
 
-from .comun import Aviso, json_ld_ofertas, limpio, normalizar, obtener
+from .comun import Aviso, json_ld_ofertas, limpio, normalizar, obtener, texto_de_html
 
 
 def _enlaces_genericos(sitio: str, html: str, base: str, patron: str) -> list[Aviso]:
@@ -553,6 +553,7 @@ def laborum(s, palabra: str) -> list[Aviso]:
                 empresa=empresa,
                 ubicacion=limpio(av.get("localizacion") or ""),
                 publicado=f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else fecha,
+                descripcion=texto_de_html(av.get("detalle") or ""),
             ).completar_desde_texto(" ".join(str(av.get(k) or "") for k in ("tipoTrabajo", "detalle")))
         )
     return out
@@ -592,6 +593,7 @@ def bne(s, palabra: str) -> list[Aviso]:
             publicado=str(o.get("fechaPublicacion") or ""),
             renta=_nombre(o.get("rangoSalarial")),
             jornada=_nombre(o.get("jornadaLaboral")),
+            descripcion=texto_de_html(o.get("descripcion") or ""),
         )
         out.append(av.completar_desde_texto(o.get("descripcion") or ""))
     return out

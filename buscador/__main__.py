@@ -362,6 +362,7 @@ def main() -> int:
                     "jornada": av.jornada,
                     "contrato": av.contrato,
                     "cierre": av.cierre,
+                    **({"descripcion": av.descripcion[:descripcion.LARGO_GUARDADO]} if len(av.descripcion) >= 40 else {}),
                 }
         estado_sitios[sitio] = st
         print(f"{NOMBRES[sitio]}: {st['resultados']} resultados, {len(st['errores'])} errores")
@@ -407,6 +408,7 @@ def main() -> int:
                         "empresa": av.empresa, "ubicacion": av.ubicacion, "publicado": av.publicado,
                         "palabras": [palabra], "afinidad": afinidad, "renta": av.renta,
                         "jornada": av.jornada, "contrato": av.contrato, "cierre": av.cierre,
+                        **({"descripcion": av.descripcion[:descripcion.LARGO_GUARDADO]} if len(av.descripcion) >= 40 else {}),
                         **({"grupo": grupo} if grupo else {}),
                     }
         estado_grupos[g["id"]] = eg
@@ -428,6 +430,10 @@ def main() -> int:
             for k in ("titulo", "empresa", "ubicacion", "publicado", "renta", "jornada", "contrato", "cierre"):
                 if d.get(k):  # se refresca con lo último que muestra el sitio
                     h[k] = d[k]
+            if d.get("descripcion") and (not h.get("descripcion") or descripcion.es_basura(h["descripcion"])):
+                h["descripcion"] = d["descripcion"]  # la que trae la búsqueda (Laborum, BNE)
+                for k in ("descripcion_error", "descripcion_fallas"):
+                    h.pop(k, None)
         else:
             d["encontrado"] = t
             d["visto_ultima_vez"] = t
@@ -493,6 +499,9 @@ def main() -> int:
         and d.get("vigencia") != "cerrado"
     ]
     # Descripción completa: primero los avisos nuevos, después los guardados sin ella.
+    n_basura = descripcion.limpiar_basura(historial)
+    if n_basura:
+        print(f"Descripciones basura quitadas: {n_basura}")
     res_desc = descripcion.enriquecer(s, historial, [d["id"] for d in nuevos], cfg["_prioritario_desc"], t) \
         if cfg.get("leer_descripcion", True) else {}
     if res_desc:
