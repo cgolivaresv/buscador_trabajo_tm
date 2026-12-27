@@ -845,7 +845,7 @@
      "titulo": "Quién contrata más",
      "detalle": "Ranking de centros y empresas que más publican avisos de imagenología, con el historial que ya se guarda",
      "grupo": "Datos que ya existen y no se aprovechan",
-     "estado": "propuesta",
+     "estado": "elegida",
      "version": null,
      "puntaje": null
     },
@@ -854,7 +854,7 @@
      "titulo": "Mejor momento para buscar",
      "detalle": "Meses y días de la semana en que salen más avisos de tu perfil",
      "grupo": "Datos que ya existen y no se aprovechan",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -863,7 +863,7 @@
      "titulo": "Cuánto dura un aviso",
      "detalle": "Días que suele estar abierto un aviso por sitio, para saber si apurarse («suele cerrar en ~10 días»)",
      "grupo": "Datos que ya existen y no se aprovechan",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -872,7 +872,7 @@
      "titulo": "Renta estimada",
      "detalle": "Si el aviso no publica renta, un rango estimado con avisos parecidos, marcado como estimado",
      "grupo": "Datos que ya existen y no se aprovechan",
-     "estado": "propuesta",
+     "estado": "elegida",
      "version": null,
      "puntaje": null
     },
@@ -881,7 +881,7 @@
      "titulo": "Empresa nueva en tu radar",
      "detalle": "Etiqueta cuando una empresa publica por primera vez un aviso de tu perfil",
      "grupo": "Datos que ya existen y no se aprovechan",
-     "estado": "propuesta",
+     "estado": "elegida",
      "version": null,
      "puntaje": null
     },
@@ -890,7 +890,7 @@
      "titulo": "Lo que más piden",
      "detalle": "Requisitos más repetidos en las descripciones (cursos, equipos, especialidades), para destacarlos en tu CV",
      "grupo": "Datos que ya existen y no se aprovechan",
-     "estado": "propuesta",
+     "estado": "elegida",
      "version": null,
      "puntaje": null
     },
@@ -899,7 +899,7 @@
      "titulo": "Aviso de sitio con cuenta",
      "detalle": "Advertir antes de abrir que el sitio pide iniciar sesión para postular",
      "grupo": "Lo que molesta hoy",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -908,7 +908,7 @@
      "titulo": "Buscador con sinónimos",
      "detalle": "Que la barra de búsqueda entienda RM = resonancia, TC = scanner, TM = tecnólogo médico",
      "grupo": "Lo que molesta hoy",
-     "estado": "propuesta",
+     "estado": "elegida",
      "version": null,
      "puntaje": null
     },
@@ -917,7 +917,7 @@
      "titulo": "Historial de acciones",
      "detalle": "Ver y deshacer tus últimas 20 acciones, no solo la última",
      "grupo": "Lo que molesta hoy",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -926,7 +926,7 @@
      "titulo": "Marcar varios a la vez",
      "detalle": "Selección múltiple para descartar o marcar vistos en lote",
      "grupo": "Lo que molesta hoy",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -935,7 +935,7 @@
      "titulo": "Ordenar la cola",
      "detalle": "Ordenar por fecha, renta, prioridad o cierre más cercano",
      "grupo": "Lo que molesta hoy",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -944,7 +944,7 @@
      "titulo": "Visto automático",
      "detalle": "Marcar como visto el aviso que tuviste abierto unos segundos",
      "grupo": "Lo que molesta hoy",
-     "estado": "propuesta",
+     "estado": "elegida",
      "version": null,
      "puntaje": null
     },
@@ -953,7 +953,7 @@
      "titulo": "Reglas propias",
      "detalle": "Combinar condiciones para descartar solo (ej.: part time y fuera del Maule)",
      "grupo": "Lo que se puede automatizar",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -962,7 +962,7 @@
      "titulo": "Ya postulaste aquí",
      "detalle": "Avisar si un aviso nuevo es de una empresa donde ya postulaste, con la fecha",
      "grupo": "Lo que se puede automatizar",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -971,7 +971,7 @@
      "titulo": "Sin respuesta automático",
      "detalle": "Pasar a «Sin respuesta» las postulaciones sin novedades en 30 días",
      "grupo": "Lo que se puede automatizar",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -980,7 +980,7 @@
      "titulo": "Directorio que crece solo",
      "detalle": "Proponer agregar al directorio las empresas que aparecen seguido en tus avisos",
      "grupo": "Lo que se puede automatizar",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -989,7 +989,7 @@
      "titulo": "Fuentes que no aportan",
      "detalle": "Aviso mensual de sitios o búsquedas extra que no trajeron nada útil",
      "grupo": "Lo que se puede automatizar",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -998,7 +998,7 @@
      "titulo": "Prueba de la página",
      "detalle": "Probar la página automáticamente en GitHub antes de publicar cada cambio",
      "grupo": "Lo que se puede automatizar",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1007,7 +1007,7 @@
      "titulo": "Compartir aviso",
      "detalle": "Botón para mandar el aviso por WhatsApp u otra app del teléfono",
      "grupo": "En el teléfono",
-     "estado": "propuesta",
+     "estado": "elegida",
      "version": null,
      "puntaje": null
     },
@@ -1016,7 +1016,7 @@
      "titulo": "Contacto directo",
      "detalle": "Si la descripción trae teléfono o correo, botones para llamar o escribir",
      "grupo": "En el teléfono",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1025,7 +1025,7 @@
      "titulo": "Deslizar a la derecha",
      "detalle": "Gesto para marcar «Postulé», como ya existe deslizar a la izquierda para descartar",
      "grupo": "En el teléfono",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1034,7 +1034,7 @@
      "titulo": "Vista compacta",
      "detalle": "Una línea por aviso en el celular, para ver más avisos sin desplazarse",
      "grupo": "En el teléfono",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1043,7 +1043,7 @@
      "titulo": "Botones al pulgar",
      "detalle": "Acciones de la tarjeta fijas abajo, al alcance de una mano",
      "grupo": "En el teléfono",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1052,7 +1052,7 @@
      "titulo": "Notas rápidas",
      "detalle": "Botones «Llamé», «Me llamaron», «Envié CV» que agregan la nota con fecha",
      "grupo": "En el teléfono",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1061,7 +1061,7 @@
      "titulo": "Ocultar vistas vacías",
      "detalle": "Esconder las pestañas sin avisos",
      "grupo": "Lo que se puede quitar o simplificar",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1070,7 +1070,7 @@
      "titulo": "Modo simple",
      "detalle": "Ocultar el panel Programa y dejar solo la cola y la tarjeta",
      "grupo": "Lo que se puede quitar o simplificar",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1079,7 +1079,7 @@
      "titulo": "Menos botones en la tarjeta",
      "detalle": "Juntar Entrevista y Oferta dentro de Postulé como etapas",
      "grupo": "Lo que se puede quitar o simplificar",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1088,7 +1088,7 @@
      "titulo": "Limpiar fuentes desactivadas",
      "detalle": "Quitar del código y de la página LinkedIn directo y Google Empleos, que ya no se usan",
      "grupo": "Lo que se puede quitar o simplificar",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     },
@@ -1097,7 +1097,7 @@
      "titulo": "Ver mi configuración",
      "detalle": "Página de solo lectura con tus palabras clave, zona y exclusiones actuales",
      "grupo": "Lo que se puede quitar o simplificar",
-     "estado": "propuesta",
+     "estado": "elegida",
      "version": null,
      "puntaje": null
     },
@@ -1106,7 +1106,7 @@
      "titulo": "Olvidar descartados antes",
      "detalle": "Borrar los avisos descartados a los 15 días en vez de 60, para aligerar la página",
      "grupo": "Lo que se puede quitar o simplificar",
-     "estado": "propuesta",
+     "estado": "descartada",
      "version": null,
      "puntaje": null
     }
