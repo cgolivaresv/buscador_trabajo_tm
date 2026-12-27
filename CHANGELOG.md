@@ -6,6 +6,10 @@ La versión aparece al pie de la página: **Página** es la versión de `docs/in
 - Antigüedad máxima de 48 horas al encontrar un aviso (`antiguedad_maxima_horas`). LinkedIn y Trabajando filtran a 48 h al buscar; Indeed y Google, a su opción más cercana; en todas las fuentes se revisa además la fecha de publicación ("Hace 3 días", "13 de octubre", "2026-10-28"…). Los avisos sin fecha reconocible se admiten.
 - Un aviso admitido no desaparece al cumplir 48 horas: sigue visible mientras esté abierto.
 
+## 1.23.2 · 2026-12-26
+- Descripciones de Laborum y BNE: sus fichas se arman con JavaScript, así que el lector guardaba «You need to enable JavaScript to run this app» o el menú del sitio («Iniciar sesión / Crear cuenta»). Ahora la descripción se toma directo de la búsqueda de cada sitio, que ya trae el texto completo.
+- El lector de fichas descarta textos basura (mensajes de JavaScript o cookies, solo el menú, casi sin palabras) y en cada chequeo limpia los que ya estaban guardados.
+
 ## 1.23.1 · 2026-12-22
 - Radar de resonadores: ahora usa la API pública de GDELT (noticias de medios chilenos de los últimos 45 días). Google Noticias no permite leer su RSS de forma automática (robots.txt), así que en el primer chequeo de la 1.23.0 el radar quedó vacío. Se registra cuántos titulares revisó (`radar_revisados`) y el filtro acepta más formas de anunciar un equipo nuevo (habilita, pone en marcha, moderniza…). GDELT limita las consultas desde los servidores de GitHub: se hace una sola por ciclo y, si la rechaza, se reintenta en el chequeo siguiente.
 
