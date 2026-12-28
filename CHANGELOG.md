@@ -6,6 +6,9 @@ La versión aparece al pie de la página: **Página** es la versión de `docs/in
 - Antigüedad máxima de 48 horas al encontrar un aviso (`antiguedad_maxima_horas`). LinkedIn y Trabajando filtran a 48 h al buscar; Indeed y Google, a su opción más cercana; en todas las fuentes se revisa además la fecha de publicación ("Hace 3 días", "13 de octubre", "2026-10-28"…). Los avisos sin fecha reconocible se admiten.
 - Un aviso admitido no desaparece al cumplir 48 horas: sigue visible mientras esté abierto.
 
+## 1.25.0 · 2026-12-28
+- Más búsquedas de trabajo remoto: especialista de aplicaciones y especialista clínico de RM para Latinoamérica, y anotación de imágenes médicas (pestaña *Operación remota*). «Especialista de aplicaciones resonancia» se suma a *Industria*.
+
 ## 1.24.0 · 2026-12-26
 10 ideas de los clasificatorios (tandas 4 y 5).
 

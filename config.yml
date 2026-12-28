@@ -303,8 +303,11 @@ busquedas_extra:
       - teletrabajo tecnólogo médico
       - remote MRI technologist
       - remote scanning
-    rol: [remot*, teletrabajo, a distancia, virtual*, home office, desde casa]
-    area: [tecnolog* medic*, imagen*, resonanci*, MRI, MR, scanning, radiolog*, technologist, tomograf*]
+      - MRI application specialist LATAM
+      - clinical specialist MRI Latin America
+      - medical image annotation MRI
+    rol: [remot*, teletrabajo, a distancia, virtual*, home office, desde casa, latam, latin america, latinoamerica, annotation, anotacion*, segmentation, segmentacion*]
+    area: [tecnolog* medic*, imagen*, imaging, medical image*, resonanci*, MRI, MR, scanning, radiolog*, technologist, tomograf*]
     zona: false
     sitios: [computrabajo, chiletrabajos, trabajando, laborum, indeed]
     cada_horas: 12
@@ -339,6 +342,7 @@ busquedas_extra:
     descripcion: Especialista de aplicaciones o de producto en fabricantes, distribuidores, software de imágenes y medios de contraste
     palabras:
       - application specialist
+      - especialista de aplicaciones resonancia
       - clinical specialist imaging
       - especialista clínico imágenes
       - especialista de producto imagenología
