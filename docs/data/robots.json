@@ -1,6 +1,6 @@
 {
  "bne": {
-  "revisado": "2026-12-27T02:04:34+00:00",
+  "revisado": "2026-12-28T10:17:26+00:00",
   "hash": "cf5a15e5e7377c20",
   "permitido": {
    "https://www.bne.gob.cl/api/ofertas/busqueda": true,
@@ -9,7 +9,7 @@
   "error": ""
  },
  "chiletrabajos": {
-  "revisado": "2026-12-27T02:04:34+00:00",
+  "revisado": "2026-12-28T10:17:26+00:00",
   "hash": "71e19b428d93d655",
   "permitido": {
    "https://www.chiletrabajos.cl/encuentra-un-empleo?2=tecnologo&action=search": true,
@@ -19,7 +19,7 @@
   "error": ""
  },
  "computrabajo": {
-  "revisado": "2026-12-27T02:04:34+00:00",
+  "revisado": "2026-12-28T10:17:26+00:00",
   "hash": "b9e73c502fc31a68",
   "permitido": {
    "https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecnologo+medico": true,
@@ -28,7 +28,7 @@
   "error": ""
  },
  "indeed": {
-  "revisado": "2026-12-27T02:04:34+00:00",
+  "revisado": "2026-12-28T10:17:26+00:00",
   "hash": "bee5ac429b6f905d",
   "permitido": {
    "https://cl.indeed.com/jobs?q=tecnologo+medico": true
@@ -36,7 +36,7 @@
   "error": ""
  },
  "indeed_es": {
-  "revisado": "2026-12-27T02:04:34+00:00",
+  "revisado": "2026-12-28T10:17:26+00:00",
   "hash": "bee5ac429b6f905d",
   "permitido": {
    "https://es.indeed.com/jobs?q=tecnico+resonancia": true
@@ -44,7 +44,7 @@
   "error": ""
  },
  "laborum": {
-  "revisado": "2026-12-27T02:04:34+00:00",
+  "revisado": "2026-12-28T10:17:26+00:00",
   "hash": "3effb4f1848cfe36",
   "permitido": {
    "https://www.laborum.cl/empleos-busqueda-tecnologo.html": true,
@@ -53,7 +53,7 @@
   "error": ""
  },
  "trabajando": {
-  "revisado": "2026-12-27T02:04:34+00:00",
+  "revisado": "2026-12-28T10:17:26+00:00",
   "hash": "ff24b0bbc4e5cfd4",
   "permitido": {
    "https://www.trabajando.cl/api/searchjob?palabraClave=tecnologo": true,
