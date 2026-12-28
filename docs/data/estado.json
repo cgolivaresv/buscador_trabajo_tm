@@ -1,6 +1,6 @@
 {
  "version": "1.25.0",
- "ultimo_chequeo": "2026-12-28T18:17:31+00:00",
+ "ultimo_chequeo": "2026-12-28T20:17:27+00:00",
  "nuevos": 0,
  "total": 131,
  "palabras_clave": [
@@ -25,111 +25,74 @@
   },
   "computrabajo": {
    "nombre": "Computrabajo",
-   "resultados": 172,
-   "errores": [],
-   "descartados": {
-    "perfil": 26,
-    "exclusion": 19,
-    "zona": 19
-   },
-   "muestra": [
-    {
-     "titulo": "Tecnologa/o Medico",
-     "ubicacion": "Santiago - Ñuñoa, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogos(as) Médicos(as) Laboratorio de Anatomía Patológica",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
-     "ubicacion": "Santiago - Las condes, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogos Médicos Laboratorio Microbiología",
-     "ubicacion": "Santiago - San Joaquín, R.Metropolitana",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Ingeniero/ técnico en Equipos médicos",
-     "ubicacion": "Santiago - La Reina, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnico en Enfermería Nivel Superior Toma de Muestras Volante",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo/a Médico/a Mejillones",
-     "ubicacion": "Mejillones, Antofagasta",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Jefe/a Técnico de Calidad Reemplazo Licencia Médica Santiago",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogo/a Médico – Diurno, Oftalmología y Laboratorio – Tomé, Región del Biobío",
-     "ubicacion": "Tomé, Bíobío",
-     "motivo": "exclusion"
-    }
-   ]
+   "resultados": 0,
+   "errores": [
+    "«tecnólogo médico»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecn%C3%B3logo+m%C3%A9dico",
+    "«tecnologo medico»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecnologo+medico",
+    "«tecnólogo médico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecn%C3%B3logo+m%C3%A9dico+resonancia",
+    "«tecnologo medico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecnologo+medico+resonancia",
+    "«resonancia magnética»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=resonancia+magn%C3%A9tica",
+    "«resonancia magnetica»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=resonancia+magnetica",
+    "«tecnólogo médico imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecn%C3%B3logo+m%C3%A9dico+imagenolog%C3%ADa",
+    "«tecnologo medico imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecnologo+medico+imagenologia",
+    "«tecnólogo médico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecn%C3%B3logo+m%C3%A9dico+scanner",
+    "«tecnologo medico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecnologo+medico+scanner",
+    "«tecnólogo médico radiología»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecn%C3%B3logo+m%C3%A9dico+radiolog%C3%ADa",
+    "«tecnologo medico radiologia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=tecnologo+medico+radiologia",
+    "«especialista de aplicaciones»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=especialista+de+aplicaciones",
+    "«coordinador imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=coordinador+imagenolog%C3%ADa",
+    "«coordinador imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=coordinador+imagenologia",
+    "«jefe imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=jefe+imagenolog%C3%ADa",
+    "«jefe imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://cl.computrabajo.com/ofertas-de-trabajo/?q=jefe+imagenologia"
+   ],
+   "descartados": {},
+   "muestra": []
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 140,
+   "resultados": 233,
    "errores": [],
    "descartados": {
-    "exclusion": 18,
-    "perfil": 5,
-    "antiguedad": 13,
-    "zona": 16
+    "exclusion": 12,
+    "zona": 16,
+    "perfil": 20,
+    "antiguedad": 3
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
+     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
-     "ubicacion": "Valdivia",
-     "motivo": "perfil"
+     "titulo": "Técnico de Laboratorio área Recepción de…",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
-     "ubicacion": "Concepción",
-     "motivo": "antiguedad"
-    },
-    {
-     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
-     "ubicacion": "Quillota",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Calama",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnologo Medico",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Coquimbo",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "TECNOLOGO MEDICO OSORNO",
+     "ubicacion": "Osorno",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "REMPLAZO PRE Y POST NATAL Tecnólogo…",
      "ubicacion": "Santiago",
-     "motivo": "antiguedad"
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo médico reemplazo Imagenología",
+     "ubicacion": "Puerto montt",
+     "motivo": "zona"
     },
     {
      "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
@@ -137,32 +100,22 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
-     "ubicacion": "Talca",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Laboratorio Osorno",
-     "ubicacion": "Osorno",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo/a Medico Mejillones",
-     "ubicacion": "Antofagasta",
+     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
+     "ubicacion": "Calama",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo médico (REEMPLAZO)",
-     "ubicacion": "Valparaíso",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
-     "ubicacion": "Temuco",
+     "titulo": "TENS de Imágenes (Reemplazo de vacaciones)",
+     "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico en Oftalmología ? Jornada Part Time 30 horas",
+     "titulo": "Médico Especialista – Nuevo Centro Médico…",
+     "ubicacion": "San fernando",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Jefe/a de Laboratorio Clínico",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     }
@@ -173,12 +126,22 @@
    "resultados": 161,
    "errores": [],
    "descartados": {
+    "perfil": 20,
     "exclusion": 17,
-    "zona": 14,
-    "perfil": 19,
+    "zona": 13,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "TRABAJADOR/A SOCIAL FAE TALCA 1",
+     "ubicacion": "Talca, Maule",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tens - Centro del Cáncer (Reemplazo)",
+     "ubicacion": "Las Condes, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
     {
      "titulo": "TENS Pool Volante (Vacaciones) - Clínica RedSalud Vitacura",
      "ubicacion": "Vitacura, Metropolitana de Santiago",
@@ -195,13 +158,13 @@
      "motivo": "perfil"
     },
     {
-     "titulo": "Ejecutivo de Venta Automotriz - Lo Barnechea",
-     "ubicacion": "Lo Barnechea, Metropolitana de Santiago",
+     "titulo": "Práctica Ciclo de Caja - Clinica RedSalud Providencia",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
      "motivo": "perfil"
     },
     {
-     "titulo": "Práctica Ciclo de Caja - Clinica RedSalud Providencia",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "titulo": "Ejecutivo de Venta Automotriz - Lo Barnechea",
+     "ubicacion": "Lo Barnechea, Metropolitana de Santiago",
      "motivo": "perfil"
     },
     {
@@ -228,16 +191,6 @@
      "titulo": "Analista Comercial",
      "ubicacion": "Iquique, Tarapacá",
      "motivo": "zona"
-    },
-    {
-     "titulo": "Jefe/a de Operaciones",
-     "ubicacion": "Iquique, Tarapacá",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "TENS Cardiología - Centro Médico",
-     "ubicacion": "Santiago, Metropolitana de Santiago",
-     "motivo": "exclusion"
     }
    ]
   },
@@ -258,7 +211,7 @@
   },
   "laborum": {
    "nombre": "Laborum",
-   "resultados": 89,
+   "resultados": 85,
    "errores": [],
    "descartados": {
     "exclusion": 4,
