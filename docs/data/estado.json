@@ -1,8 +1,8 @@
 {
  "version": "1.24.0",
- "ultimo_chequeo": "2026-12-28T12:17:35+00:00",
- "nuevos": 0,
- "total": 137,
+ "ultimo_chequeo": "2026-12-28T14:17:31+00:00",
+ "nuevos": 1,
+ "total": 138,
  "palabras_clave": [
   "tecnólogo médico",
   "tecnólogo médico resonancia",
@@ -97,49 +97,39 @@
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 233,
+   "resultados": 140,
    "errores": [],
    "descartados": {
-    "exclusion": 12,
-    "zona": 18,
-    "perfil": 18,
-    "antiguedad": 3
+    "exclusion": 18,
+    "perfil": 5,
+    "antiguedad": 13,
+    "zona": 16
    },
    "muestra": [
     {
-     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
+     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Técnico de Laboratorio área Recepción de…",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Coquimbo",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Calama",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "TECNOLOGO MEDICO OSORNO",
-     "ubicacion": "Osorno",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "REMPLAZO PRE Y POST NATAL Tecnólogo…",
-     "ubicacion": "Santiago",
+     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
+     "ubicacion": "Valdivia",
      "motivo": "perfil"
     },
     {
-     "titulo": "Tecnólogo médico reemplazo Imagenología",
-     "ubicacion": "Puerto montt",
+     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
+     "ubicacion": "Concepción",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
+     "ubicacion": "Quillota",
      "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnologo Medico",
+     "ubicacion": "Santiago",
+     "motivo": "antiguedad"
     },
     {
      "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
@@ -147,22 +137,32 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
-     "ubicacion": "Calama",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "TENS de Imágenes (Reemplazo de vacaciones)",
-     "ubicacion": "Santiago",
+     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
+     "ubicacion": "Talca",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Médico Especialista – Nuevo Centro Médico…",
-     "ubicacion": "San fernando",
-     "motivo": "perfil"
+     "titulo": "Tecnólogo Médico Laboratorio Osorno",
+     "ubicacion": "Osorno",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "Jefe/a de Laboratorio Clínico",
+     "titulo": "Tecnólogo/a Medico Mejillones",
+     "ubicacion": "Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo médico (REEMPLAZO)",
+     "ubicacion": "Valparaíso",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
+     "ubicacion": "Temuco",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico en Oftalmología ? Jornada Part Time 30 horas",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     }
@@ -170,25 +170,15 @@
   },
   "trabajando": {
    "nombre": "Trabajando.cl",
-   "resultados": 153,
+   "resultados": 159,
    "errores": [],
    "descartados": {
-    "perfil": 17,
-    "exclusion": 19,
-    "zona": 13,
+    "exclusion": 18,
+    "zona": 12,
+    "perfil": 19,
     "antiguedad": 1
    },
    "muestra": [
-    {
-     "titulo": "Jefe (a) de Compensaciones",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogo Médico Mención Oftalmología Part Time 20 hrs - Calama",
-     "ubicacion": "Calama, Antofagasta",
-     "motivo": "exclusion"
-    },
     {
      "titulo": "Tecnólogo Médico Mención Oftalmología 20 hrs - Temuco",
      "ubicacion": "Temuco, La Araucanía",
@@ -197,6 +187,26 @@
     {
      "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - Coquimbo",
      "ubicacion": "Coquimbo, Coquimbo",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Mención Oftalmología Part Time 20 hrs - Calama",
+     "ubicacion": "Calama, Antofagasta",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Analista Comercial",
+     "ubicacion": "Iquique, Tarapacá",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Jefe/a de Operaciones",
+     "ubicacion": "Iquique, Tarapacá",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "TENS Cardiología - Centro Médico",
+     "ubicacion": "Santiago, Metropolitana de Santiago",
      "motivo": "exclusion"
     },
     {
@@ -215,28 +225,18 @@
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tens Pool Volante (Vacaciones) - RedSalud Providencia",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
-     "motivo": "exclusion"
-    },
-    {
      "titulo": "Enfermero/a Pool Volante - RedSalud Santiago",
      "ubicacion": "Estación Central, Metropolitana de Santiago",
      "motivo": "perfil"
     },
     {
-     "titulo": "Enfermero/a Hospitalización Transitoria - RedSalud Vitacura",
-     "ubicacion": "Vitacura, Metropolitana de Santiago",
-     "motivo": "perfil"
+     "titulo": "Tens Pool Volante (Vacaciones) - RedSalud Providencia",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "Enfermera(o) Hospitalización MQ - RedSalud Vitacura",
-     "ubicacion": "Vitacura, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogo Médico Oftalmología - RedSalud Vitacura",
-     "ubicacion": "Vitacura, Metropolitana de Santiago",
+     "titulo": "Analista de Estrategia y Desarrollo Laboratorio RedSalud CChC",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
      "motivo": "exclusion"
     }
    ]
@@ -333,12 +333,12 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 0,
+  "leidas": 1,
   "sin_permiso": 0,
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2026-12-28T10:17:26+00:00",
+ "rss_chiletrabajos": "2026-12-28T14:17:31+00:00",
  "grupos": {
   "otros": {
    "nombre": "Otros caminos",
