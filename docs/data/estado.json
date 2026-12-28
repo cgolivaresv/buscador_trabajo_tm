@@ -1,6 +1,6 @@
 {
  "version": "1.24.0",
- "ultimo_chequeo": "2026-12-28T10:17:26+00:00",
+ "ultimo_chequeo": "2026-12-28T12:17:35+00:00",
  "nuevos": 0,
  "total": 137,
  "palabras_clave": [
@@ -97,39 +97,49 @@
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 140,
+   "resultados": 233,
    "errores": [],
    "descartados": {
-    "exclusion": 18,
-    "perfil": 5,
-    "antiguedad": 13,
-    "zona": 16
+    "exclusion": 12,
+    "zona": 18,
+    "perfil": 18,
+    "antiguedad": 3
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
+     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
-     "ubicacion": "Valdivia",
-     "motivo": "perfil"
+     "titulo": "Técnico de Laboratorio área Recepción de…",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
-     "ubicacion": "Concepción",
-     "motivo": "antiguedad"
-    },
-    {
-     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
-     "ubicacion": "Quillota",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Coquimbo",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnologo Medico",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Calama",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "TECNOLOGO MEDICO OSORNO",
+     "ubicacion": "Osorno",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "REMPLAZO PRE Y POST NATAL Tecnólogo…",
      "ubicacion": "Santiago",
-     "motivo": "antiguedad"
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo médico reemplazo Imagenología",
+     "ubicacion": "Puerto montt",
+     "motivo": "zona"
     },
     {
      "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
@@ -137,32 +147,22 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
-     "ubicacion": "Talca",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Laboratorio Osorno",
-     "ubicacion": "Osorno",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo/a Medico Mejillones",
-     "ubicacion": "Antofagasta",
+     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
+     "ubicacion": "Calama",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo médico (REEMPLAZO)",
-     "ubicacion": "Valparaíso",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
-     "ubicacion": "Temuco",
+     "titulo": "TENS de Imágenes (Reemplazo de vacaciones)",
+     "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo Médico en Oftalmología ? Jornada Part Time 30 horas",
+     "titulo": "Médico Especialista – Nuevo Centro Médico…",
+     "ubicacion": "San fernando",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Jefe/a de Laboratorio Clínico",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     }
@@ -173,12 +173,17 @@
    "resultados": 153,
    "errores": [],
    "descartados": {
+    "perfil": 17,
     "exclusion": 19,
-    "perfil": 16,
-    "zona": 14,
+    "zona": 13,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Jefe (a) de Compensaciones",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Tecnólogo Médico Mención Oftalmología Part Time 20 hrs - Calama",
      "ubicacion": "Calama, Antofagasta",
@@ -210,14 +215,14 @@
      "motivo": "exclusion"
     },
     {
-     "titulo": "Enfermero/a Pool Volante - RedSalud Santiago",
-     "ubicacion": "Estación Central, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
      "titulo": "Tens Pool Volante (Vacaciones) - RedSalud Providencia",
      "ubicacion": "Providencia, Metropolitana de Santiago",
      "motivo": "exclusion"
+    },
+    {
+     "titulo": "Enfermero/a Pool Volante - RedSalud Santiago",
+     "ubicacion": "Estación Central, Metropolitana de Santiago",
+     "motivo": "perfil"
     },
     {
      "titulo": "Enfermero/a Hospitalización Transitoria - RedSalud Vitacura",
@@ -233,20 +238,23 @@
      "titulo": "Tecnólogo Médico Oftalmología - RedSalud Vitacura",
      "ubicacion": "Vitacura, Metropolitana de Santiago",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Convocatoria Tens",
-     "ubicacion": "Estación Central, Metropolitana de Santiago",
-     "motivo": "exclusion"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 0,
+   "resultados": 1,
    "errores": [],
-   "descartados": {},
-   "muestra": []
+   "descartados": {
+    "perfil": 1
+   },
+   "muestra": [
+    {
+     "titulo": "Technical Specialist",
+     "ubicacion": "Rancagua, LI, Chile",
+     "motivo": "perfil"
+    }
+   ]
   },
   "laborum": {
    "nombre": "Laborum",
@@ -321,14 +329,6 @@
    "errores": [],
    "descartados": {},
    "muestra": []
-  },
-  "indeed_es": {
-   "nombre": "Indeed España",
-   "resultados": 9,
-   "errores": [],
-   "descartados": {},
-   "muestra": [],
-   "solo_extra": true
   }
  },
  "paginas_vigiladas": [],
