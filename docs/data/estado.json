@@ -1,6 +1,6 @@
 {
  "version": "1.25.0",
- "ultimo_chequeo": "2026-12-30T18:17:29+00:00",
+ "ultimo_chequeo": "2026-12-30T20:17:25+00:00",
  "nuevos": 0,
  "total": 135,
  "palabras_clave": [
@@ -97,39 +97,59 @@
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 142,
+   "resultados": 236,
    "errores": [],
    "descartados": {
-    "exclusion": 19,
-    "perfil": 5,
-    "antiguedad": 13,
-    "zona": 16
+    "exclusion": 13,
+    "zona": 17,
+    "perfil": 19,
+    "antiguedad": 2
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
+     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
-     "ubicacion": "Valdivia",
-     "motivo": "perfil"
+     "titulo": "Técnico de Laboratorio área Recepción de…",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
-     "ubicacion": "Concepción",
-     "motivo": "antiguedad"
-    },
-    {
-     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
-     "ubicacion": "Quillota",
+     "titulo": "REEMPLAZO TECNOLOGO MEDICO",
+     "ubicacion": "Iquique",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnologo Medico",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "La serena",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "TECNOLOGO MÉDICO LABORATORIO CIUDAD ARICA",
+     "ubicacion": "Arica",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Profesional de Calidad / Clínica MEDS…",
      "ubicacion": "Santiago",
-     "motivo": "antiguedad"
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Calama",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "TECNOLOGO MEDICO OSORNO",
+     "ubicacion": "Osorno",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "REMPLAZO PRE Y POST NATAL Tecnólogo…",
+     "ubicacion": "Santiago",
+     "motivo": "perfil"
     },
     {
      "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
@@ -137,32 +157,12 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
-     "ubicacion": "Talca",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Laboratorio Osorno",
-     "ubicacion": "Osorno",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo/a Medico Mejillones",
-     "ubicacion": "Antofagasta",
+     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
+     "ubicacion": "Calama",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo médico (REEMPLAZO)",
-     "ubicacion": "Valparaíso",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
-     "ubicacion": "Temuco",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico en Oftalmología ? Jornada Part Time 30 horas",
+     "titulo": "TENS de Imágenes (Reemplazo de vacaciones)",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     }
@@ -173,12 +173,22 @@
    "resultados": 169,
    "errores": [],
    "descartados": {
-    "perfil": 28,
-    "zona": 10,
-    "exclusion": 13,
+    "exclusion": 14,
+    "perfil": 24,
+    "zona": 15,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Técnico en Enfermería / TENS / Ayudante Tecnico",
+     "ubicacion": "Independencia, Metropolitana de Santiago",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Práctica Auditoria - RedSalud Casa Matriz",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Quimico farmacéutico",
      "ubicacion": "Independencia, Metropolitana de Santiago",
@@ -228,22 +238,12 @@
      "titulo": "Jefe de mejora continua e innovación",
      "ubicacion": "Recoleta, Metropolitana de Santiago",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Analista Talento y Cultura - RedSalud Santiago",
-     "ubicacion": "Estación Central, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Enfermera(o) - Esterilización",
-     "ubicacion": "Recoleta, Metropolitana de Santiago",
-     "motivo": "perfil"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 32,
+   "resultados": 31,
    "errores": [],
    "descartados": {
     "zona": 1
