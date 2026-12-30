@@ -1,6 +1,6 @@
 {
  "version": "1.25.0",
- "ultimo_chequeo": "2026-12-30T16:17:28+00:00",
+ "ultimo_chequeo": "2026-12-30T17:41:53+00:00",
  "nuevos": 0,
  "total": 135,
  "palabras_clave": [
@@ -28,11 +28,16 @@
    "resultados": 180,
    "errores": [],
    "descartados": {
-    "exclusion": 17,
     "perfil": 28,
+    "exclusion": 17,
     "zona": 14
    },
    "muestra": [
+    {
+     "titulo": "Tecnólogos Médicos Lab. Urgencias Hospital Clínico",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Técnico en Enfermería Nivel Superior Unidad Toma de Muestras Independencia",
      "ubicacion": "Santiago - Independencia, R.Metropolitana",
@@ -56,11 +61,6 @@
     {
      "titulo": "Técnico I (Equipos Médicos)",
      "ubicacion": "Santiago - Providencia, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogos Médicos Lab. Urgencias Hospital Clínico",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "perfil"
     },
     {
@@ -170,15 +170,20 @@
   },
   "trabajando": {
    "nombre": "Trabajando.cl",
-   "resultados": 167,
+   "resultados": 169,
    "errores": [],
    "descartados": {
+    "perfil": 27,
     "zona": 11,
-    "perfil": 26,
     "exclusion": 13,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Quimico farmacéutico",
+     "ubicacion": "Independencia, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Tecnólogo Medico PART TIME 30 HRS - Centro Medico y Dental - RedSalud Osorno",
      "ubicacion": "Osorno, Los Lagos",
@@ -233,17 +238,12 @@
      "titulo": "Enfermera(o) - Esterilización",
      "ubicacion": "Recoleta, Metropolitana de Santiago",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogo Médico - Quillota (Jornada Diurna)",
-     "ubicacion": "Quillota, Valparaíso",
-     "motivo": "zona"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 33,
+   "resultados": 32,
    "errores": [],
    "descartados": {
     "zona": 1
