@@ -2,9 +2,14 @@
  "licitaciones": [],
  "licitaciones_error": "sin_ticket",
  "radar": [],
- "radar_error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+ "radar_error": "",
  "radar_revisados": 0,
  "radar_muestra": [],
- "radar_intentos": [],
- "revisado": "2026-12-30T16:17:28+00:00"
+ "radar_intentos": [
+  {
+   "consulta": "(resonador OR \"resonancia magnetica\") sourcecountry:CI",
+   "titulares": 0
+  }
+ ],
+ "revisado": "2026-12-30T22:17:29+00:00"
 }
