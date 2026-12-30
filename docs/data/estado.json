@@ -1,6 +1,6 @@
 {
  "version": "1.25.0",
- "ultimo_chequeo": "2026-12-30T22:17:29+00:00",
+ "ultimo_chequeo": "2026-12-30T23:39:41+00:00",
  "nuevos": 0,
  "total": 135,
  "palabras_clave": [
@@ -33,6 +33,11 @@
     "zona": 13
    },
    "muestra": [
+    {
+     "titulo": "Técnico Operativo",
+     "ubicacion": "Temuco, Araucanía",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
      "ubicacion": "Santiago - Las condes, R.Metropolitana",
@@ -87,49 +92,69 @@
      "titulo": "Tecnólogo médico con mención en laboratorio",
      "ubicacion": "Tocopilla, Antofagasta",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "tecnologo medico",
-     "ubicacion": "Osorno, Los Lagos",
-     "motivo": "zona"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 142,
+   "resultados": 236,
    "errores": [],
    "descartados": {
-    "exclusion": 19,
-    "perfil": 5,
-    "antiguedad": 13,
-    "zona": 16
+    "exclusion": 12,
+    "zona": 18,
+    "perfil": 19,
+    "antiguedad": 2
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
+     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
-     "ubicacion": "Valdivia",
-     "motivo": "perfil"
+     "titulo": "Técnico de Laboratorio área Recepción de…",
+     "ubicacion": "Santiago",
+     "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
-     "ubicacion": "Concepción",
-     "motivo": "antiguedad"
-    },
-    {
-     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
-     "ubicacion": "Quillota",
+     "titulo": "REEMPLAZO TECNOLOGO MEDICO",
+     "ubicacion": "Iquique",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnologo Medico",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "La serena",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Técnologo Médico ORL (Antofagasta)",
+     "ubicacion": "Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "TECNOLOGO MÉDICO LABORATORIO CIUDAD ARICA",
+     "ubicacion": "Arica",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Profesional de Calidad / Clínica MEDS…",
      "ubicacion": "Santiago",
-     "motivo": "antiguedad"
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Calama",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "TECNOLOGO MEDICO OSORNO",
+     "ubicacion": "Osorno",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "REMPLAZO PRE Y POST NATAL Tecnólogo…",
+     "ubicacion": "Santiago",
+     "motivo": "perfil"
     },
     {
      "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
@@ -137,34 +162,9 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
-     "ubicacion": "Talca",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Laboratorio Osorno",
-     "ubicacion": "Osorno",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo/a Medico Mejillones",
-     "ubicacion": "Antofagasta",
+     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
+     "ubicacion": "Calama",
      "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo médico (REEMPLAZO)",
-     "ubicacion": "Valparaíso",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
-     "ubicacion": "Temuco",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico en Oftalmología ? Jornada Part Time 30 horas",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
     }
    ]
   },
@@ -243,7 +243,7 @@
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 31,
+   "resultados": 32,
    "errores": [],
    "descartados": {
     "zona": 1
@@ -352,14 +352,6 @@
      "motivo": "exclusion"
     }
    ]
-  },
-  "indeed_es": {
-   "nombre": "Indeed España",
-   "resultados": 8,
-   "errores": [],
-   "descartados": {},
-   "muestra": [],
-   "solo_extra": true
   }
  },
  "paginas_vigiladas": [],
