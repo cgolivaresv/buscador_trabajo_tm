@@ -1,8 +1,8 @@
 {
  "version": "1.25.0",
- "ultimo_chequeo": "2026-12-31T14:17:33+00:00",
- "nuevos": 0,
- "total": 135,
+ "ultimo_chequeo": "2026-12-31T16:17:39+00:00",
+ "nuevos": 2,
+ "total": 137,
  "palabras_clave": [
   "tecnólogo médico",
   "tecnólogo médico resonancia",
@@ -28,11 +28,16 @@
    "resultados": 180,
    "errores": [],
    "descartados": {
-    "perfil": 29,
     "exclusion": 16,
-    "zona": 14
+    "perfil": 27,
+    "zona": 16
    },
    "muestra": [
+    {
+     "titulo": "Tecnologo médico para laboratorio, institución de salud Talagante",
+     "ubicacion": "Santiago - Providencia, R.Metropolitana",
+     "motivo": "exclusion"
+    },
     {
      "titulo": "Técnico enfermería Médico Quirúrgico",
      "ubicacion": "Santiago - Estación Central, R.Metropolitana",
@@ -87,49 +92,64 @@
      "titulo": "Técnico I (Equipos Médicos)",
      "ubicacion": "Santiago - Providencia, R.Metropolitana",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnico en Enfermería Médico Quirúrgico, reemplazo vacaciones",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "exclusion"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 142,
+   "resultados": 242,
    "errores": [],
    "descartados": {
-    "exclusion": 19,
-    "perfil": 5,
-    "antiguedad": 13,
-    "zona": 16
+    "exclusion": 12,
+    "zona": 19,
+    "perfil": 18,
+    "antiguedad": 2
    },
    "muestra": [
     {
-     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
+     "titulo": "TECNOLOGO MÉDICO OFTALMOLÓGICO PART TIME 25HRS…",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
-     "ubicacion": "Valdivia",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
-     "ubicacion": "Concepción",
-     "motivo": "antiguedad"
-    },
-    {
-     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
-     "ubicacion": "Quillota",
+     "titulo": "REEMPLAZO TECNOLOGO MEDICO",
+     "ubicacion": "Iquique",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnologo Medico",
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "La serena",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Técnologo Médico ORL (Antofagasta)",
+     "ubicacion": "Antofagasta",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "TECNOLOGO MÉDICO LABORATORIO CIUDAD ARICA",
+     "ubicacion": "Arica",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Profesional de Calidad / Clínica MEDS…",
      "ubicacion": "Santiago",
-     "motivo": "antiguedad"
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Calama",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "TECNOLOGO MEDICO OSORNO",
+     "ubicacion": "Osorno",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "REMPLAZO PRE Y POST NATAL Tecnólogo…",
+     "ubicacion": "Santiago",
+     "motivo": "perfil"
     },
     {
      "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
@@ -137,32 +157,12 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
-     "ubicacion": "Talca",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico Laboratorio Osorno",
-     "ubicacion": "Osorno",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo/a Medico Mejillones",
-     "ubicacion": "Antofagasta",
+     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
+     "ubicacion": "Calama",
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo médico (REEMPLAZO)",
-     "ubicacion": "Valparaíso",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
-     "ubicacion": "Temuco",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Tecnólogo Médico en Oftalmología ? Jornada Part Time 30 horas",
+     "titulo": "TENS de Imágenes (Reemplazo de vacaciones)",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     }
@@ -173,12 +173,27 @@
    "resultados": 169,
    "errores": [],
    "descartados": {
-    "perfil": 26,
-    "exclusion": 14,
+    "exclusion": 15,
+    "perfil": 25,
     "zona": 14,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "TENS Part Time (24H) - Centro Médico Viña Del Mar",
+     "ubicacion": "Viña del Mar, Valparaíso",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Ejecutivo Comercial Empresas",
+     "ubicacion": "Santiago, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Asistente Social Clínica - RedSalud CChC",
+     "ubicacion": "Providencia, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Asistente de Remuneraciones y Administración de Personal / Las Condes",
      "ubicacion": "Las Condes, Metropolitana de Santiago",
@@ -223,35 +238,20 @@
      "titulo": "Consultor SAP SD (reemplazo licencia médica extendida)",
      "ubicacion": "Renca, Metropolitana de Santiago",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Ingeniero de mejora continua",
-     "ubicacion": "Recoleta, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Analista de Remuneraciones | Pudahuel",
-     "ubicacion": "Pudahuel, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Químico Farmacéutico Coordinador Casa Matriz RedSalud CChC",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
-     "motivo": "perfil"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 34,
+   "resultados": 35,
    "errores": [],
    "descartados": {
     "perfil": 1
    },
    "muestra": [
     {
-     "titulo": "Product manager",
-     "ubicacion": "Vitacura, RM, Chile",
+     "titulo": "Profesional de la Salud Reemplazo Post Natal",
+     "ubicacion": "Las Condes, RM, Chile",
      "motivo": "perfil"
     }
    ]
@@ -309,17 +309,17 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 0,
+  "leidas": 2,
   "sin_permiso": 0,
   "errores": 0,
-  "subieron_a_prioritario": 0
+  "subieron_a_prioritario": 2
  },
  "rss_chiletrabajos": "2026-12-31T14:17:33+00:00",
  "grupos": {
   "otros": {
    "nombre": "Otros caminos",
-   "ultimo": "2026-12-31T10:17:37+00:00",
-   "resultados": 47,
+   "ultimo": "2026-12-31T16:17:39+00:00",
+   "resultados": 127,
    "aceptados": 2,
    "errores": [
     "Laborum «docente tecnología médica»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
@@ -350,8 +350,8 @@
   },
   "turnos": {
    "nombre": "Turnos extra",
-   "ultimo": "2026-12-31T10:17:37+00:00",
-   "resultados": 121,
+   "ultimo": "2026-12-31T16:17:39+00:00",
+   "resultados": 141,
    "aceptados": 2,
    "errores": [
     "Laborum «reemplazo tecnólogo médico»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
@@ -369,8 +369,8 @@
   },
   "industria": {
    "nombre": "Industria",
-   "ultimo": "2026-12-31T10:17:37+00:00",
-   "resultados": 44,
+   "ultimo": "2026-12-31T16:17:39+00:00",
+   "resultados": 112,
    "aceptados": 2,
    "errores": [
     "Laborum «application specialist»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
