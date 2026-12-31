@@ -1,7 +1,7 @@
 {
  "version": "1.25.0",
- "ultimo_chequeo": "2026-12-31T16:17:39+00:00",
- "nuevos": 2,
+ "ultimo_chequeo": "2026-12-31T17:55:28+00:00",
+ "nuevos": 0,
  "total": 137,
  "palabras_clave": [
   "tecnólogo médico",
@@ -29,8 +29,8 @@
    "errores": [],
    "descartados": {
     "exclusion": 16,
-    "perfil": 27,
-    "zona": 16
+    "perfil": 26,
+    "zona": 17
    },
    "muestra": [
     {
@@ -101,8 +101,8 @@
    "errores": [],
    "descartados": {
     "exclusion": 12,
-    "zona": 19,
-    "perfil": 18,
+    "zona": 20,
+    "perfil": 17,
     "antiguedad": 2
    },
    "muestra": [
@@ -112,6 +112,11 @@
      "motivo": "exclusion"
     },
     {
+     "titulo": "Contactólogo o TMO Tecnólogo Médico con…",
+     "ubicacion": "La serena",
+     "motivo": "zona"
+    },
+    {
      "titulo": "REEMPLAZO TECNOLOGO MEDICO",
      "ubicacion": "Iquique",
      "motivo": "zona"
@@ -119,6 +124,11 @@
     {
      "titulo": "Tecnólogo Médico Part Time 20 hrs…",
      "ubicacion": "La serena",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
+     "ubicacion": "Calama",
      "motivo": "zona"
     },
     {
@@ -135,11 +145,6 @@
      "titulo": "Profesional de Calidad / Clínica MEDS…",
      "ubicacion": "Santiago",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Calama",
-     "motivo": "zona"
     },
     {
      "titulo": "TECNOLOGO MEDICO OSORNO",
@@ -160,11 +165,6 @@
      "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
      "ubicacion": "Calama",
      "motivo": "zona"
-    },
-    {
-     "titulo": "TENS de Imágenes (Reemplazo de vacaciones)",
-     "ubicacion": "Santiago",
-     "motivo": "exclusion"
     }
    ]
   },
@@ -173,12 +173,47 @@
    "resultados": 169,
    "errores": [],
    "descartados": {
-    "exclusion": 15,
-    "perfil": 25,
+    "exclusion": 16,
+    "perfil": 24,
     "zona": 14,
     "antiguedad": 1
    },
    "muestra": [
+    {
+     "titulo": "Contactólogo o TMO Tecnólogo Médico con mención en Oftalmología - La Serena",
+     "ubicacion": "La Serena, Coquimbo",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Asistente Dental /TONS - RedSalud Apoquindo",
+     "ubicacion": "Las Condes, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Asistente de Servicio - RedSalud Barrio Independencia",
+     "ubicacion": "Independencia, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Tecnólogo Médico Mención Oftalmología 20 hrs - Temuco",
+     "ubicacion": "Temuco, La Araucanía",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Mención Oftalmología Part Time 20 hrs - Calama",
+     "ubicacion": "Calama, Antofagasta",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Enfermera(o) Urgencias | Valparaíso",
+     "ubicacion": "Valparaíso, Valparaíso",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Ejecutivo de Venta Automotriz - Las Condes",
+     "ubicacion": "Las Condes, Metropolitana de Santiago",
+     "motivo": "perfil"
+    },
     {
      "titulo": "TENS Part Time (24H) - Centro Médico Viña Del Mar",
      "ubicacion": "Viña del Mar, Valparaíso",
@@ -203,47 +238,12 @@
      "titulo": "Técnico en Enfermería / TENS / Ayudante Tecnico",
      "ubicacion": "Independencia, Metropolitana de Santiago",
      "motivo": "exclusion"
-    },
-    {
-     "titulo": "Práctica Auditoria - RedSalud Casa Matriz",
-     "ubicacion": "Providencia, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Quimico farmacéutico",
-     "ubicacion": "Independencia, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogo Medico PART TIME 30 HRS - Centro Medico y Dental - RedSalud Osorno",
-     "ubicacion": "Osorno, Los Lagos",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Práctica Profesional - Ingenieria en Informatica",
-     "ubicacion": "Renca, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Analista de Compras - Unidad de Compras Equipamiento Médico y Proyectos",
-     "ubicacion": "Independencia, Metropolitana de Santiago",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs (mención oftalmología) - La Serena",
-     "ubicacion": "La Serena, Coquimbo",
-     "motivo": "exclusion"
-    },
-    {
-     "titulo": "Consultor SAP SD (reemplazo licencia médica extendida)",
-     "ubicacion": "Renca, Metropolitana de Santiago",
-     "motivo": "perfil"
     }
    ]
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 35,
+   "resultados": 32,
    "errores": [],
    "descartados": {
     "perfil": 1
@@ -258,28 +258,75 @@
   },
   "laborum": {
    "nombre": "Laborum",
-   "resultados": 0,
-   "errores": [
-    "«tecnólogo médico»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/empleos-busqueda-tecn%C3%B3logo-m%C3%A9dico.html",
-    "«tecnologo medico»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico resonancia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«resonancia magnética»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«resonancia magnetica»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico scanner»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnólogo médico radiología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«tecnologo medico radiologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«especialista de aplicaciones»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«coordinador imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«coordinador imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«jefe imagenología»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES",
-    "«jefe imagenologia»: HTTPError: 403 Client Error: Forbidden for url: https://www.laborum.cl/api/avisos/searchV2?pageSize=40&page=0&sort=RECIENTES"
-   ],
-   "descartados": {},
-   "muestra": []
+   "resultados": 81,
+   "errores": [],
+   "descartados": {
+    "exclusion": 4,
+    "zona": 6,
+    "perfil": 3
+   },
+   "muestra": [
+    {
+     "titulo": "Tecnólogo Médico en Oftalmología Part Time 18 hrs. OPV Mall Alto Las Condes",
+     "ubicacion": "Las Condes, Región Metropolitana",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico",
+     "ubicacion": "Viña del Mar, Región V",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "TECNOLOGO MEDICO LABORATORIO - REEMPLAZO FERIADO LEGAL",
+     "ubicacion": "La Reina, Región Metropolitana",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico o Técnico de Rayos – Antofagasta",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo Médico – Turnos de Cobertura – Antofagasta",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo Médico con Mención en Morfofisiopatología y Citodiagnóstico – Antofagasta",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico/a Imágenes - La serena",
+     "ubicacion": "La Serena, Región IV",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico/a de Resonancia Magnética - Iquique",
+     "ubicacion": "Iquique, Región I",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Tecnólogo(a) Médico en Oftalmología",
+     "ubicacion": "Provincia de Antofagasta, Región II",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Fonoaudiólogo/a y/o Tecnólogo Médico Otorrinolaringología - Concepción",
+     "ubicacion": "Concepción, Región VIII",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Especialista Aplicaciones Clínicas Temuco (dic26)",
+     "ubicacion": "Temuco, Región IX",
+     "motivo": "perfil"
+    },
+    {
+     "titulo": "Especialista Aplicaciones Clínicas Santiago (dic26)",
+     "ubicacion": "San Joaquín, Región Metropolitana",
+     "motivo": "perfil"
+    }
+   ]
   },
   "bne": {
    "nombre": "Bolsa Nacional de Empleo",
@@ -309,10 +356,10 @@
  },
  "paginas_vigiladas": [],
  "descripciones": {
-  "leidas": 2,
+  "leidas": 0,
   "sin_permiso": 0,
   "errores": 0,
-  "subieron_a_prioritario": 2
+  "subieron_a_prioritario": 0
  },
  "rss_chiletrabajos": "2026-12-31T14:17:33+00:00",
  "grupos": {
