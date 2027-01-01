@@ -1,6 +1,6 @@
 {
  "version": "1.25.0",
- "ultimo_chequeo": "2027-01-01T18:17:51+00:00",
+ "ultimo_chequeo": "2027-01-01T20:17:45+00:00",
  "nuevos": 0,
  "total": 137,
  "palabras_clave": [
@@ -84,13 +84,13 @@
      "motivo": "perfil"
     },
     {
-     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
-     "ubicacion": "Santiago - Las condes, R.Metropolitana",
+     "titulo": "Tecnólogos Médicos Lab. Urgencias Hospital Clínico",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "perfil"
     },
     {
-     "titulo": "Tecnólogos Médicos Lab. Urgencias Hospital Clínico",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
+     "ubicacion": "Santiago - Las condes, R.Metropolitana",
      "motivo": "perfil"
     }
    ]
@@ -100,8 +100,8 @@
    "resultados": 242,
    "errores": [],
    "descartados": {
-    "zona": 20,
-    "exclusion": 13,
+    "zona": 21,
+    "exclusion": 12,
     "perfil": 16,
     "antiguedad": 2
    },
@@ -243,7 +243,7 @@
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 22,
+   "resultados": 21,
    "errores": [],
    "descartados": {
     "perfil": 1
