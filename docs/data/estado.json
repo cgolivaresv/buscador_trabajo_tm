@@ -1,6 +1,6 @@
 {
  "version": "1.25.0",
- "ultimo_chequeo": "2027-01-01T23:49:55+00:00",
+ "ultimo_chequeo": "2027-01-02T00:17:25+00:00",
  "nuevos": 0,
  "total": 137,
  "palabras_clave": [
@@ -100,9 +100,9 @@
    "resultados": 242,
    "errores": [],
    "descartados": {
-    "zona": 21,
+    "zona": 22,
     "exclusion": 12,
-    "perfil": 16,
+    "perfil": 15,
     "antiguedad": 2
    },
    "muestra": [
@@ -243,7 +243,7 @@
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 20,
+   "resultados": 19,
    "errores": [],
    "descartados": {
     "perfil": 1
