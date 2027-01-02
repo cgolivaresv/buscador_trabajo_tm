@@ -1,6 +1,6 @@
 {
  "version": "1.25.0",
- "ultimo_chequeo": "2027-01-02T00:17:25+00:00",
+ "ultimo_chequeo": "2027-01-02T10:17:20+00:00",
  "nuevos": 0,
  "total": 137,
  "palabras_clave": [
@@ -28,11 +28,26 @@
    "resultados": 176,
    "errores": [],
    "descartados": {
-    "perfil": 28,
-    "exclusion": 15,
-    "zona": 16
+    "exclusion": 17,
+    "perfil": 29,
+    "zona": 15
    },
    "muestra": [
+    {
+     "titulo": "Técnico en Enfermería Nivel Superior Toma de Muestras Volante",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo/a Médico/a de Laboratorio, Calama",
+     "ubicacion": "Calama, Antofagasta",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "perfil"
+    },
     {
      "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
      "ubicacion": "Santiago Centro, R.Metropolitana",
@@ -44,14 +59,14 @@
      "motivo": "perfil"
     },
     {
-     "titulo": "Jefe/a Técnico de Calidad Reemplazo Licencia Médica Santiago",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
      "titulo": "Tecnologo médico para laboratorio, institución de salud Talagante",
      "ubicacion": "Santiago - Providencia, R.Metropolitana",
      "motivo": "exclusion"
+    },
+    {
+     "titulo": "Jefe/a Técnico de Calidad Reemplazo Licencia Médica Santiago",
+     "ubicacion": "Santiago Centro, R.Metropolitana",
+     "motivo": "perfil"
     },
     {
      "titulo": "Tecnólogo/a Médico – Diurno, Oftalmología y Laboratorio – Tomé, Región del Biobío",
@@ -77,79 +92,44 @@
      "titulo": "Coordinador/a de Servicio Técnico, Santiago Centro.",
      "ubicacion": "Santiago Centro, R.Metropolitana",
      "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnico Operativo",
-     "ubicacion": "Temuco, Araucanía",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Tecnólogos Médicos Lab. Urgencias Hospital Clínico",
-     "ubicacion": "Santiago Centro, R.Metropolitana",
-     "motivo": "perfil"
-    },
-    {
-     "titulo": "Técnico Biomédico, Electrónico o similar (experiencia en reparación y mantención de equipos médicos)",
-     "ubicacion": "Santiago - Las condes, R.Metropolitana",
-     "motivo": "perfil"
     }
    ]
   },
   "chiletrabajos": {
    "nombre": "Chiletrabajos",
-   "resultados": 242,
+   "resultados": 142,
    "errores": [],
    "descartados": {
-    "zona": 22,
-    "exclusion": 12,
-    "perfil": 15,
-    "antiguedad": 2
+    "exclusion": 19,
+    "perfil": 5,
+    "antiguedad": 13,
+    "zona": 16
    },
    "muestra": [
     {
-     "titulo": "Contactólogo o TMO Tecnólogo Médico con…",
-     "ubicacion": "La serena",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "REEMPLAZO TECNOLOGO MEDICO",
-     "ubicacion": "Iquique",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "Calama",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Tecnólogo Médico Part Time 20 hrs…",
-     "ubicacion": "La serena",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "Técnologo Médico ORL (Antofagasta)",
-     "ubicacion": "Antofagasta",
-     "motivo": "zona"
-    },
-    {
-     "titulo": "TECNOLOGO MÉDICO LABORATORIO CIUDAD ARICA",
-     "ubicacion": "Arica",
+     "titulo": "Tecnólogo Médico Laboratorio - Clínica MEDS La Dehesa",
+     "ubicacion": "Santiago",
      "motivo": "exclusion"
     },
     {
-     "titulo": "Profesional de Calidad / Clínica MEDS…",
-     "ubicacion": "Santiago",
+     "titulo": "Tecnóloga (o) Médico o Enfermera (o)",
+     "ubicacion": "Valdivia",
      "motivo": "perfil"
     },
     {
-     "titulo": "TECNOLOGO MEDICO OSORNO",
-     "ubicacion": "Osorno",
+     "titulo": "Tecnólogo(a) Médico(a) ? Pabellón Traumatológico Hospital Traumatológico CCP",
+     "ubicacion": "Concepción",
+     "motivo": "antiguedad"
+    },
+    {
+     "titulo": "TECNÓLOGO MEDICO EN RADIOLOGÍA-ACREDITADO OIT",
+     "ubicacion": "Quillota",
      "motivo": "zona"
     },
     {
-     "titulo": "REMPLAZO PRE Y POST NATAL Tecnólogo…",
+     "titulo": "Tecnologo Medico",
      "ubicacion": "Santiago",
-     "motivo": "perfil"
+     "motivo": "antiguedad"
     },
     {
      "titulo": "Tecnólogo/a Médico/a: Imagenología ANTOFAGASTA",
@@ -157,12 +137,32 @@
      "motivo": "zona"
     },
     {
-     "titulo": "Tecnólogo/a Médico/a: Imagenología CALAMA",
-     "ubicacion": "Calama",
+     "titulo": "Se ofrece box equipado para Tecnólogo/a Médico/a con mención en Oftalmología y O",
+     "ubicacion": "Talca",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico Laboratorio Osorno",
+     "ubicacion": "Osorno",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo/a Medico Mejillones",
+     "ubicacion": "Antofagasta",
      "motivo": "zona"
     },
     {
-     "titulo": "TENS de Imágenes (Reemplazo de vacaciones)",
+     "titulo": "Tecnólogo médico (REEMPLAZO)",
+     "ubicacion": "Valparaíso",
+     "motivo": "zona"
+    },
+    {
+     "titulo": "Buscamos Tecnólogo Médico en Oftalmología.",
+     "ubicacion": "Temuco",
+     "motivo": "exclusion"
+    },
+    {
+     "titulo": "Tecnólogo Médico en Oftalmología ? Jornada Part Time 30 horas",
      "ubicacion": "Santiago",
      "motivo": "exclusion"
     }
@@ -243,7 +243,7 @@
   },
   "indeed": {
    "nombre": "Indeed",
-   "resultados": 19,
+   "resultados": 18,
    "errores": [],
    "descartados": {
     "perfil": 1
@@ -352,6 +352,14 @@
      "motivo": "exclusion"
     }
    ]
+  },
+  "indeed_es": {
+   "nombre": "Indeed España",
+   "resultados": 6,
+   "errores": [],
+   "descartados": {},
+   "muestra": [],
+   "solo_extra": true
   }
  },
  "paginas_vigiladas": [],
@@ -361,39 +369,39 @@
   "errores": 0,
   "subieron_a_prioritario": 0
  },
- "rss_chiletrabajos": "2027-01-01T22:17:25+00:00",
+ "rss_chiletrabajos": "2027-01-02T10:17:20+00:00",
  "grupos": {
   "otros": {
    "nombre": "Otros caminos",
-   "ultimo": "2027-01-01T22:17:25+00:00",
+   "ultimo": "2027-01-02T10:17:20+00:00",
    "resultados": 47,
    "aceptados": 2,
    "errores": []
   },
   "remota": {
    "nombre": "Operación remota",
-   "ultimo": "2027-01-01T22:17:25+00:00",
+   "ultimo": "2027-01-02T10:17:20+00:00",
    "resultados": 53,
    "aceptados": 0,
    "errores": []
   },
   "turnos": {
    "nombre": "Turnos extra",
-   "ultimo": "2027-01-01T22:17:25+00:00",
+   "ultimo": "2027-01-02T10:17:20+00:00",
    "resultados": 132,
    "aceptados": 2,
    "errores": []
   },
   "extranjero": {
    "nombre": "Extranjero",
-   "ultimo": "2027-01-01T22:17:25+00:00",
+   "ultimo": "2027-01-02T10:17:20+00:00",
    "resultados": 6,
    "aceptados": 1,
    "errores": []
   },
   "industria": {
    "nombre": "Industria",
-   "ultimo": "2027-01-01T22:17:25+00:00",
+   "ultimo": "2027-01-02T10:17:20+00:00",
    "resultados": 43,
    "aceptados": 2,
    "errores": []
